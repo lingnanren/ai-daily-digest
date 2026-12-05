@@ -52,201 +52,203 @@
   <main class="shell">
     <article class="card">
       <p>🎧 <a href="https://lingnanren.github.io/ai-daily-digest/listen.html">点这里朗读今日日报</a></p>
-<h1>📰 AI 博客每日精选 — 2026-12-04</h1>
+<h1>📰 AI 博客每日精选 — 2026-12-05</h1>
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 <h2>📝 今日看点</h2>
-<p>今日技术看点聚焦数据安全与隐私的挑战，从身份验证公司数据泄露到隐私“讨价还价”的理念，都凸显了数据保护的重要性。同时，AI 芯片出口管制和合规性问题也成为焦点。在工具层面，Datasette 持续迭代，通过图表插件和关联记录显示优化，提升了数据探索和可视化能力。</p>
+<p>今日技术看点聚焦AI与安全两大领域：AI云业务分拆预示着行业整合新趋势，而后量子加密的讨论则凸显了安全领域对未来挑战的积极应对。同时，开发者工具的持续优化，如Datasette的GraphQL和数据管理功能增强，也为技术落地提供了更便捷的途径。</p>
 <hr>
 <h2>🏆 今日必读</h2>
-<p>🥇 <strong>Datasette 中的表创建与数据录入</strong></p>
-<p><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint Statement on Transition to Post-Quantum Cryptography</a> — daringfireball.net · 8 小时前 · 🔒 安全</p>
+<p>🥇 <strong>Datasette GraphQL 插件发布 3.1a0 版本</strong></p>
+<p><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint Statement on Transition to Post-Quantum Cryptography</a> — daringfireball.net · 1 天前 · 🔒 安全</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本文介绍了 Datasette 中创建表、插入和更新数据、修改表结构以及设置外键和多对多关系的功能。重点展示了新引入的为表设置“标签列”的能力，该功能允许用户通过模板定义如何显示关联记录的标识符，从而提升数据可视化和导航的便捷性。</blockquote>
+<blockquote>Datasette GraphQL API 端点插件发布 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新解决了 #97 问题，增强了 Datasette 插件的安全性和灵活性。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article details creating tables, inserting/updating data, altering table structures, and setting up foreign key and many-to-many relationships in Datasette. It highlights the new "label column" feature, which allows users to define how associated records are identified using templates, enhancing data visualization and navigation.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 了解 Datasette 如何简化数据库表管理和数据录入，特别是新引入的标签列功能。</p>
-<p>💡 <strong>Why read it</strong>: Understand how Datasette simplifies database table management and data entry, with a focus on the new label column feature.</p>
-<p>🏷️ post-quantum cryptography, NIST, encryption</p>
-<p>🥈 <strong>datasette-graphql 3.1a0 版本发布</strong></p>
-<p><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">Quoting Matthew Prince</a> — simonwillison.net · 19 小时前 · 🔒 安全</p>
+<blockquote>The Datasette GraphQL API endpoint plugin has released version 3.1a0. The key improvement is that GraphQL queries now run as the signed-in actor, respecting authentication for instances and tables. This means queries work whether the user is authenticated via cookie or API token, addressing issue #97 and enhancing security and flexibility.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 了解 Datasette GraphQL 插件如何通过支持已登录用户执行查询来提升安全性和认证能力。</p>
+<p>💡 <strong>Why read it</strong>: Understand how the Datasette GraphQL plugin enhances security and authentication by allowing queries to run as the signed-in user.</p>
+<p>🏷️ post-quantum cryptography, NIST, encryption, industry collaboration</p>
+<p>🥈 <strong>Applied Digital 分拆其 AI 云业务</strong></p>
+<p><a href="https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans">The GradScaler implosion: how filtered-out NaN gradients became NaN weights</a> — gilesthomas.com · 13 小时前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>datasette-graphql 插件发布了 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新显著增强了 Datasette GraphQL API 的安全性和可用性。</blockquote>
+<blockquote>数据中心托管公司 Applied Digital 在 2026 年 5 月进行了一项不同寻常的操作，将其 AI 云业务分拆为一家名为 ChronoScale 的独立公司。此次分拆通过与上市公司 EKSO Bionics Holdings 合并完成。此举标志着 Applied Digital 在 AI 基础设施领域的重要战略调整。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The datasette-graphql plugin has released version 3.1a0, with the key improvement being that GraphQL queries now run as the signed-in actor. This ensures queries respect authentication settings for instances and tables, whether logged in via cookie or API token, enhancing security and usability.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 掌握 datasette-graphql 插件最新版本如何通过用户认证提升 API 查询的安全性和灵活性。</p>
-<p>💡 <strong>Why read it</strong>: Learn how the latest datasette-graphql plugin enhances API query security and flexibility through user authentication.</p>
-<p>🏷️ post-quantum cryptography, encryption, security</p>
-<p>🥉 <strong>PURL 和 VERS 规范在 Ruby 和 Go 中的实践</strong></p>
-<p><a href="https://www.dwarkesh.com/p/no-internal-external-gap">Anthropic &amp; OpenAI should release their secret internal models</a> — dwarkesh.com · 1 天前 · 🤖 AI / ML</p>
+<blockquote>In May 2026, data center colocation company Applied Digital spun off its AI cloud business into a separate entity named ChronoScale. This separation was achieved through a merger with the publicly traded EKSO Bionics Holdings. This strategic move signals a significant shift in Applied Digital's approach to the AI infrastructure market.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 了解 Applied Digital 如何通过分拆其 AI 云业务来重塑其在 AI 基础设施市场的战略。</p>
+<p>💡 <strong>Why read it</strong>: Learn how Applied Digital is reshaping its strategy in the AI infrastructure market by spinning off its AI cloud business.</p>
+<p>🏷️ PyTorch, AMP, gradients, NaN</p>
+<p>🥉 <strong>HTML DOM addEventListener 会丢弃重复监听器</strong></p>
+<p><a href="https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/">AI mathematics does not rely on brute force</a> — seangoedecke.com · 1 天前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本文探讨了在 Ruby 和 Go 语言中实现 PURL（Persistent Uniform Resource Locator）和 VERS（Version Range）规范时遇到的编码、命名、相等性判断以及版本范围解析等问题。通过实际开发经验，揭示了这些规范在落地过程中可能出现的挑战和解决方案。</blockquote>
+<blockquote>一个有趣的细节是，HTML DOM 的 <code>addEventListener</code> 方法在添加重复的事件监听器时，会自动丢弃后续的重复项。这意味着即使尝试多次添加同一个事件处理函数到同一个元素上，实际生效的也只有一个。这个特性在处理事件时可以避免不必要的重复执行。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article discusses the challenges encountered when implementing the PURL (Persistent Uniform Resource Locator) and VERS (Version Range) specifications in Ruby and Go, focusing on issues related to encoding, naming, equality, and version range parsing. It shares practical development insights into potential hurdles and solutions.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 深入了解 PURL 和 VERS 规范在不同编程语言中实现时可能遇到的技术难题。</p>
-<p>💡 <strong>Why read it</strong>: Gain insight into the technical challenges of implementing PURL and VERS specifications across different programming languages.</p>
-<p>🏷️ AI, transparency, models, Anthropic</p>
+<blockquote>A fun fact about the HTML DOM is that <code>addEventListener</code> discards duplicate event listeners. If you attempt to add the same event handler function to an element multiple times, only the first one will be registered and executed. This behavior prevents unintended duplicate executions of event handlers.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 了解 <code>addEventListener</code> 的一个鲜为人知的特性，即它会自动处理重复的事件监听器，从而简化事件处理。</p>
+<p>💡 <strong>Why read it</strong>: Discover a lesser-known behavior of <code>addEventListener</code> where it automatically handles duplicate event listeners, simplifying event handling.</p>
+<p>🏷️ AI mathematics, brute force, AI creativity, deep learning</p>
 <hr>
 <h2>📊 数据概览</h2>
-<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>82/92</td><td>2508 篇 → 31 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
+<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>81/92</td><td>2478 篇 → 31 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
 <h3>分类分布</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>pie showData
     title "文章分类分布"
-    "🔒 安全" : 6
-    "🛠 工具 / 开源" : 5
+    "🔒 安全" : 4
+    "🛠 工具 / 开源" : 3
+    "⚙️ 工程" : 3
+    "🤖 AI / ML" : 2
     "💡 观点 / 杂谈" : 2
-    "🤖 AI / ML" : 1
-    "⚙️ 工程" : 1</code></pre></div>
+    "📝 其他" : 1</code></pre></div>
 <h3>高频关键词</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>xychart-beta horizontal
     title "高频关键词"
-    x-axis ["post-quantum cryptography", "datasette", "encryption", "cryptography", "jensen huang", "nvidia", "nist", "security", "ai", "transparency", "models", "anthropic"]
-    y-axis "出现次数" 0 --&gt; 6
-    bar [4, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1]</code></pre></div>
+    x-axis ["post-quantum cryptography", "datasette", "cryptography", "nist", "encryption", "database", "ai", "industry collaboration", "pytorch", "amp", "gradients", "nan"]
+    y-axis "出现次数" 0 --&gt; 5
+    bar [3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1]</code></pre></div>
 <div class="details">
 <p class="summary">📈 纯文本关键词图（终端友好）</p>
-<div class="code-wrap"><pre><code>post-quantum cryptography │ ████████████████████ 4
-datasette                 │ ████████████████████ 4
-encryption                │ ██████████░░░░░░░░░░ 2
-cryptography              │ ██████████░░░░░░░░░░ 2
-jensen huang              │ ██████████░░░░░░░░░░ 2
-nvidia                    │ ██████████░░░░░░░░░░ 2
-nist                      │ █████░░░░░░░░░░░░░░░ 1
-security                  │ █████░░░░░░░░░░░░░░░ 1
-ai                        │ █████░░░░░░░░░░░░░░░ 1
-transparency              │ █████░░░░░░░░░░░░░░░ 1</code></pre></div>
+<div class="code-wrap"><pre><code>post-quantum cryptography │ ████████████████████ 3
+datasette                 │ ████████████████████ 3
+cryptography              │ ████████████████████ 3
+nist                      │ █████████████░░░░░░░ 2
+encryption                │ █████████████░░░░░░░ 2
+database                  │ █████████████░░░░░░░ 2
+ai                        │ █████████████░░░░░░░ 2
+industry collaboration    │ ███████░░░░░░░░░░░░░ 1
+pytorch                   │ ███████░░░░░░░░░░░░░ 1
+amp                       │ ███████░░░░░░░░░░░░░ 1</code></pre></div>
 </div>
 <h3>🏷️ 话题标签</h3>
-<p><strong>post-quantum cryptography</strong>(4) · <strong>datasette</strong>(4) · <strong>encryption</strong>(2) · cryptography(2) · jensen huang(2) · nvidia(2) · nist(1) · security(1) · ai(1) · transparency(1) · models(1) · anthropic(1) · curve p-384(1) · nsa(1) · data security(1) · privacy(1) · id verification(1) · breach(1) · data visualization(1) · plugin(1)</p>
+<p><strong>post-quantum cryptography</strong>(3) · <strong>datasette</strong>(3) · <strong>cryptography</strong>(3) · nist(2) · encryption(2) · database(2) · ai(2) · industry collaboration(1) · pytorch(1) · amp(1) · gradients(1) · nan(1) · ai mathematics(1) · brute force(1) · ai creativity(1) · deep learning(1) · webassembly(1) · security(1) · data entry(1) · sql(1)</p>
 <hr>
 <h2>🔒 安全</h2>
-<h3>1. Datasette 中的表创建与数据录入</h3>
-<p><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint Statement on Transition to Post-Quantum Cryptography</a> — <strong>daringfireball.net</strong> · 8 小时前 · ⭐ 28/30</p>
+<h3>1. Datasette GraphQL 插件发布 3.1a0 版本</h3>
+<p><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint Statement on Transition to Post-Quantum Cryptography</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 28/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本文介绍了 Datasette 中创建表、插入和更新数据、修改表结构以及设置外键和多对多关系的功能。重点展示了新引入的为表设置“标签列”的能力，该功能允许用户通过模板定义如何显示关联记录的标识符，从而提升数据可视化和导航的便捷性。</blockquote>
+<blockquote>Datasette GraphQL API 端点插件发布 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新解决了 #97 问题，增强了 Datasette 插件的安全性和灵活性。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article details creating tables, inserting/updating data, altering table structures, and setting up foreign key and many-to-many relationships in Datasette. It highlights the new "label column" feature, which allows users to define how associated records are identified using templates, enhancing data visualization and navigation.</blockquote>
-<p>🏷️ post-quantum cryptography, NIST, encryption</p>
+<blockquote>The Datasette GraphQL API endpoint plugin has released version 3.1a0. The key improvement is that GraphQL queries now run as the signed-in actor, respecting authentication for instances and tables. This means queries work whether the user is authenticated via cookie or API token, addressing issue #97 and enhancing security and flexibility.</blockquote>
+<p>🏷️ post-quantum cryptography, NIST, encryption, industry collaboration</p>
 <hr>
-<h3>2. datasette-graphql 3.1a0 版本发布</h3>
-<p><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">Quoting Matthew Prince</a> — <strong>simonwillison.net</strong> · 19 小时前 · ⭐ 26/30</p>
+<h3>2. Pluralistic：监管的快与慢</h3>
+<p><a href="https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression">I Have Post-Quantum Depression</a> — <strong>miguelgrinberg.com</strong> · 18 小时前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>datasette-graphql 插件发布了 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新显著增强了 Datasette GraphQL API 的安全性和可用性。</blockquote>
+<blockquote>本期 Pluralistic 文章探讨了监管的“快”与“慢”两种模式，并强调了竞争与执法如何相互促进。文章还涉及了密码学、加拿大秘密警察、瑞士政府对文件共享的态度、电子假冒品、Duded-up fleas 以及海盗治理冰岛等多个话题，并列出了作者的近期和未来活动。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The datasette-graphql plugin has released version 3.1a0, with the key improvement being that GraphQL queries now run as the signed-in actor. This ensures queries respect authentication settings for instances and tables, whether logged in via cookie or API token, enhancing security and usability.</blockquote>
-<p>🏷️ post-quantum cryptography, encryption, security</p>
+<blockquote>This Pluralistic post discusses the 'fast' and 'slow' approaches to regulation, highlighting how competition and enforcement strengthen each other. It also touches upon cryptography, Canada's secret police, Swiss government's stance on file-sharing, 'counterfeit electronics', Duded-up fleas, and pirates governing Iceland, alongside author's appearances and recent books.</blockquote>
+<p>🏷️ post-quantum cryptography, encryption, security, AI</p>
 <hr>
-<h3>3. 隐私的“讨价还价”</h3>
-<p><a href="https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/">The rehabilitation of a curve</a> — <strong>johndcook.com</strong> · 11 小时前 · ⭐ 25/30</p>
+<h3>3. 一条曲线的“复兴”</h3>
+<p><a href="https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/">The rehabilitation of a curve</a> — <strong>johndcook.com</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章提出“隐私讨价还价”（privacy horse trading）的概念，强调数据隐私的评估并非孤立进行。一个字段是否构成 PHI（受保护健康信息）取决于包含该字段的数据集整体能否满足特定隐私要求。这种“讨价还价”的视角有助于更实际地处理数据隐私的权衡。</blockquote>
+<blockquote>文章聚焦于 NSA 在其后量子加密 (PQC) 建议中提到的“对所有分类级别使用 Curve P-384”这一细节。作者深入探讨了 P-384 曲线背后的历史故事，解释了这一看似晦涩的技术术语对大多数人而言可能并不熟悉，并暗示了该曲线可能经历了一个从被忽视到被重新重视的过程。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The concept of "privacy horse trading" is introduced, emphasizing that data privacy assessment is not isolated. Whether a field constitutes PHI (Protected Health Information) depends on whether the dataset containing it can meet specific privacy requirements. This perspective facilitates practical privacy trade-offs.</blockquote>
-<p>🏷️ post-quantum cryptography, Curve P-384, cryptography</p>
+<blockquote>The article focuses on the detail mentioned in the NSA's post-quantum cryptography (PQC) recommendation: 'Use Curve P-384 for all classification levels.' The author delves into the historical story behind the P-384 curve, explaining why this seemingly obscure technical term might be unfamiliar to most people and suggesting that the curve may have undergone a process of being overlooked and then re-emphasized.</blockquote>
+<p>🏷️ post-quantum cryptography, Curve P-384, NIST, cryptography</p>
 <hr>
-<h3>4. Datasette 1.0a47 版本发布</h3>
-<p><a href="https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/">Prepper Cryptography</a> — <strong>johndcook.com</strong> · 1 天前 · ⭐ 25/30</p>
+<h3>4. 可视化后量子密钥大小</h3>
+<p><a href="https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/">Visualizing post-quantum key sizes</a> — <strong>johndcook.com</strong> · 15 小时前 · ⭐ 24/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Datasette 发布了 1.0a47 alpha 版本，引入多项新功能。其中，多对一关联记录现在以与多对多记录类似的方式在表页面上显示。此外，用户现在可以自定义表视图中列的显示顺序，并混合显示关联关系。</blockquote>
+<blockquote>作者通过生成当前和后量子密钥对，并将其编码为 QR 码的方式，直观地展示了两者在大小上的差异。例如，ML-KEM-768 私钥比当前密钥更大。这种可视化方法有助于公众更清晰地理解后量子密码学迁移所带来的存储和传输开销。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Datasette 1.0a47 alpha introduces several new features, including the representation of incoming many-to-one rows on the table page, similar to many-to-many rows. Users can now also rearrange the display order of columns in table views, mixing regular columns with relationship representations.</blockquote>
-<p>🏷️ post-quantum cryptography, NSA, cryptography</p>
-<hr>
-<h3>5. 议员们调查身份验证公司的数据安全</h3>
-<p><a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">Lawmakers Probe Data Security at ID Verification Firms</a> — <strong>krebsonsecurity.com</strong> · 1 天前 · ⭐ 25/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>美国国会议员正在调查领先的身份验证公司的数据安全和隐私实践，此前 IDScan.net 发生数据泄露，暴露了超过 1.53 亿美国和加拿大人驾照的数字扫描件。同时，一项研究发现，许多身份验证服务商未公开其图像处理和保留政策。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>U.S. lawmakers are investigating the data security and privacy practices of leading identity verification companies following a data breach at IDScan.net that exposed digital scans of over 153 million driver's licenses from individuals in the U.S. and Canada. A concurrent study found that many vendors in the ID verification kiosk market do not publish their image handling and retention policies.</blockquote>
-<p>🏷️ data security, privacy, ID verification, breach</p>
-<hr>
-<h3>6. 隐私的讨价还价</h3>
-<p><a href="https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/">Privacy horse trading</a> — <strong>johndcook.com</strong> · 21 小时前 · ⭐ 21/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>一位潜在客户在电话中用“讨价还价”来形容数据隐私方面的权衡。作者认为这个比喻很贴切，因为无法孤立地回答“某数据是否为 PHI”的问题。当被问及某个字段是否为 PHI 时，实际含义是该数据集能否满足特定要求。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>A prospective client used the term "horse trading" to describe trade-offs in data privacy. The author finds this analogy apt, as the question of whether a piece of data is PHI cannot be answered in isolation. When asked if a field is PHI, the real question is whether a dataset containing it can meet specific requirements.</blockquote>
-<p>🏷️ data privacy, PHI, privacy trade-offs</p>
+<blockquote>The author visually demonstrates the size difference between current and post-quantum keys by generating key pairs and encoding them into QR codes. For instance, the ML-KEM-768 private key is larger than current keys. This visualization method helps the public more clearly understand the storage and transmission overhead associated with the transition to post-quantum cryptography.</blockquote>
+<p>🏷️ post-quantum, cryptography, key sizes, QR codes</p>
 <hr>
 <h2>🛠 工具 / 开源</h2>
-<h3>7. Datasette Charts：Datasette 广告日第 2 天</h3>
-<p><a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">Datasette Charts: Datasette Advent Day 2</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 24/30</p>
+<h3>5. PURL 和 VERS 在 Ruby 和 Go 中的实践</h3>
+<p><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a> — <strong>simonwillison.net</strong> · 7 小时前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Datasette Charts 是一个新推出的 Datasette 插件，能够根据数据的形状自动建议图表。文章介绍了一个演示视频，展示了如何使用该插件探索 iNaturalist 的褐鹈鹕观测数据，并生成地图、折线图、条形图、日历热力图和箱形图等多种可视化图表。</blockquote>
+<blockquote>文章探讨了在 Ruby 和 Go 语言中实现 PURL (Persistent Uniform Resource Locator) 和 VERS (Version) 规范时遇到的编码、命名、相等性以及版本范围问题。作者分享了在实际应用中解决这些挑战的经验和技术方案。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Datasette Charts is a new plugin for Datasette that automatically suggests charts based on the shape of your data. The article introduces a demo video exploring iNaturalist sightings of brown pelicans using the plugin, generating visualizations like maps, line charts, bar charts, calendar heatmaps, and box charts.</blockquote>
-<p>🏷️ Datasette, data visualization, plugin</p>
+<blockquote>This article delves into the practical challenges encountered when implementing the PURL (Persistent Uniform Resource Locator) and VERS (Version) specifications in Ruby and Go. It covers issues related to encoding, naming, equality, and version range problems, offering insights from real-world application.</blockquote>
+<p>🏷️ Datasette, WebAssembly, database</p>
 <hr>
-<h3>8. 本周源代码控制：2026 年 12 月 2 日</h3>
-<p><a href="https://nesbitt.io/2026/12/02/this-week-in-source-control.html">This Week in Source Control: 2 December 2026</a> — <strong>nesbitt.io</strong> · 1 天前 · ⭐ 22/30</p>
+<h3>6. 在 Datasette 中创建表和数据录入（Datasette Advent Day 3）</h3>
+<p><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本周源代码控制通讯汇总了版本控制和代码托管平台（forges）相关的最新发布、安全公告和文章。内容涵盖了源代码管理领域的最新动态和重要信息。</blockquote>
+<blockquote>本视频教程演示了如何在 Datasette 中执行创建表、插入和更新数据、修改表结构等操作。此外，还介绍了如何设置外键和多对多关系，以及利用新增的“标签列”功能来优化表的显示。这些功能增强了 Datasette 作为数据管理和探索工具的易用性和灵活性。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This 'This Week in Source Control' newsletter compiles recent releases, advisories, and articles related to version control and code hosting platforms (forges). It covers the latest developments and important information in the field of source code management.</blockquote>
-<p>🏷️ source control, version control, Git, releases</p>
+<blockquote>This video tutorial demonstrates how to create tables, insert and update data, and alter table structures within Datasette. It also covers setting up foreign keys and many-to-many relationships, as well as utilizing the new 'label column' feature to optimize table display. These functionalities enhance Datasette's usability and flexibility as a data management and exploration tool.</blockquote>
+<p>🏷️ Datasette, data entry, SQL, database</p>
 <hr>
-<h3>9. 在 Datasette 中创建表和录入数据 (Datasette Advent Day 3)</h3>
-<p><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a> — <strong>simonwillison.net</strong> · 43 分钟前 · ⭐ 21/30</p>
+<h3>7. Datasette-GraphQL 3.1a0 版本发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">datasette-graphql 3.1a0</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 24/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本视频教程演示了如何在 Datasette 中创建数据表。它涵盖了插入和更新数据、修改表结构以及设置外键和多对多关系。此外，还介绍了为表设置“标签列”的新功能，这有助于更直观地展示数据。</blockquote>
+<blockquote>Datasette GraphQL API 端点插件 3.1a0 版本发布。此版本最显著的改进是 GraphQL 查询现在可以作为已登录的用户运行，从而支持需要身份验证的实例和表。这意味着无论是通过 Cookie 还是 API Token 登录的用户，其 GraphQL 查询都能正常工作。此更新解决了 #97 号问题，增强了插件的安全性和可用性。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This video tutorial demonstrates how to create tables within Datasette. It covers inserting and updating data, altering table structures, and setting up foreign key and many-to-many relationships. Additionally, it introduces the new ability to set a "label column" for tables, enhancing data visualization.</blockquote>
-<p>🏷️ Datasette, SQL, data entry</p>
-<hr>
-<h3>10. datasette-graphql 3.1a0 发布</h3>
-<p><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">datasette-graphql 3.1a0</a> — <strong>simonwillison.net</strong> · 5 小时前 · ⭐ 21/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>datasette-graphql 插件发布了 3.1a0 版本。此版本最显著的改进是 GraphQL 查询现在可以作为已登录的用户执行。这意味着查询能够处理需要身份验证的实例和表，无论用户是通过 Cookie 还是 API 令牌登录。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The datasette-graphql plugin has released version 3.1a0. The most notable improvement in this release is that GraphQL queries now run as the signed-in user. This allows queries to handle instances and tables requiring authentication, regardless of whether the user logged in with a cookie or an API token.</blockquote>
-<p>🏷️ Datasette, GraphQL, API</p>
-<hr>
-<h3>11. datasette 1.0a47 发布</h3>
-<p><a href="https://simonwillison.net/2026/Dec/2/datasette/">datasette 1.0a47</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 21/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Datasette 发布了 1.0a47 预览版本，带来了多项新功能。其中，传入的多对一关系现在以与 Datasette 1.046 中的多对多关系相同的方式在表页面上显示。此外，用户现在可以重新排列表列的显示顺序，并混合关系列。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Datasette has released the 1.0a47 alpha version, introducing several new features. Incoming many-to-one rows are now displayed on the table page similarly to how many-to-many rows were handled in Datasette 1.046. Users can also rearrange the order of columns shown in tables, mixing relationship columns.</blockquote>
-<p>🏷️ Datasette, database, release</p>
-<hr>
-<h2>💡 观点 / 杂谈</h2>
-<h3>12. Jensen Huang 向议员闭门会议的完整准备陈述</h3>
-<p><a href="https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers">Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>英伟达 CEO Jensen Huang 在提交给美国国会的一份准备陈述中，回应了关于公司出口管制合规性和芯片转移的担忧。他坚称英伟达遵守了所有适用的出口管制和国家安全法律，并且没有向已知会转移芯片的客户出售受限芯片。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>In a prepared statement submitted to U.S. Congress, NVIDIA CEO Jensen Huang addresses concerns regarding the company's export control compliance and chip diversion. He asserts that NVIDIA has complied with all applicable export control and national security laws and has not sold restricted chips to any customer believed to be diverting them.</blockquote>
-<p>🏷️ Jensen Huang, NVIDIA, lawmakers</p>
-<hr>
-<h3>13. Jensen Huang 在众议院外交事务委员会的笔录访谈中的五大要点</h3>
-<p><a href="https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee">Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>众议院外交事务委员会发布的一份新闻稿，总结了对英伟达 CEO Jensen Huang 的笔录访谈的五大要点。其中指出，Huang 在访谈中未能回忆起关于公司业务和向 Megaspeed 出售 AI 芯片数量等关键细节，尽管他有 27 天的准备时间。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>A press release from the House Committee on Foreign Affairs outlines five key takeaways from a transcribed interview with NVIDIA CEO Jensen Huang. Notably, Huang reportedly could not recall key details about his business, such as the number of AI chips sold to Megaspeed, despite having 27 days to prepare for the interview.</blockquote>
-<p>🏷️ Jensen Huang, NVIDIA, transcribed interview</p>
-<hr>
-<h2>🤖 AI / ML</h2>
-<h3>14. PURL 和 VERS 规范在 Ruby 和 Go 中的实践</h3>
-<p><a href="https://www.dwarkesh.com/p/no-internal-external-gap">Anthropic &amp; OpenAI should release their secret internal models</a> — <strong>dwarkesh.com</strong> · 1 天前 · ⭐ 26/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>本文探讨了在 Ruby 和 Go 语言中实现 PURL（Persistent Uniform Resource Locator）和 VERS（Version Range）规范时遇到的编码、命名、相等性判断以及版本范围解析等问题。通过实际开发经验，揭示了这些规范在落地过程中可能出现的挑战和解决方案。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This article discusses the challenges encountered when implementing the PURL (Persistent Uniform Resource Locator) and VERS (Version Range) specifications in Ruby and Go, focusing on issues related to encoding, naming, equality, and version range parsing. It shares practical development insights into potential hurdles and solutions.</blockquote>
-<p>🏷️ AI, transparency, models, Anthropic</p>
+<blockquote>Datasette GraphQL API endpoint plugin version 3.1a0 has been released. The most notable feature is that GraphQL queries now run as the signed-in actor. This allows queries to work on instances and tables that require authentication, whether the actor signed in with a cookie or an API token. This update addresses issue #97, enhancing security and usability.</blockquote>
+<p>🏷️ Datasette, GraphQL, API, plugin</p>
 <hr>
 <h2>⚙️ 工程</h2>
-<h3>15. PURL 和 VERS 实践</h3>
-<p><a href="https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html">PURL and VERS in Practice</a> — <strong>nesbitt.io</strong> · 13 小时前 · ⭐ 21/30</p>
+<h3>8. Talk Python：你好 Python 3.15，现在我们可以使用 3.11 了</h3>
+<p><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python: Hello Python 3.15, now we can use 3.11</a> — <strong>simonwillison.net</strong> · 7 小时前 · ⭐ 24/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本文探讨了在 Ruby 和 Go 中实现 PURL 和 VERS 规范时遇到的编码、命名、相等性以及版本范围问题。这些问题在实际应用中对数据管理和兼容性至关重要。</blockquote>
+<blockquote>作者作为嘉宾参与了最新一期的 Talk Python 播客，与 Michael Kennedy 讨论了多个话题。其中包括 Datasette Lite 和 Datasette Agent，以及作者关于 Python 3.15 版本为何能使用 Python 3.11 的文章。播客内容涵盖了 Python 生态系统和相关工具的最新进展。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article discusses encoding, naming, equality, and version range problems encountered when implementing the PURL and VERS specifications in Ruby and Go. These issues are crucial for data management and compatibility in practical applications.</blockquote>
-<p>🏷️ PURL, VERS, versioning</p>
+<blockquote>The author is a guest on the latest episode of the Talk Python podcast with Michael Kennedy, discussing various topics. These include Datasette Lite and Datasette Agent, as well as the author's post on why Python 3.15 can now use Python 3.11. The podcast covers recent developments in the Python ecosystem and related tools.</blockquote>
+<p>🏷️ Python, podcast, programming</p>
 <hr>
-<p>*生成于 2026-12-04 00:43 | 扫描 82 源 → 获取 2508 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
+<h3>9. 趣味知识：HTML DOM addEventListener 会丢弃重复项</h3>
+<p><a href="https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/">Fun fact: HTML DOM addEventListener discards duplicates</a> — <strong>devblogs.microsoft.com/oldnewthing</strong> · 16 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>您是否知道，在 HTML DOM 中，<code>addEventListener</code> 方法会智能地丢弃重复的事件监听器？这意味着您无法为同一个元素、同一个事件类型添加两次相同的监听函数。虽然这在某些情况下可以防止意外行为，但如果您确实需要多次添加，则需要采取额外的处理方式。这一特性是 Web 开发中的一个有趣细节。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>A fun fact about the HTML DOM is that the <code>addEventListener</code> method discards duplicate event listeners. This means you cannot add the same listener function to the same element for the same event type twice. While this can prevent unintended behavior, it requires extra steps if you intentionally need to add it multiple times. This is an interesting detail in web development.</blockquote>
+<p>🏷️ DOM, addEventListener, JavaScript, web development</p>
+<hr>
+<h3>10. PURL 和 VERS 的实际应用</h3>
+<p><a href="https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html">PURL and VERS in Practice</a> — <strong>nesbitt.io</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>本文探讨了在 Ruby 和 Go 语言中实现 PURL 和 VERS 规范时遇到的编码、命名、相等性以及版本范围等问题。作者分享了在实际开发过程中遇到的挑战和解决方案，为开发者提供了关于如何有效处理这些规范的实践经验。这对于需要处理包管理和版本控制的开发者来说非常有价值。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This article discusses the practical challenges encountered when implementing the PURL and VERS specifications in Ruby and Go. It covers issues related to encoding, naming, equality, and version ranges. The author shares insights and solutions derived from practical development experiences, offering valuable guidance for developers dealing with package management and version control.</blockquote>
+<p>🏷️ PURL, VERS, versioning, Ruby</p>
+<hr>
+<h2>🤖 AI / ML</h2>
+<h3>11. Applied Digital 分拆其 AI 云业务</h3>
+<p><a href="https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans">The GradScaler implosion: how filtered-out NaN gradients became NaN weights</a> — <strong>gilesthomas.com</strong> · 13 小时前 · ⭐ 26/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>数据中心托管公司 Applied Digital 在 2026 年 5 月进行了一项不同寻常的操作，将其 AI 云业务分拆为一家名为 ChronoScale 的独立公司。此次分拆通过与上市公司 EKSO Bionics Holdings 合并完成。此举标志着 Applied Digital 在 AI 基础设施领域的重要战略调整。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>In May 2026, data center colocation company Applied Digital spun off its AI cloud business into a separate entity named ChronoScale. This separation was achieved through a merger with the publicly traded EKSO Bionics Holdings. This strategic move signals a significant shift in Applied Digital's approach to the AI infrastructure market.</blockquote>
+<p>🏷️ PyTorch, AMP, gradients, NaN</p>
+<hr>
+<h3>12. HTML DOM addEventListener 会丢弃重复监听器</h3>
+<p><a href="https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/">AI mathematics does not rely on brute force</a> — <strong>seangoedecke.com</strong> · 1 天前 · ⭐ 26/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>一个有趣的细节是，HTML DOM 的 <code>addEventListener</code> 方法在添加重复的事件监听器时，会自动丢弃后续的重复项。这意味着即使尝试多次添加同一个事件处理函数到同一个元素上，实际生效的也只有一个。这个特性在处理事件时可以避免不必要的重复执行。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>A fun fact about the HTML DOM is that <code>addEventListener</code> discards duplicate event listeners. If you attempt to add the same event handler function to an element multiple times, only the first one will be registered and executed. This behavior prevents unintended duplicate executions of event handlers.</blockquote>
+<p>🏷️ AI mathematics, brute force, AI creativity, deep learning</p>
+<hr>
+<h2>💡 观点 / 杂谈</h2>
+<h3>13. 黄仁勋在国会听证会前的一周过得非常糟糕</h3>
+<p><a href="https://x.com/Acyn/status/2128521225047790006">Jensen Huang’s Week Before Congress Went Terribly</a> — <strong>daringfireball.net</strong> · 6 小时前 · ⭐ 24/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>该链接指向一段 76 秒的视频剪辑，内容是英伟达 CEO 黄仁勋在参议院银行委员会的听证会证词。视频片段显示，参议员 Mark Warner 提问黄仁勋是否知道总统及其家人是其公司的大额投资者。这暗示了在国会听证会前，黄仁勋可能面临着与政治和投资相关的敏感问题。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This link points to a 76-second video clip of Nvidia CEO Jensen Huang testifying before the Senate Banking Committee. The clip shows Senator Mark Warner questioning Huang about his awareness of the President and his family being significant investors in his company. This suggests Huang may have faced sensitive questions related to politics and investments in the week leading up to the congressional hearing.</blockquote>
+<p>🏷️ Jensen Huang, Congress, AI</p>
+<hr>
+<h3>14. Pluralistic：监管，快速与缓慢 (2026年12月04日)</h3>
+<p><a href="https://pluralistic.net/2026/12/04/quick-fixes/">Pluralistic: Regulating, fast and slow (04 Dec 2026)</a> — <strong>pluralistic.net</strong> · 18 小时前 · ⭐ 20/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>本期链接聚焦“监管，快速与缓慢”这一主题，探讨了竞争与执法如何相互促进。文章还涉及了令人愉悦的奇思妙想，以及关于密码学、加拿大秘密警察酷刑、瑞士政府对文件共享的态度、什么是“假冒电子产品”等话题。此外，还提到了关于伪装的跳蚤、退伍军人与 DAPL 的关系，以及海盗被邀请治理冰岛的事件。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Today's links explore the theme of 'Regulating, fast and slow,' examining how competition and enforcement strengthen each other. The article also touches upon delightful curiosities and various topics including cryptography, Canadian secret police torture, the Swiss government's stance on file-sharing, and the concept of 'counterfeit electronics.' It also mentions topics like disguised fleas and veterans' involvement with DAPL.</blockquote>
+<p>🏷️ regulation, competition, enforcement, cryptography</p>
+<hr>
+<h2>📝 其他</h2>
+<h3>15. Applied Digital 的一项特殊举措：拆分云业务</h3>
+<p><a href="https://www.wheresyoured.at/premium-the-applied-digital-files/">Premium: The Applied Digital Files</a> — <strong>wheresyoured.at</strong> · 15 小时前 · ⭐ 23/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>2026 年 5 月，数据中心托管公司 Applied Digital 采取了一项不同寻常的举措。尽管该公司同时拥有租赁 AI 数据中心和销售 AI 计算能力两项业务，但它决定通过与上市公司 EKSO Bionics Holdings 合并，将其云业务分离出来，成立一家名为 ChronoScale 的独立公司。这一战略调整旨在优化资源配置和业务发展方向。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>In May 2026, data center colocation company Applied Digital took an unusual step. Despite having both a business renting AI data centers and selling AI compute, it decided to separate its cloud business. This was achieved through a merger with EKSO Bionics Holdings, a publicly-traded California-based company, creating a new entity named ChronoScale.</blockquote>
+<p>🏷️ Applied Digital, data center, AI compute</p>
+<hr>
+<p>*生成于 2026-12-05 07:06 | 扫描 81 源 → 获取 2478 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
     </article>
   </main>
-  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-04\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦数据安全与隐私的挑战，从身份验证公司数据泄露到隐私“讨价还价”的理念，都凸显了数据保护的重要性。同时，AI 芯片出口管制和合规性问题也成为焦点。在工具层面，Datasette 持续迭代，通过图表插件和关联记录显示优化，提升了数据探索和可视化能力。\n \n🏆 今日必读\n🥇 Datasette 中的表创建与数据录入\nJoint Statement on Transition to Post-Quantum Cryptography — daringfireball.net · 8 小时前 · 🔒 安全\n中文摘要\n本文介绍了 Datasette 中创建表、插入和更新数据、修改表结构以及设置外键和多对多关系的功能。重点展示了新引入的为表设置“标签列”的能力，该功能允许用户通过模板定义如何显示关联记录的标识符，从而提升数据可视化和导航的便捷性。\nEnglish Summary\nThis article details creating tables, inserting/updating data, altering table structures, and setting up foreign key and many-to-many relationships in Datasette. It highlights the new \"label column\" feature, which allows users to define how associated records are identified using templates, enhancing data visualization and navigation.\n💡 为什么值得读: 了解 Datasette 如何简化数据库表管理和数据录入，特别是新引入的标签列功能。\n💡 Why read it: Understand how Datasette simplifies database table management and data entry, with a focus on the new label column feature.\n🏷️ post-quantum cryptography, NIST, encryption\n🥈 datasette-graphql 3.1a0 版本发布\nQuoting Matthew Prince — simonwillison.net · 19 小时前 · 🔒 安全\n中文摘要\ndatasette-graphql 插件发布了 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新显著增强了 Datasette GraphQL API 的安全性和可用性。\nEnglish Summary\nThe datasette-graphql plugin has released version 3.1a0, with the key improvement being that GraphQL queries now run as the signed-in actor. This ensures queries respect authentication settings for instances and tables, whether logged in via cookie or API token, enhancing security and usability.\n💡 为什么值得读: 掌握 datasette-graphql 插件最新版本如何通过用户认证提升 API 查询的安全性和灵活性。\n💡 Why read it: Learn how the latest datasette-graphql plugin enhances API query security and flexibility through user authentication.\n🏷️ post-quantum cryptography, encryption, security\n🥉 PURL 和 VERS 规范在 Ruby 和 Go 中的实践\nAnthropic & OpenAI should release their secret internal models — dwarkesh.com · 1 天前 · 🤖 AI / ML\n中文摘要\n本文探讨了在 Ruby 和 Go 语言中实现 PURL（Persistent Uniform Resource Locator）和 VERS（Version Range）规范时遇到的编码、命名、相等性判断以及版本范围解析等问题。通过实际开发经验，揭示了这些规范在落地过程中可能出现的挑战和解决方案。\nEnglish Summary\nThis article discusses the challenges encountered when implementing the PURL (Persistent Uniform Resource Locator) and VERS (Version Range) specifications in Ruby and Go, focusing on issues related to encoding, naming, equality, and version range parsing. It shares practical development insights into potential hurdles and solutions.\n💡 为什么值得读: 深入了解 PURL 和 VERS 规范在不同编程语言中实现时可能遇到的技术难题。\n💡 Why read it: Gain insight into the technical challenges of implementing PURL and VERS specifications across different programming languages.\n🏷️ AI, transparency, models, Anthropic\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🔒 安全\" : 6\n \"🛠 工具 / 开源\" : 5\n \"💡 观点 / 杂谈\" : 2\n \"🤖 AI / ML\" : 1\n \"⚙️ 工程\" : 1\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"post-quantum cryptography\", \"datasette\", \"encryption\", \"cryptography\", \"jensen huang\", \"nvidia\", \"nist\", \"security\", \"ai\", \"transparency\", \"models\", \"anthropic\"]\n y-axis \"出现次数\" 0 --> 6\n bar [4, 4, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\npost-quantum cryptography │ ████████████████████ 4\ndatasette │ ████████████████████ 4\nencryption │ ██████████░░░░░░░░░░ 2\ncryptography │ ██████████░░░░░░░░░░ 2\njensen huang │ ██████████░░░░░░░░░░ 2\nnvidia │ ██████████░░░░░░░░░░ 2\nnist │ █████░░░░░░░░░░░░░░░ 1\nsecurity │ █████░░░░░░░░░░░░░░░ 1\nai │ █████░░░░░░░░░░░░░░░ 1\ntransparency │ █████░░░░░░░░░░░░░░░ 1\n🏷️ 话题标签\npost-quantum cryptography(4) · datasette(4) · encryption(2) · cryptography(2) · jensen huang(2) · nvidia(2) · nist(1) · security(1) · ai(1) · transparency(1) · models(1) · anthropic(1) · curve p-384(1) · nsa(1) · data security(1) · privacy(1) · id verification(1) · breach(1) · data visualization(1) · plugin(1)\n \n🔒 安全\n1. Datasette 中的表创建与数据录入\nJoint Statement on Transition to Post-Quantum Cryptography — daringfireball.net · 8 小时前 · ⭐ 28/30\n中文摘要\n本文介绍了 Datasette 中创建表、插入和更新数据、修改表结构以及设置外键和多对多关系的功能。重点展示了新引入的为表设置“标签列”的能力，该功能允许用户通过模板定义如何显示关联记录的标识符，从而提升数据可视化和导航的便捷性。\nEnglish Summary\nThis article details creating tables, inserting/updating data, altering table structures, and setting up foreign key and many-to-many relationships in Datasette. It highlights the new \"label column\" feature, which allows users to define how associated records are identified using templates, enhancing data visualization and navigation.\n🏷️ post-quantum cryptography, NIST, encryption\n \n2. datasette-graphql 3.1a0 版本发布\nQuoting Matthew Prince — simonwillison.net · 19 小时前 · ⭐ 26/30\n中文摘要\ndatasette-graphql 插件发布了 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新显著增强了 Datasette GraphQL API 的安全性和可用性。\nEnglish Summary\nThe datasette-graphql plugin has released version 3.1a0, with the key improvement being that GraphQL queries now run as the signed-in actor. This ensures queries respect authentication settings for instances and tables, whether logged in via cookie or API token, enhancing security and usability.\n🏷️ post-quantum cryptography, encryption, security\n \n3. 隐私的“讨价还价”\nThe rehabilitation of a curve — johndcook.com · 11 小时前 · ⭐ 25/30\n中文摘要\n文章提出“隐私讨价还价”（privacy horse trading）的概念，强调数据隐私的评估并非孤立进行。一个字段是否构成 PHI（受保护健康信息）取决于包含该字段的数据集整体能否满足特定隐私要求。这种“讨价还价”的视角有助于更实际地处理数据隐私的权衡。\nEnglish Summary\nThe concept of \"privacy horse trading\" is introduced, emphasizing that data privacy assessment is not isolated. Whether a field constitutes PHI (Protected Health Information) depends on whether the dataset containing it can meet specific privacy requirements. This perspective facilitates practical privacy trade-offs.\n🏷️ post-quantum cryptography, Curve P-384, cryptography\n \n4. Datasette 1.0a47 版本发布\nPrepper Cryptography — johndcook.com · 1 天前 · ⭐ 25/30\n中文摘要\nDatasette 发布了 1.0a47 alpha 版本，引入多项新功能。其中，多对一关联记录现在以与多对多记录类似的方式在表页面上显示。此外，用户现在可以自定义表视图中列的显示顺序，并混合显示关联关系。\nEnglish Summary\nDatasette 1.0a47 alpha introduces several new features, including the representation of incoming many-to-one rows on the table page, similar to many-to-many rows. Users can now also rearrange the display order of columns in table views, mixing regular columns with relationship representations.\n🏷️ post-quantum cryptography, NSA, cryptography\n \n5. 议员们调查身份验证公司的数据安全\nLawmakers Probe Data Security at ID Verification Firms — krebsonsecurity.com · 1 天前 · ⭐ 25/30\n中文摘要\n美国国会议员正在调查领先的身份验证公司的数据安全和隐私实践，此前 IDScan.net 发生数据泄露，暴露了超过 1.53 亿美国和加拿大人驾照的数字扫描件。同时，一项研究发现，许多身份验证服务商未公开其图像处理和保留政策。\nEnglish Summary\nU.S. lawmakers are investigating the data security and privacy practices of leading identity verification companies following a data breach at IDScan.net that exposed digital scans of over 153 million driver's licenses from individuals in the U.S. and Canada. A concurrent study found that many vendors in the ID verification kiosk market do not publish their image handling and retention policies.\n🏷️ data security, privacy, ID verification, breach\n \n6. 隐私的讨价还价\nPrivacy horse trading — johndcook.com · 21 小时前 · ⭐ 21/30\n中文摘要\n一位潜在客户在电话中用“讨价还价”来形容数据隐私方面的权衡。作者认为这个比喻很贴切，因为无法孤立地回答“某数据是否为 PHI”的问题。当被问及某个字段是否为 PHI 时，实际含义是该数据集能否满足特定要求。\nEnglish Summary\nA prospective client used the term \"horse trading\" to describe trade-offs in data privacy. The author finds this analogy apt, as the question of whether a piece of data is PHI cannot be answered in isolation. When asked if a field is PHI, the real question is whether a dataset containing it can meet specific requirements.\n🏷️ data privacy, PHI, privacy trade-offs\n \n🛠 工具 / 开源\n7. Datasette Charts：Datasette 广告日第 2 天\nDatasette Charts: Datasette Advent Day 2 — simonwillison.net · 1 天前 · ⭐ 24/30\n中文摘要\nDatasette Charts 是一个新推出的 Datasette 插件，能够根据数据的形状自动建议图表。文章介绍了一个演示视频，展示了如何使用该插件探索 iNaturalist 的褐鹈鹕观测数据，并生成地图、折线图、条形图、日历热力图和箱形图等多种可视化图表。\nEnglish Summary\nDatasette Charts is a new plugin for Datasette that automatically suggests charts based on the shape of your data. The article introduces a demo video exploring iNaturalist sightings of brown pelicans using the plugin, generating visualizations like maps, line charts, bar charts, calendar heatmaps, and box charts.\n🏷️ Datasette, data visualization, plugin\n \n8. 本周源代码控制：2026 年 12 月 2 日\nThis Week in Source Control: 2 December 2026 — nesbitt.io · 1 天前 · ⭐ 22/30\n中文摘要\n本周源代码控制通讯汇总了版本控制和代码托管平台（forges）相关的最新发布、安全公告和文章。内容涵盖了源代码管理领域的最新动态和重要信息。\nEnglish Summary\nThis 'This Week in Source Control' newsletter compiles recent releases, advisories, and articles related to version control and code hosting platforms (forges). It covers the latest developments and important information in the field of source code management.\n🏷️ source control, version control, Git, releases\n \n9. 在 Datasette 中创建表和录入数据 (Datasette Advent Day 3)\nCreating tables and data entry in Datasette (Datasette Advent Day 3) — simonwillison.net · 43 分钟前 · ⭐ 21/30\n中文摘要\n本视频教程演示了如何在 Datasette 中创建数据表。它涵盖了插入和更新数据、修改表结构以及设置外键和多对多关系。此外，还介绍了为表设置“标签列”的新功能，这有助于更直观地展示数据。\nEnglish Summary\nThis video tutorial demonstrates how to create tables within Datasette. It covers inserting and updating data, altering table structures, and setting up foreign key and many-to-many relationships. Additionally, it introduces the new ability to set a \"label column\" for tables, enhancing data visualization.\n🏷️ Datasette, SQL, data entry\n \n10. datasette-graphql 3.1a0 发布\ndatasette-graphql 3.1a0 — simonwillison.net · 5 小时前 · ⭐ 21/30\n中文摘要\ndatasette-graphql 插件发布了 3.1a0 版本。此版本最显著的改进是 GraphQL 查询现在可以作为已登录的用户执行。这意味着查询能够处理需要身份验证的实例和表，无论用户是通过 Cookie 还是 API 令牌登录。\nEnglish Summary\nThe datasette-graphql plugin has released version 3.1a0. The most notable improvement in this release is that GraphQL queries now run as the signed-in user. This allows queries to handle instances and tables requiring authentication, regardless of whether the user logged in with a cookie or an API token.\n🏷️ Datasette, GraphQL, API\n \n11. datasette 1.0a47 发布\ndatasette 1.0a47 — simonwillison.net · 1 天前 · ⭐ 21/30\n中文摘要\nDatasette 发布了 1.0a47 预览版本，带来了多项新功能。其中，传入的多对一关系现在以与 Datasette 1.046 中的多对多关系相同的方式在表页面上显示。此外，用户现在可以重新排列表列的显示顺序，并混合关系列。\nEnglish Summary\nDatasette has released the 1.0a47 alpha version, introducing several new features. Incoming many-to-one rows are now displayed on the table page similarly to how many-to-many rows were handled in Datasette 1.046. Users can also rearrange the order of columns shown in tables, mixing relationship columns.\n🏷️ Datasette, database, release\n \n💡 观点 / 杂谈\n12. Jensen Huang 向议员闭门会议的完整准备陈述\nJensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers — daringfireball.net · 1 天前 · ⭐ 23/30\n中文摘要\n英伟达 CEO Jensen Huang 在提交给美国国会的一份准备陈述中，回应了关于公司出口管制合规性和芯片转移的担忧。他坚称英伟达遵守了所有适用的出口管制和国家安全法律，并且没有向已知会转移芯片的客户出售受限芯片。\nEnglish Summary\nIn a prepared statement submitted to U.S. Congress, NVIDIA CEO Jensen Huang addresses concerns regarding the company's export control compliance and chip diversion. He asserts that NVIDIA has complied with all applicable export control and national security laws and has not sold restricted chips to any customer believed to be diverting them.\n🏷️ Jensen Huang, NVIDIA, lawmakers\n \n13. Jensen Huang 在众议院外交事务委员会的笔录访谈中的五大要点\nTop Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee — daringfireball.net · 1 天前 · ⭐ 23/30\n中文摘要\n众议院外交事务委员会发布的一份新闻稿，总结了对英伟达 CEO Jensen Huang 的笔录访谈的五大要点。其中指出，Huang 在访谈中未能回忆起关于公司业务和向 Megaspeed 出售 AI 芯片数量等关键细节，尽管他有 27 天的准备时间。\nEnglish Summary\nA press release from the House Committee on Foreign Affairs outlines five key takeaways from a transcribed interview with NVIDIA CEO Jensen Huang. Notably, Huang reportedly could not recall key details about his business, such as the number of AI chips sold to Megaspeed, despite having 27 days to prepare for the interview.\n🏷️ Jensen Huang, NVIDIA, transcribed interview\n \n🤖 AI / ML\n14. PURL 和 VERS 规范在 Ruby 和 Go 中的实践\nAnthropic & OpenAI should release their secret internal models — dwarkesh.com · 1 天前 · ⭐ 26/30\n中文摘要\n本文探讨了在 Ruby 和 Go 语言中实现 PURL（Persistent Uniform Resource Locator）和 VERS（Version Range）规范时遇到的编码、命名、相等性判断以及版本范围解析等问题。通过实际开发经验，揭示了这些规范在落地过程中可能出现的挑战和解决方案。\nEnglish Summary\nThis article discusses the challenges encountered when implementing the PURL (Persistent Uniform Resource Locator) and VERS (Version Range) specifications in Ruby and Go, focusing on issues related to encoding, naming, equality, and version range parsing. It shares practical development insights into potential hurdles and solutions.\n🏷️ AI, transparency, models, Anthropic\n \n⚙️ 工程\n15. PURL 和 VERS 实践\nPURL and VERS in Practice — nesbitt.io · 13 小时前 · ⭐ 21/30\n中文摘要\n本文探讨了在 Ruby 和 Go 中实现 PURL 和 VERS 规范时遇到的编码、命名、相等性以及版本范围问题。这些问题在实际应用中对数据管理和兼容性至关重要。\nEnglish Summary\nThis article discusses encoding, naming, equality, and version range problems encountered when implementing the PURL and VERS specifications in Ruby and Go. These issues are crucial for data management and compatibility in practical applications.\n🏷️ PURL, VERS, versioning\n \n生成于 2026-12-04 00:43 | 扫描 82 源 → 获取 2508 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
+  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-05\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦AI与安全两大领域：AI云业务分拆预示着行业整合新趋势，而后量子加密的讨论则凸显了安全领域对未来挑战的积极应对。同时，开发者工具的持续优化，如Datasette的GraphQL和数据管理功能增强，也为技术落地提供了更便捷的途径。\n \n🏆 今日必读\n🥇 Datasette GraphQL 插件发布 3.1a0 版本\nJoint Statement on Transition to Post-Quantum Cryptography — daringfireball.net · 1 天前 · 🔒 安全\n中文摘要\nDatasette GraphQL API 端点插件发布 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新解决了 97 问题，增强了 Datasette 插件的安全性和灵活性。\nEnglish Summary\nThe Datasette GraphQL API endpoint plugin has released version 3.1a0. The key improvement is that GraphQL queries now run as the signed-in actor, respecting authentication for instances and tables. This means queries work whether the user is authenticated via cookie or API token, addressing issue 97 and enhancing security and flexibility.\n💡 为什么值得读: 了解 Datasette GraphQL 插件如何通过支持已登录用户执行查询来提升安全性和认证能力。\n💡 Why read it: Understand how the Datasette GraphQL plugin enhances security and authentication by allowing queries to run as the signed-in user.\n🏷️ post-quantum cryptography, NIST, encryption, industry collaboration\n🥈 Applied Digital 分拆其 AI 云业务\nThe GradScaler implosion: how filtered-out NaN gradients became NaN weights — gilesthomas.com · 13 小时前 · 🤖 AI / ML\n中文摘要\n数据中心托管公司 Applied Digital 在 2026 年 5 月进行了一项不同寻常的操作，将其 AI 云业务分拆为一家名为 ChronoScale 的独立公司。此次分拆通过与上市公司 EKSO Bionics Holdings 合并完成。此举标志着 Applied Digital 在 AI 基础设施领域的重要战略调整。\nEnglish Summary\nIn May 2026, data center colocation company Applied Digital spun off its AI cloud business into a separate entity named ChronoScale. This separation was achieved through a merger with the publicly traded EKSO Bionics Holdings. This strategic move signals a significant shift in Applied Digital's approach to the AI infrastructure market.\n💡 为什么值得读: 了解 Applied Digital 如何通过分拆其 AI 云业务来重塑其在 AI 基础设施市场的战略。\n💡 Why read it: Learn how Applied Digital is reshaping its strategy in the AI infrastructure market by spinning off its AI cloud business.\n🏷️ PyTorch, AMP, gradients, NaN\n🥉 HTML DOM addEventListener 会丢弃重复监听器\nAI mathematics does not rely on brute force — seangoedecke.com · 1 天前 · 🤖 AI / ML\n中文摘要\n一个有趣的细节是，HTML DOM 的 addEventListener 方法在添加重复的事件监听器时，会自动丢弃后续的重复项。这意味着即使尝试多次添加同一个事件处理函数到同一个元素上，实际生效的也只有一个。这个特性在处理事件时可以避免不必要的重复执行。\nEnglish Summary\nA fun fact about the HTML DOM is that addEventListener discards duplicate event listeners. If you attempt to add the same event handler function to an element multiple times, only the first one will be registered and executed. This behavior prevents unintended duplicate executions of event handlers.\n💡 为什么值得读: 了解 addEventListener 的一个鲜为人知的特性，即它会自动处理重复的事件监听器，从而简化事件处理。\n💡 Why read it: Discover a lesser-known behavior of addEventListener where it automatically handles duplicate event listeners, simplifying event handling.\n🏷️ AI mathematics, brute force, AI creativity, deep learning\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🔒 安全\" : 4\n \"🛠 工具 / 开源\" : 3\n \"⚙️ 工程\" : 3\n \"🤖 AI / ML\" : 2\n \"💡 观点 / 杂谈\" : 2\n \"📝 其他\" : 1\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"post-quantum cryptography\", \"datasette\", \"cryptography\", \"nist\", \"encryption\", \"database\", \"ai\", \"industry collaboration\", \"pytorch\", \"amp\", \"gradients\", \"nan\"]\n y-axis \"出现次数\" 0 --> 5\n bar [3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\npost-quantum cryptography │ ████████████████████ 3\ndatasette │ ████████████████████ 3\ncryptography │ ████████████████████ 3\nnist │ █████████████░░░░░░░ 2\nencryption │ █████████████░░░░░░░ 2\ndatabase │ █████████████░░░░░░░ 2\nai │ █████████████░░░░░░░ 2\nindustry collaboration │ ███████░░░░░░░░░░░░░ 1\npytorch │ ███████░░░░░░░░░░░░░ 1\namp │ ███████░░░░░░░░░░░░░ 1\n🏷️ 话题标签\npost-quantum cryptography(3) · datasette(3) · cryptography(3) · nist(2) · encryption(2) · database(2) · ai(2) · industry collaboration(1) · pytorch(1) · amp(1) · gradients(1) · nan(1) · ai mathematics(1) · brute force(1) · ai creativity(1) · deep learning(1) · webassembly(1) · security(1) · data entry(1) · sql(1)\n \n🔒 安全\n1. Datasette GraphQL 插件发布 3.1a0 版本\nJoint Statement on Transition to Post-Quantum Cryptography — daringfireball.net · 1 天前 · ⭐ 28/30\n中文摘要\nDatasette GraphQL API 端点插件发布 3.1a0 版本，核心改进是 GraphQL 查询现在可以作为已登录用户（actor）执行。这意味着查询将尊重实例和表的认证设置，无论是通过 cookie 还是 API token 登录。此更新解决了 97 问题，增强了 Datasette 插件的安全性和灵活性。\nEnglish Summary\nThe Datasette GraphQL API endpoint plugin has released version 3.1a0. The key improvement is that GraphQL queries now run as the signed-in actor, respecting authentication for instances and tables. This means queries work whether the user is authenticated via cookie or API token, addressing issue 97 and enhancing security and flexibility.\n🏷️ post-quantum cryptography, NIST, encryption, industry collaboration\n \n2. Pluralistic：监管的快与慢\nI Have Post-Quantum Depression — miguelgrinberg.com · 18 小时前 · ⭐ 25/30\n中文摘要\n本期 Pluralistic 文章探讨了监管的“快”与“慢”两种模式，并强调了竞争与执法如何相互促进。文章还涉及了密码学、加拿大秘密警察、瑞士政府对文件共享的态度、电子假冒品、Duded-up fleas 以及海盗治理冰岛等多个话题，并列出了作者的近期和未来活动。\nEnglish Summary\nThis Pluralistic post discusses the 'fast' and 'slow' approaches to regulation, highlighting how competition and enforcement strengthen each other. It also touches upon cryptography, Canada's secret police, Swiss government's stance on file-sharing, 'counterfeit electronics', Duded-up fleas, and pirates governing Iceland, alongside author's appearances and recent books.\n🏷️ post-quantum cryptography, encryption, security, AI\n \n3. 一条曲线的“复兴”\nThe rehabilitation of a curve — johndcook.com · 1 天前 · ⭐ 25/30\n中文摘要\n文章聚焦于 NSA 在其后量子加密 (PQC) 建议中提到的“对所有分类级别使用 Curve P-384”这一细节。作者深入探讨了 P-384 曲线背后的历史故事，解释了这一看似晦涩的技术术语对大多数人而言可能并不熟悉，并暗示了该曲线可能经历了一个从被忽视到被重新重视的过程。\nEnglish Summary\nThe article focuses on the detail mentioned in the NSA's post-quantum cryptography (PQC) recommendation: 'Use Curve P-384 for all classification levels.' The author delves into the historical story behind the P-384 curve, explaining why this seemingly obscure technical term might be unfamiliar to most people and suggesting that the curve may have undergone a process of being overlooked and then re-emphasized.\n🏷️ post-quantum cryptography, Curve P-384, NIST, cryptography\n \n4. 可视化后量子密钥大小\nVisualizing post-quantum key sizes — johndcook.com · 15 小时前 · ⭐ 24/30\n中文摘要\n作者通过生成当前和后量子密钥对，并将其编码为 QR 码的方式，直观地展示了两者在大小上的差异。例如，ML-KEM-768 私钥比当前密钥更大。这种可视化方法有助于公众更清晰地理解后量子密码学迁移所带来的存储和传输开销。\nEnglish Summary\nThe author visually demonstrates the size difference between current and post-quantum keys by generating key pairs and encoding them into QR codes. For instance, the ML-KEM-768 private key is larger than current keys. This visualization method helps the public more clearly understand the storage and transmission overhead associated with the transition to post-quantum cryptography.\n🏷️ post-quantum, cryptography, key sizes, QR codes\n \n🛠 工具 / 开源\n5. PURL 和 VERS 在 Ruby 和 Go 中的实践\nDatasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) — simonwillison.net · 7 小时前 · ⭐ 25/30\n中文摘要\n文章探讨了在 Ruby 和 Go 语言中实现 PURL (Persistent Uniform Resource Locator) 和 VERS (Version) 规范时遇到的编码、命名、相等性以及版本范围问题。作者分享了在实际应用中解决这些挑战的经验和技术方案。\nEnglish Summary\nThis article delves into the practical challenges encountered when implementing the PURL (Persistent Uniform Resource Locator) and VERS (Version) specifications in Ruby and Go. It covers issues related to encoding, naming, equality, and version range problems, offering insights from real-world application.\n🏷️ Datasette, WebAssembly, database\n \n6. 在 Datasette 中创建表和数据录入（Datasette Advent Day 3）\nCreating tables and data entry in Datasette (Datasette Advent Day 3) — simonwillison.net · 1 天前 · ⭐ 25/30\n中文摘要\n本视频教程演示了如何在 Datasette 中执行创建表、插入和更新数据、修改表结构等操作。此外，还介绍了如何设置外键和多对多关系，以及利用新增的“标签列”功能来优化表的显示。这些功能增强了 Datasette 作为数据管理和探索工具的易用性和灵活性。\nEnglish Summary\nThis video tutorial demonstrates how to create tables, insert and update data, and alter table structures within Datasette. It also covers setting up foreign keys and many-to-many relationships, as well as utilizing the new 'label column' feature to optimize table display. These functionalities enhance Datasette's usability and flexibility as a data management and exploration tool.\n🏷️ Datasette, data entry, SQL, database\n \n7. Datasette-GraphQL 3.1a0 版本发布\ndatasette-graphql 3.1a0 — simonwillison.net · 1 天前 · ⭐ 24/30\n中文摘要\nDatasette GraphQL API 端点插件 3.1a0 版本发布。此版本最显著的改进是 GraphQL 查询现在可以作为已登录的用户运行，从而支持需要身份验证的实例和表。这意味着无论是通过 Cookie 还是 API Token 登录的用户，其 GraphQL 查询都能正常工作。此更新解决了 97 号问题，增强了插件的安全性和可用性。\nEnglish Summary\nDatasette GraphQL API endpoint plugin version 3.1a0 has been released. The most notable feature is that GraphQL queries now run as the signed-in actor. This allows queries to work on instances and tables that require authentication, whether the actor signed in with a cookie or an API token. This update addresses issue 97, enhancing security and usability.\n🏷️ Datasette, GraphQL, API, plugin\n \n⚙️ 工程\n8. Talk Python：你好 Python 3.15，现在我们可以使用 3.11 了\nTalk Python: Hello Python 3.15, now we can use 3.11 — simonwillison.net · 7 小时前 · ⭐ 24/30\n中文摘要\n作者作为嘉宾参与了最新一期的 Talk Python 播客，与 Michael Kennedy 讨论了多个话题。其中包括 Datasette Lite 和 Datasette Agent，以及作者关于 Python 3.15 版本为何能使用 Python 3.11 的文章。播客内容涵盖了 Python 生态系统和相关工具的最新进展。\nEnglish Summary\nThe author is a guest on the latest episode of the Talk Python podcast with Michael Kennedy, discussing various topics. These include Datasette Lite and Datasette Agent, as well as the author's post on why Python 3.15 can now use Python 3.11. The podcast covers recent developments in the Python ecosystem and related tools.\n🏷️ Python, podcast, programming\n \n9. 趣味知识：HTML DOM addEventListener 会丢弃重复项\nFun fact: HTML DOM addEventListener discards duplicates — devblogs.microsoft.com/oldnewthing · 16 小时前 · ⭐ 22/30\n中文摘要\n您是否知道，在 HTML DOM 中，addEventListener 方法会智能地丢弃重复的事件监听器？这意味着您无法为同一个元素、同一个事件类型添加两次相同的监听函数。虽然这在某些情况下可以防止意外行为，但如果您确实需要多次添加，则需要采取额外的处理方式。这一特性是 Web 开发中的一个有趣细节。\nEnglish Summary\nA fun fact about the HTML DOM is that the addEventListener method discards duplicate event listeners. This means you cannot add the same listener function to the same element for the same event type twice. While this can prevent unintended behavior, it requires extra steps if you intentionally need to add it multiple times. This is an interesting detail in web development.\n🏷️ DOM, addEventListener, JavaScript, web development\n \n10. PURL 和 VERS 的实际应用\nPURL and VERS in Practice — nesbitt.io · 1 天前 · ⭐ 22/30\n中文摘要\n本文探讨了在 Ruby 和 Go 语言中实现 PURL 和 VERS 规范时遇到的编码、命名、相等性以及版本范围等问题。作者分享了在实际开发过程中遇到的挑战和解决方案，为开发者提供了关于如何有效处理这些规范的实践经验。这对于需要处理包管理和版本控制的开发者来说非常有价值。\nEnglish Summary\nThis article discusses the practical challenges encountered when implementing the PURL and VERS specifications in Ruby and Go. It covers issues related to encoding, naming, equality, and version ranges. The author shares insights and solutions derived from practical development experiences, offering valuable guidance for developers dealing with package management and version control.\n🏷️ PURL, VERS, versioning, Ruby\n \n🤖 AI / ML\n11. Applied Digital 分拆其 AI 云业务\nThe GradScaler implosion: how filtered-out NaN gradients became NaN weights — gilesthomas.com · 13 小时前 · ⭐ 26/30\n中文摘要\n数据中心托管公司 Applied Digital 在 2026 年 5 月进行了一项不同寻常的操作，将其 AI 云业务分拆为一家名为 ChronoScale 的独立公司。此次分拆通过与上市公司 EKSO Bionics Holdings 合并完成。此举标志着 Applied Digital 在 AI 基础设施领域的重要战略调整。\nEnglish Summary\nIn May 2026, data center colocation company Applied Digital spun off its AI cloud business into a separate entity named ChronoScale. This separation was achieved through a merger with the publicly traded EKSO Bionics Holdings. This strategic move signals a significant shift in Applied Digital's approach to the AI infrastructure market.\n🏷️ PyTorch, AMP, gradients, NaN\n \n12. HTML DOM addEventListener 会丢弃重复监听器\nAI mathematics does not rely on brute force — seangoedecke.com · 1 天前 · ⭐ 26/30\n中文摘要\n一个有趣的细节是，HTML DOM 的 addEventListener 方法在添加重复的事件监听器时，会自动丢弃后续的重复项。这意味着即使尝试多次添加同一个事件处理函数到同一个元素上，实际生效的也只有一个。这个特性在处理事件时可以避免不必要的重复执行。\nEnglish Summary\nA fun fact about the HTML DOM is that addEventListener discards duplicate event listeners. If you attempt to add the same event handler function to an element multiple times, only the first one will be registered and executed. This behavior prevents unintended duplicate executions of event handlers.\n🏷️ AI mathematics, brute force, AI creativity, deep learning\n \n💡 观点 / 杂谈\n13. 黄仁勋在国会听证会前的一周过得非常糟糕\nJensen Huang’s Week Before Congress Went Terribly — daringfireball.net · 6 小时前 · ⭐ 24/30\n中文摘要\n该链接指向一段 76 秒的视频剪辑，内容是英伟达 CEO 黄仁勋在参议院银行委员会的听证会证词。视频片段显示，参议员 Mark Warner 提问黄仁勋是否知道总统及其家人是其公司的大额投资者。这暗示了在国会听证会前，黄仁勋可能面临着与政治和投资相关的敏感问题。\nEnglish Summary\nThis link points to a 76-second video clip of Nvidia CEO Jensen Huang testifying before the Senate Banking Committee. The clip shows Senator Mark Warner questioning Huang about his awareness of the President and his family being significant investors in his company. This suggests Huang may have faced sensitive questions related to politics and investments in the week leading up to the congressional hearing.\n🏷️ Jensen Huang, Congress, AI\n \n14. Pluralistic：监管，快速与缓慢 (2026年12月04日)\nPluralistic: Regulating, fast and slow (04 Dec 2026) — pluralistic.net · 18 小时前 · ⭐ 20/30\n中文摘要\n本期链接聚焦“监管，快速与缓慢”这一主题，探讨了竞争与执法如何相互促进。文章还涉及了令人愉悦的奇思妙想，以及关于密码学、加拿大秘密警察酷刑、瑞士政府对文件共享的态度、什么是“假冒电子产品”等话题。此外，还提到了关于伪装的跳蚤、退伍军人与 DAPL 的关系，以及海盗被邀请治理冰岛的事件。\nEnglish Summary\nToday's links explore the theme of 'Regulating, fast and slow,' examining how competition and enforcement strengthen each other. The article also touches upon delightful curiosities and various topics including cryptography, Canadian secret police torture, the Swiss government's stance on file-sharing, and the concept of 'counterfeit electronics.' It also mentions topics like disguised fleas and veterans' involvement with DAPL.\n🏷️ regulation, competition, enforcement, cryptography\n \n📝 其他\n15. Applied Digital 的一项特殊举措：拆分云业务\nPremium: The Applied Digital Files — wheresyoured.at · 15 小时前 · ⭐ 23/30\n中文摘要\n2026 年 5 月，数据中心托管公司 Applied Digital 采取了一项不同寻常的举措。尽管该公司同时拥有租赁 AI 数据中心和销售 AI 计算能力两项业务，但它决定通过与上市公司 EKSO Bionics Holdings 合并，将其云业务分离出来，成立一家名为 ChronoScale 的独立公司。这一战略调整旨在优化资源配置和业务发展方向。\nEnglish Summary\nIn May 2026, data center colocation company Applied Digital took an unusual step. Despite having both a business renting AI data centers and selling AI compute, it decided to separate its cloud business. This was achieved through a merger with EKSO Bionics Holdings, a publicly-traded California-based company, creating a new entity named ChronoScale.\n🏷️ Applied Digital, data center, AI compute\n \n生成于 2026-12-05 07:06 | 扫描 81 源 → 获取 2478 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
   <script>
     const text = JSON.parse(document.getElementById('speech-text').textContent);
     const statusEl = document.getElementById('status');
