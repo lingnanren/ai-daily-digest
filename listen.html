@@ -52,199 +52,203 @@
   <main class="shell">
     <article class="card">
       <p>🎧 <a href="https://lingnanren.github.io/ai-daily-digest/listen.html">点这里朗读今日日报</a></p>
-<h1>📰 AI 博客每日精选 — 2026-12-09</h1>
+<h1>📰 AI 博客每日精选 — 2026-12-10</h1>
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 <h2>📝 今日看点</h2>
-<p>今日技术看点聚焦两大趋势：AI 商业化与安全边界的博弈。一方面，AI 助手的“意见”可能掺杂商业利益，用户需警惕信息来源；另一方面，AI 安全防护升级，如 Anthropic 禁止利用 Claude 破解密码学，而 macOS 14.3 的安全警告机制则引发了关于用户体验与实际保护效果的讨论。同时，开发者工具链也在持续演进，从 Node.js 安全模块到设备端语音转文本，都在不断提升效率与安全性。</p>
+<p>今日技术看点聚焦人工智能的赋能与应用：大型语言模型（LLMs）正以前所未有的方式降低副项目启动门槛，而Datasette等工具则在AI驱动的技术搜索和数据管理方面提供新思路。同时，苹果在AI策略上的调整引发讨论，而NASA的最新太空望远镜图像则展现了科技探索的无限可能。</p>
 <hr>
 <h2>🏆 今日必读</h2>
-<p>🥇 <strong>macOS 14.3 的新警告：‘两步前进，尴尬后退？’</strong></p>
-<p><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a> — krebsonsecurity.com · 10 小时前 · 🔒 安全</p>
+<p>🥇 <strong>Datasette 1.0 Alpha 48 发布：增强的表过滤和 API 令牌管理</strong></p>
+<p><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a> — krebsonsecurity.com · 1 天前 · 🔒 安全</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>macOS 14.3 在系统和应用保护覆盖方面引入了新的警告机制，但其设计被批评为过于激进，可能适得其反。作者认为，当所有事物都伴随警告时，警告本身就失去了意义。这种用户不友好的界面设计，即使出于保护目的，也容易引起用户反感。苹果在用户界面设计上应更注重平衡，避免过度干预。</blockquote>
+<blockquote>Datasette 1.0 Alpha 系列迎来一次重要的功能更新。新版本引入了一个改进的表过滤表单，现在支持对外部键和常用值的自动完成搜索。此外，创建受限 API 令牌的用户界面也得到了显著优化，允许更精细地控制权限。这些更新旨在提升 Datasette 的数据探索和管理能力。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>macOS 14.3 introduces a new warning indicator for 'System &amp; App Protection Override,' which is criticized for being overly aggressive and potentially counterproductive. The author argues that if everything has a warning, nothing has a warning. This user-hostile UI, even with protective intentions, can breed resentment. Apple's approach to UI design needs to strike a better balance and avoid excessive intervention.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 深入分析了 macOS 新安全警告机制的潜在弊端及其对用户体验的影响。</p>
-<p>💡 <strong>Why read it</strong>: Provides an in-depth analysis of the potential drawbacks of macOS's new security warning mechanism and its impact on user experience.</p>
-<p>🏷️ microsoft, vulnerabilities, exchange, zero-day</p>
-<p>🥈 <strong>macOS 14.3 的‘系统与应用保护覆盖’实时活动指示器</strong></p>
-<p><a href="https://keygen.sh/blog/announcing-post-quantum-signatures/">Announcing post-quantum signatures</a> — keygen.sh · 1 天前 · 🔒 安全</p>
+<blockquote>Datasette 1.0 alpha 48 introduces significant enhancements to its alpha series. A new table filter form now features autocomplete search against foreign keys and common values, improving data exploration. The UI for creating restricted API tokens has been greatly improved, allowing for more granular permission control. These updates aim to streamline data management and access within Datasette.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 了解 Datasette 最新版本在数据过滤和 API 安全方面的关键改进。</p>
+<p>💡 <strong>Why read it</strong>: Understand key improvements in Datasette's latest release regarding data filtering and API security.</p>
+<p>🏷️ Microsoft, vulnerabilities, zero-day, Exchange</p>
+<p>🥈 <strong>Datasette JSON API 详解 (Datasette Advent Day 8)</strong></p>
+<p><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a> — simonwillison.net · 6 小时前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>macOS 14.3 引入了一个新的实时活动指示器，用于标记‘系统与应用保护覆盖’。这一功能旨在提高透明度，让用户了解何时系统保护被绕过或修改。然而，当所有操作都伴随警告时，这种机制的有效性会大打折扣，可能导致用户对重要安全提示产生麻木感。文章暗示，这种设计可能需要进一步的调整以确保其有效性。</blockquote>
+<blockquote>本文通过视频形式介绍了 Datasette 1.0 Alpha 版的 JSON API，该 API 支持数据的读取和修改。数据修改功能需要 API 密钥进行授权，视频演示了如何创建具有特定权限的 API 密钥，以代表用户执行操作。这为程序化访问和管理 Datasette 中的数据提供了强大的接口。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>macOS 14.3 now features a Live Activity indicator for 'System &amp; App Protection Override,' aiming to inform users when system protections are bypassed or modified. The article critiques this approach, stating that if everything gets a warning, nothing gets a warning, potentially leading to user desensitization. This design choice raises questions about its effectiveness in truly alerting users to critical security events.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 探讨了 macOS 新安全指示器在实际应用中可能遇到的问题及其对用户安全意识的影响。</p>
-<p>💡 <strong>Why read it</strong>: Explores the practical challenges of macOS's new security indicator and its potential impact on user security awareness.</p>
-<p>🏷️ post-quantum cryptography, signatures, ML-DSA-87, CNSA</p>
-<p>🥉 <strong>谁为你的助手意见付费？</strong></p>
-<p><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town publishes SQLite databases via AT Protocol and Bluesky</a> — simonwillison.net · 6 小时前 · 🛠 工具 / 开源</p>
+<blockquote>This video introduces the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. Data modifications require API keys for authorization, and the video demonstrates creating API keys with specific permissions to act on behalf of users. This provides a powerful interface for programmatic access and management of data within Datasette.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 学习如何使用 Datasette 的 JSON API 进行数据读写和精细化权限管理。</p>
+<p>💡 <strong>Why read it</strong>: Learn how to leverage Datasette's JSON API for data read/write operations and granular permission management.</p>
+<p>🏷️ Claude, AI alignment, reasoning</p>
+<p>🥉 <strong>技术搜索的结构</strong></p>
+<p><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a> — simonwillison.net · 14 小时前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章指出，广告和宣传的本质是相同的技术，只是在数字时代，机器将两者的执行和支付流程合并了。这意味着，我们现在看到的许多AI助手的‘意见’或推荐，可能已经不再是纯粹的、无偏见的建议，而是受到了商业利益的驱动。这种合并使得区分信息来源的真实意图变得更加困难。</blockquote>
+<blockquote>技术搜索被视为一种信息收集过程，旨在通过缩小潜在选项空间来高效地解决新技术的创造问题。这种方法论将技术创新类比为一种搜索活动，强调信息在引导和优化发现过程中的关键作用。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This piece argues that advertising and propaganda have always employed the same techniques, with digital machines now merging the checkout process for both. This implies that many opinions or recommendations from AI assistants are no longer purely unbiased but are influenced by commercial interests. The merging of these functions makes it harder to discern the true intent behind the information presented.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 揭示了数字时代AI助手意见背后可能存在的商业驱动力，引发对信息中立性的思考。</p>
-<p>💡 <strong>Why read it</strong>: Reveals the potential commercial drivers behind AI assistant opinions in the digital age, prompting reflection on information neutrality.</p>
-<p>🏷️ datasette, sqlite, at protocol, bluesky</p>
+<blockquote>Technological search is framed as an information-gathering process, efficiently solving the problem of creating new technology by narrowing down the space of possible options. This methodology likens technological innovation to a search activity, emphasizing the crucial role of information in guiding and optimizing the discovery process.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 理解将技术创新视为信息搜索过程的理论框架。</p>
+<p>💡 <strong>Why read it</strong>: Understand the theoretical framework of viewing technological innovation as an information search process.</p>
+<p>🏷️ LLM, Datasette, local AI</p>
 <hr>
 <h2>📊 数据概览</h2>
-<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>82/92</td><td>2513 篇 → 44 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
+<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>82/92</td><td>2513 篇 → 39 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
 <h3>分类分布</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>pie showData
     title "文章分类分布"
-    "🛠 工具 / 开源" : 6
-    "🔒 安全" : 5
+    "🛠 工具 / 开源" : 5
+    "🤖 AI / ML" : 3
     "💡 观点 / 杂谈" : 3
-    "🤖 AI / ML" : 1</code></pre></div>
+    "⚙️ 工程" : 2
+    "🔒 安全" : 1
+    "📝 其他" : 1</code></pre></div>
 <h3>高频关键词</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>xychart-beta horizontal
     title "高频关键词"
-    x-axis ["datasette", "ai", "sqlite", "apple", "privacy", "macos", "user experience", "microsoft", "vulnerabilities", "exchange", "zero-day", "post-quantum cryptography"]
-    y-axis "出现次数" 0 --&gt; 5
-    bar [3, 3, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]</code></pre></div>
+    x-axis ["datasette", "sqlite", "llm", "ai", "macos", "microsoft", "vulnerabilities", "zero-day", "exchange", "claude", "ai alignment", "reasoning"]
+    y-axis "出现次数" 0 --&gt; 6
+    bar [4, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]</code></pre></div>
 <div class="details">
 <p class="summary">📈 纯文本关键词图（终端友好）</p>
-<div class="code-wrap"><pre><code>datasette       │ ████████████████████ 3
-ai              │ ████████████████████ 3
-sqlite          │ █████████████░░░░░░░ 2
-apple           │ █████████████░░░░░░░ 2
-privacy         │ █████████████░░░░░░░ 2
-macos           │ █████████████░░░░░░░ 2
-user experience │ █████████████░░░░░░░ 2
-microsoft       │ ███████░░░░░░░░░░░░░ 1
-vulnerabilities │ ███████░░░░░░░░░░░░░ 1
-exchange        │ ███████░░░░░░░░░░░░░ 1</code></pre></div>
+<div class="code-wrap"><pre><code>datasette       │ ████████████████████ 4
+sqlite          │ ███████████████░░░░░ 3
+llm             │ ██████████░░░░░░░░░░ 2
+ai              │ ██████████░░░░░░░░░░ 2
+macos           │ ██████████░░░░░░░░░░ 2
+microsoft       │ █████░░░░░░░░░░░░░░░ 1
+vulnerabilities │ █████░░░░░░░░░░░░░░░ 1
+zero-day        │ █████░░░░░░░░░░░░░░░ 1
+exchange        │ █████░░░░░░░░░░░░░░░ 1
+claude          │ █████░░░░░░░░░░░░░░░ 1</code></pre></div>
 </div>
 <h3>🏷️ 话题标签</h3>
-<p><strong>datasette</strong>(3) · <strong>ai</strong>(3) · <strong>sqlite</strong>(2) · apple(2) · privacy(2) · macos(2) · user experience(2) · microsoft(1) · vulnerabilities(1) · exchange(1) · zero-day(1) · post-quantum cryptography(1) · signatures(1) · ml-dsa-87(1) · cnsa(1) · at protocol(1) · bluesky(1) · data exploration(1) · release(1) · siri(1)</p>
+<p><strong>datasette</strong>(4) · <strong>sqlite</strong>(3) · <strong>llm</strong>(2) · ai(2) · macos(2) · microsoft(1) · vulnerabilities(1) · zero-day(1) · exchange(1) · claude(1) · ai alignment(1) · reasoning(1) · local ai(1) · at protocol(1) · bluesky(1) · work(1) · automation(1) · gamification(1) · llms(1) · side projects(1)</p>
 <hr>
 <h2>🛠 工具 / 开源</h2>
-<h3>1. 谁为你的助手意见付费？</h3>
-<p><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town publishes SQLite databases via AT Protocol and Bluesky</a> — <strong>simonwillison.net</strong> · 6 小时前 · ⭐ 25/30</p>
+<h3>1. 纽约的风险投资家需要爱自己</h3>
+<p><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town publishes SQLite databases via AT Protocol and Bluesky</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章指出，广告和宣传的本质是相同的技术，只是在数字时代，机器将两者的执行和支付流程合并了。这意味着，我们现在看到的许多AI助手的‘意见’或推荐，可能已经不再是纯粹的、无偏见的建议，而是受到了商业利益的驱动。这种合并使得区分信息来源的真实意图变得更加困难。</blockquote>
+<blockquote>作者对纽约市科技社区的长期支持者和导师身份，表达了对部分风险投资家缺乏自信的失望。他认为，一些纽约的投资人为了获得硅谷巨头的认可而降低姿态，而这些硅谷巨头却似乎不欣赏纽约的城市特质和价值观。作者呼吁纽约的投资人应重拾自信，并为本地科技生态的繁荣做出贡献。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This piece argues that advertising and propaganda have always employed the same techniques, with digital machines now merging the checkout process for both. This implies that many opinions or recommendations from AI assistants are no longer purely unbiased but are influenced by commercial interests. The merging of these functions makes it harder to discern the true intent behind the information presented.</blockquote>
-<p>🏷️ datasette, sqlite, at protocol, bluesky</p>
+<blockquote>Drawing on decades of experience supporting and mentoring New York City's tech community, the author expresses disappointment with some venture capitalists who appear to lack self-esteem. He observes that some NYC investors are seeking approval from Silicon Valley tycoons who seem to disdain the city and its values. The author urges NYC investors to regain confidence and contribute to the thriving of the local tech ecosystem.</blockquote>
+<p>🏷️ Datasette, SQLite, AT Protocol, Bluesky</p>
 <hr>
-<h3>2. 宣布 Helmet v9</h3>
-<p><a href="https://simonwillison.net/2026/Dec/9/datasette/">datasette 1.0a48</a> — <strong>simonwillison.net</strong> · 4 小时前 · ⭐ 24/30</p>
+<h3>2. datasette-llama-server-mac 1.1.1a0 发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/">datasette-llama-server-mac 1.1.1a0</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 23/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Helmet.js 的主要版本 v9 已发布，这是一个用于设置安全相关 HTTP 头部的 Node.js 模块。新版本包含一些破坏性更改，但预计不会对大多数用户造成问题。主要更新包括弃用不再支持的 Node.js 版本，并收紧了对无效/不寻常输入的处理。用户可以查阅完整的更新日志以了解详细信息。</blockquote>
+<blockquote>datasette-llama-server-mac 1.1.1a0 是一个用于 macOS 的插件，它打包了 llama.cpp 的最新编译的 llama-server 二进制文件。该插件是为了方便在演示视频中使用 <code>uvx</code> 命令一键启动本地 LLM 服务，从而支持在 Datasette 中运行本地模型。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Helmet.js, a module for setting security-related HTTP headers, has released its major version v9. This update includes breaking changes, such as dropping unsupported Node.js versions and tightening input validation, though these are not expected to cause widespread issues. A detailed changelog is available for a full overview of the updates.</blockquote>
-<p>🏷️ datasette, sqlite, data exploration, release</p>
+<blockquote>datasette-llama-server-mac 1.1.1a0 is a plugin for macOS that bundles the latest compiled macOS binary of llama-server from llama.cpp. This plugin facilitates the one-liner <code>uvx</code> command for launching local LLM services, enabling local model execution within Datasette.</blockquote>
+<p>🏷️ datasette-llama-server-mac, LLM, macOS</p>
 <hr>
-<h3>3. Datasette JSON API (Datasette Advent Day 8)</h3>
-<p><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">The Datasette JSON API (Datasette Advent Day 8)</a> — <strong>simonwillison.net</strong> · 10 小时前 · ⭐ 24/30</p>
+<h3>3. 简单自托管的开放徽章 (V2)</h3>
+<p><a href="https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/">Simple Self-Sovereign OpenBadges (V2)</a> — <strong>shkspr.mobi</strong> · 1 天前 · ⭐ 23/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>这篇内容介绍了 Datasette 1.0 alpha 的 JSON API，支持数据的读取和修改。数据修改功能需要 API 密钥，并演示了如何创建具有特定权限的 API 密钥，方便用户安全地管理数据。</blockquote>
+<blockquote>文章提供了一种极其简单的方式来使用 V2 标准托管和颁发自己的“开放徽章”（OpenBadges）。这种方法完全免费，无需支付任何提供商的费用，即可生成、存储和颁发包含可验证声明的图像和链接，大大降低了开放徽章的使用门槛。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This content introduces the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. Data modifications require API keys, and the article demonstrates creating API keys with specific permissions for secure data management.</blockquote>
-<p>🏷️ datasette, json api, data modification, video</p>
+<blockquote>This article presents an extremely simple method for hosting and issuing your own 'OpenBadges' using the V2 standard, entirely for free. It eliminates the need for paid providers to generate, store, or issue badges, allowing users to issue images and links containing Verifiable Claims with minimal fuss.</blockquote>
+<p>🏷️ OpenBadges, self-sovereign identity, verifiable claims, digital credentials</p>
 <hr>
-<h3>4. Earshot：设备上的语音转文本</h3>
-<p><a href="https://simonwillison.net/2026/Dec/8/earshot/">Earshot: speech to text that stays on your device</a> — <strong>simonwillison.net</strong> · 12 小时前 · ⭐ 24/30</p>
+<h3>4. Datasette 1.0a48 版本发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/9/datasette/">datasette 1.0a48</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 23/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Earshot 是一个能在设备上运行的语音转文本（STT）解决方案，旨在解决大型 STT 模型（如 Cohere Transcript 2 Nano，933MB）在浏览器中通过 WebAssembly 运行的局限性。该项目利用 Opus 5.5 实现了更轻量级的本地化 STT。</blockquote>
+<blockquote>Datasette alpha 系列迎来又一次重要的功能发布。新版本引入了表格筛选表单，支持基于外键和常用值的自动完成搜索功能。此外，还改进了创建受限 API 令牌的用户界面。此次更新为用户提供了更强大的数据管理和访问控制能力。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Earshot is a device-resident speech-to-text (STT) solution designed to overcome the limitations of large STT models (like Cohere Transcript 2 Nano, 933MB) running via WebAssembly in browsers. It leverages Opus 5.5 for more lightweight, on-device transcription.</blockquote>
-<p>🏷️ speech to text, on-device, earshot, privacy</p>
+<blockquote>Datasette alpha series receives another substantial feature release. The new version introduces a table filter form with autocomplete search against foreign keys and common values. It also features a much-improved UI for creating restricted API tokens, enhancing data management and access control capabilities.</blockquote>
+<p>🏷️ Datasette, SQLite, release, data exploration</p>
 <hr>
-<h3>5. 宣布 Helmet v9</h3>
-<p><a href="https://evanhahn.com/helmet-9/">Announcing Helmet v9</a> — <strong>evanhahn.com</strong> · 1 天前 · ⭐ 23/30</p>
+<h3>5. Datasette JSON API 介绍（Datasette Advent Day 8）</h3>
+<p><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">The Datasette JSON API (Datasette Advent Day 8)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 23/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Helmet.js 的开发者高兴地宣布了其安全相关 HTTP 头部设置模块的下一个主要版本 v9。此版本包含一些重要的更新，例如移除了不再支持的 Node.js 版本，并加强了对无效或异常输入的处理。尽管存在一些可能引起兼容性问题的重大变更，但作者预计大多数用户不会受到影响。</blockquote>
+<blockquote>这篇内容是一段视频介绍，重点讲解了 Datasette 1.0 alpha 版的 JSON API。视频演示了如何使用该 API 来读取和修改数据。由于数据修改需要 API 密钥，因此视频还展示了创建 API 密钥的新界面，允许用户指定账户权限的子集或全部权限。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The developer of Helmet.js is pleased to announce the next major version, v9, of their module for setting security-related HTTP headers. This release includes significant updates such as dropping unsupported Node.js versions and tightening handling of invalid or unusual inputs. While there are breaking changes, the author anticipates minimal impact for most users.</blockquote>
-<p>🏷️ Helmet.js, security headers, Node.js, web development</p>
-<hr>
-<h3>6. 本周源码控制：2026 年 12 月 9 日</h3>
-<p><a href="https://nesbitt.io/2026/12/09/this-week-in-source-control.html">This Week in Source Control: 9 December 2026</a> — <strong>nesbitt.io</strong> · 46 分钟前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>本周源码控制内容涵盖了版本控制和代码托管平台上的最新发布、安全公告以及相关文章。这为开发者和技术人员提供了一个了解行业动态和最佳实践的窗口。通过关注这些信息，可以及时掌握源码控制领域的最新进展和潜在的安全风险。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This week in source control covers the latest releases, advisories, and articles from across version control platforms and forges. This provides developers and technical professionals with a window into industry trends and best practices. Staying informed helps in keeping up with the latest developments and potential security risks in the source control domain.</blockquote>
-<p>🏷️ source control, version control, git, releases</p>
-<hr>
-<h2>🔒 安全</h2>
-<h3>7. macOS 14.3 的新警告：‘两步前进，尴尬后退？’</h3>
-<p><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a> — <strong>krebsonsecurity.com</strong> · 10 小时前 · ⭐ 26/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>macOS 14.3 在系统和应用保护覆盖方面引入了新的警告机制，但其设计被批评为过于激进，可能适得其反。作者认为，当所有事物都伴随警告时，警告本身就失去了意义。这种用户不友好的界面设计，即使出于保护目的，也容易引起用户反感。苹果在用户界面设计上应更注重平衡，避免过度干预。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>macOS 14.3 introduces a new warning indicator for 'System &amp; App Protection Override,' which is criticized for being overly aggressive and potentially counterproductive. The author argues that if everything has a warning, nothing has a warning. This user-hostile UI, even with protective intentions, can breed resentment. Apple's approach to UI design needs to strike a better balance and avoid excessive intervention.</blockquote>
-<p>🏷️ microsoft, vulnerabilities, exchange, zero-day</p>
-<hr>
-<h3>8. macOS 14.3 的‘系统与应用保护覆盖’实时活动指示器</h3>
-<p><a href="https://keygen.sh/blog/announcing-post-quantum-signatures/">Announcing post-quantum signatures</a> — <strong>keygen.sh</strong> · 1 天前 · ⭐ 26/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>macOS 14.3 引入了一个新的实时活动指示器，用于标记‘系统与应用保护覆盖’。这一功能旨在提高透明度，让用户了解何时系统保护被绕过或修改。然而，当所有操作都伴随警告时，这种机制的有效性会大打折扣，可能导致用户对重要安全提示产生麻木感。文章暗示，这种设计可能需要进一步的调整以确保其有效性。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>macOS 14.3 now features a Live Activity indicator for 'System &amp; App Protection Override,' aiming to inform users when system protections are bypassed or modified. The article critiques this approach, stating that if everything gets a warning, nothing gets a warning, potentially leading to user desensitization. This design choice raises questions about its effectiveness in truly alerting users to critical security events.</blockquote>
-<p>🏷️ post-quantum cryptography, signatures, ML-DSA-87, CNSA</p>
-<hr>
-<h3>9. 引用 Anthropic</h3>
-<p><a href="https://simonwillison.net/2026/Dec/8/anthropic/">Quoting Anthropic</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Anthropic 更新了其使用政策，禁止使用 Claude 开发新的或改进的密码学破解方法，或解决其安全所依赖的数学问题。此举旨在加强其 AI 模型的网络安全防护。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Anthropic has updated its usage policy to prohibit the use of Claude for developing novel or improved methods to break cryptography or solve mathematical problems its security relies on. This update enhances the cyber safeguards for their AI models.</blockquote>
-<p>🏷️ cryptography, AI, Anthropic, security policy</p>
-<hr>
-<h3>10. 每周更新 533：LifeStance 数据泄露事件</h3>
-<p><a href="https://www.troyhunt.com/weekly-update-533/">Weekly Update 533: The LifeStance Breach</a> — <strong>troyhunt.com</strong> · 1 天前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Troy Hunt 的每周更新讨论了 LifeStance 数据泄露事件，并指出在事件发生后不久，相关细节已变得模糊。这反映了近期数据泄露事件频发且信息更新迅速的现状。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Troy Hunt's weekly update discusses the LifeStance data breach, noting how details have become hazy shortly after the incident. This highlights the rapid pace and frequent occurrence of data breaches.</blockquote>
-<p>🏷️ data breach, LifeStance, privacy, cybersecurity</p>
-<hr>
-<h3>11. macOS 17.3 的‘系统与应用保护覆盖’实时活动指示器</h3>
-<p><a href="https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override">★ MacOS 27.3’s Live Activity Indicator for ‘System &amp; App Protection Override’</a> — <strong>daringfireball.net</strong> · 15 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>macOS 17.3 引入了针对“系统与应用保护覆盖”的实时活动指示器。文章指出，如果所有内容都显示警告，那么就没有真正需要关注的警告了。这种设计可能会稀释警告的有效性，让用户对重要的安全提示感到麻木。因此，需要谨慎设计警告机制，以确保其有效传达关键信息。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>macOS 17.3 introduces a live activity indicator for 'System &amp; App Protection Override'. The article points out that if everything gets a warning, then nothing truly gets a warning. This design might dilute the effectiveness of warnings, leading to user desensitization to critical security alerts. Therefore, warning mechanisms need careful design to effectively convey crucial information.</blockquote>
-<p>🏷️ macOS, system protection, security alerts, user experience</p>
-<hr>
-<h2>💡 观点 / 杂谈</h2>
-<h3>12. 本周源代码控制：2026年12月9日</h3>
-<p><a href="https://daringfireball.net/2026/12/britches_resizing">★ Britches Resizing</a> — <strong>daringfireball.net</strong> · 8 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>本周源代码控制摘要涵盖了版本控制和代码托管平台相关的最新发布、安全公告和文章。内容聚焦于 Git、GitHub、GitLab 等工具的更新动态以及行业内的最佳实践和安全建议。旨在为开发者提供一个快速了解源代码控制领域重要进展的窗口。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This week's Source Control roundup covers releases, advisories, and articles from across the version control and forges landscape. It highlights updates and news from platforms like Git, GitHub, and GitLab, along with industry best practices and security recommendations. The summary serves as a quick overview of significant developments in the source control domain.</blockquote>
-<p>🏷️ apple, ai, siri, operating system</p>
-<hr>
-<h3>13. macOS 17.3 的新警告：‘两步前进，尴尬后退？’</h3>
-<p><a href="https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/">More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’</a> — <strong>daringfireball.net</strong> · 11 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>苹果在 macOS 17.3 中引入的关于系统和应用保护覆盖的警告功能，被认为可能走向极端。作者认为，当所有事物都收到警告时，就没有真正重要的警告了。这种做法可能导致用户产生抵触情绪，反而适得其反。苹果在保护用户隐私的同时，也需要考虑用户体验的平衡。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The new warnings in macOS 17.3 regarding system and app protection overrides are criticized for potentially going too far. The author suggests that when everything receives a warning, nothing truly stands out. This approach might foster user resentment rather than protection. Apple needs to balance user privacy with a positive user experience.</blockquote>
-<p>🏷️ macos, warnings, user experience, apple</p>
-<hr>
-<h3>14. 谁为助手的意见付费？</h3>
-<p><a href="https://simone.org/seeding/">Who Paid for Your Assistant's Opinion?</a> — <strong>simone.org</strong> · 20 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>文章探讨了广告与宣传的本质区别日益模糊的现象。作者认为，广告和宣传在本质上一直采用相同的技术手段，而如今的机器和技术进步只是将两者的“结账”环节进行了合并。这意味着，在数字时代，广告和宣传的界限变得更加模糊，用户需要警惕信息来源和潜在的商业动机。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The article explores the blurring lines between advertising and propaganda. The author argues that advertising and propaganda have always used the same techniques, and modern technology has simply merged their 'checkout' processes. This implies that in the digital age, the distinction between advertising and propaganda is becoming increasingly indistinct, requiring users to be wary of information sources and potential commercial motives.</blockquote>
-<p>🏷️ advertising, propaganda, AI assistants, information control</p>
+<blockquote>This content is a video introduction to the Datasette 1.0 alpha JSON API. It demonstrates how to use the API for both reading and modifying data. As data modifications require API keys, the video also showcases the new interface for creating API keys with specific account permissions.</blockquote>
+<p>🏷️ Datasette, JSON API, SQLite, data modification</p>
 <hr>
 <h2>🤖 AI / ML</h2>
-<h3>15. The Great SiliConspiracy</h3>
-<p><a href="https://www.wheresyoured.at/the-great-siliconspiracy/">The Great SiliConspiracy</a> — <strong>wheresyoured.at</strong> · 17 小时前 · ⭐ 24/30</p>
+<h3>6. Datasette JSON API 详解 (Datasette Advent Day 8)</h3>
+<p><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a> — <strong>simonwillison.net</strong> · 6 小时前 · ⭐ 26/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>这篇文章（可能是一篇付费内容的前导）讨论了 AI 领域的财务深度分析。作者通过订阅模式提供每周深入探讨 AI 公司财务状况的付费通讯。</blockquote>
+<blockquote>本文通过视频形式介绍了 Datasette 1.0 Alpha 版的 JSON API，该 API 支持数据的读取和修改。数据修改功能需要 API 密钥进行授权，视频演示了如何创建具有特定权限的 API 密钥，以代表用户执行操作。这为程序化访问和管理 Datasette 中的数据提供了强大的接口。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article, likely a prelude to premium content, delves into the financial aspects of the AI industry. The author offers a weekly premium newsletter providing in-depth analysis of AI companies' finances through a subscription model.</blockquote>
-<p>🏷️ AI, venture capital, Silicon Valley, finances</p>
+<blockquote>This video introduces the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. Data modifications require API keys for authorization, and the video demonstrates creating API keys with specific permissions to act on behalf of users. This provides a powerful interface for programmatic access and management of data within Datasette.</blockquote>
+<p>🏷️ Claude, AI alignment, reasoning</p>
 <hr>
-<p>*生成于 2026-12-09 10:46 | 扫描 82 源 → 获取 2513 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
+<h3>7. 技术搜索的结构</h3>
+<p><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a> — <strong>simonwillison.net</strong> · 14 小时前 · ⭐ 26/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>技术搜索被视为一种信息收集过程，旨在通过缩小潜在选项空间来高效地解决新技术的创造问题。这种方法论将技术创新类比为一种搜索活动，强调信息在引导和优化发现过程中的关键作用。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Technological search is framed as an information-gathering process, efficiently solving the problem of creating new technology by narrowing down the space of possible options. This methodology likens technological innovation to a search activity, emphasizing the crucial role of information in guiding and optimizing the discovery process.</blockquote>
+<p>🏷️ LLM, Datasette, local AI</p>
+<hr>
+<h3>8. ★ Britches Resizing（苹果 AI 策略的讽刺性解读）</h3>
+<p><a href="https://daringfireball.net/2026/12/britches_resizing">★ Britches Resizing</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 24/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章通过讽刺的口吻，质疑了将苹果将 AI 技术和 Siri 能力整合到现有操作系统和界面中的做法视为“公司生存危机”的观点。作者认为，这与 OpenAI、Google、Meta 和 Anthropic 等公司将 AI 能力叠加在苹果现有 OS 之上的做法并无本质区别，暗示了对这种“危机论”的质疑。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The article sarcastically questions the notion that Apple layering AI technology and Siri capabilities into its existing OS and interface constitutes a 'dire company-threatening crisis.' It points out the similarity to how OpenAI, Google, Meta, and Anthropic are integrating AI atop Apple's existing OS, implying skepticism towards the 'crisis' narrative.</blockquote>
+<p>🏷️ AI, Siri, Apple, OpenAI</p>
+<hr>
+<h2>💡 观点 / 杂谈</h2>
+<h3>9. 关于 macOS 27.3 新警告的更多信息：“两步前进，尴尬地后退？”</h3>
+<p><a href="https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/">AI Makes Your Job a Gacha Game</a> — <strong>anildash.com</strong> · 1 天前 · ⭐ 25/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章批评了 macOS 27.3 中引入的新警告机制，认为苹果在用户界面设计上“两步前进，尴尬地后退”。作者指出，苹果试图通过强制用户接受某些警告来保护用户，但这种方式可能适得其反，引起用户反感。这种用户不友好的设计与 HIG（人机界面指南）的原则相悖。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This article criticizes the new warning mechanism introduced in macOS 27.3, suggesting Apple has taken 'two steps forward and an awkward shuffle back' in its UI design. The author argues that Apple's attempt to protect users by forcing them to accept certain warnings is counterproductive and can breed resentment. This user-hostile design contradicts the principles of the HIG (Human Interface Guidelines).</blockquote>
+<p>🏷️ AI, work, automation, gamification</p>
+<hr>
+<h3>10. “成为”：LLM 如何降低副项目启动门槛</h3>
+<p><a href="https://blog.jim-nielsen.com/2026/becoming/">Becoming</a> — <strong>blog.jim-nielsen.com</strong> · 18 小时前 · ⭐ 24/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>大型语言模型（LLMs）极大地降低了启动副项目或软件的门槛。过去，人们可能会因为时间或重要性不足而放弃想法，但现在，LLMs 的易用性使得“也许我可以试试看”的想法变得更加可行，每个闪现的创意都可能因为知道可以借助 LLM 实现而付诸行动。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Large Language Models (LLMs) have significantly lowered the barrier to starting side projects or software. Previously, ideas might have been abandoned due to time constraints or perceived lack of importance, but LLMs now make the thought of 'maybe I'll just try it' more feasible, prompting action on every fleeting idea.</blockquote>
+<p>🏷️ LLMs, side projects, productivity, software development</p>
+<hr>
+<h3>11. 纽约市的风险投资家需要提升自我认知</h3>
+<p><a href="https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/">NYC’s venture capitalists need to love themselves</a> — <strong>anildash.com</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>作者希望纽约市的风险投资家能够提升他们的自我价值感。在支持和指导纽约市科技社区几十年后，作者认为自己有资格指出，一些投资者为了获得硅谷巨头的认可而降低姿态，而这些巨头却并不看好这座城市及其价值观。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The author expresses a desire for New York City's venture capitalists to improve their self-esteem. After decades of supporting the city's tech community, the author observes some investors seeking approval from Silicon Valley tycoons who are perceived as dismissive of NYC's values and potential.</blockquote>
+<p>🏷️ venture capital, NYC tech, startup ecosystem, self-esteem</p>
+<hr>
+<h2>⚙️ 工程</h2>
+<h3>12. 技术搜索的结构</h3>
+<p><a href="https://www.construction-physics.com/p/the-structure-of-technological-search">The Structure of Technological Search</a> — <strong>construction-physics.com</strong> · 57 分钟前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>在近期的多篇论文以及作者在 Progress Conference 上的演讲中，我们探讨了“技术搜索”的各种角度。作者将创造新技术的过程视为一个搜索问题，可以通过收集信息来有效地缩小潜在选项的范围来解决。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>In several recent essays and a Progress Conference talk, the author explores various angles of 'technological search.' This concept views the process of creating new technology as a search problem, efficiently solved by gathering information to narrow down the space of possible options.</blockquote>
+<p>🏷️ technological search, information gathering, problem solving</p>
+<hr>
+<h3>13. 关于新的 macOS 27.3 警告：‘两步前进，尴尬后退？’</h3>
+<p><a href="https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/">More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>Jason Snell 在 Six Colors 上撰文指出，苹果在 Mac 警告提示方面似乎总是做得过火。他认为，苹果在推出一些与 Mac 警告相关的功能时，往往会适得其反，最终不得不进行调整以降低其负面影响。强行向用户推行不友好的用户界面，即使是为了保护用户，也不是一个好方法。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Jason Snell at Six Colors argues that Apple's attempts to improve Mac alert warnings often go too far, leading to user-hostile interfaces that require toning down. He suggests that imposing such UI on users, even with protective intentions, is counterproductive and can breed resentment.</blockquote>
+<p>🏷️ macOS, UI/UX, developer experience, alerts</p>
+<hr>
+<h2>🔒 安全</h2>
+<h3>14. Datasette 1.0 Alpha 48 发布：增强的表过滤和 API 令牌管理</h3>
+<p><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a> — <strong>krebsonsecurity.com</strong> · 1 天前 · ⭐ 27/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>Datasette 1.0 Alpha 系列迎来一次重要的功能更新。新版本引入了一个改进的表过滤表单，现在支持对外部键和常用值的自动完成搜索。此外，创建受限 API 令牌的用户界面也得到了显著优化，允许更精细地控制权限。这些更新旨在提升 Datasette 的数据探索和管理能力。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Datasette 1.0 alpha 48 introduces significant enhancements to its alpha series. A new table filter form now features autocomplete search against foreign keys and common values, improving data exploration. The UI for creating restricted API tokens has been greatly improved, allowing for more granular permission control. These updates aim to streamline data management and access within Datasette.</blockquote>
+<p>🏷️ Microsoft, vulnerabilities, zero-day, Exchange</p>
+<hr>
+<h2>📝 其他</h2>
+<h3>15. NASA 发布南希·格蕾丝·罗马空间望远镜首批图像</h3>
+<p><a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">NASA Releases First Photos From Nancy Grace Roman Space Telescope</a> — <strong>daringfireball.net</strong> · 14 小时前 · ⭐ 23/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>NASA 发布了七张来自南希·格蕾丝·罗马空间望远镜（Nancy Grace Roman Space Telescope）的首批图像，展示了其高分辨率快速巡天宇宙的能力，并验证了用于直接成像太阳系外行星的新技术。其中最大的一张图像包含 10 吉像素，预示着该望远镜未来的科学探测潜力。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>NASA has released seven initial images from the Nancy Grace Roman Space Telescope, showcasing its capability for high-resolution, rapid sky surveys and validating new technologies for directly imaging exoplanets. The largest image, containing 10 gigapixels, previews the telescope's planned surveys and its potential for future scientific discoveries.</blockquote>
+<p>🏷️ Nancy Grace Roman Space Telescope, NASA, astronomy</p>
+<hr>
+<p>*生成于 2026-12-10 13:59 | 扫描 82 源 → 获取 2513 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
     </article>
   </main>
-  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-09\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦两大趋势：AI 商业化与安全边界的博弈。一方面，AI 助手的“意见”可能掺杂商业利益，用户需警惕信息来源；另一方面，AI 安全防护升级，如 Anthropic 禁止利用 Claude 破解密码学，而 macOS 14.3 的安全警告机制则引发了关于用户体验与实际保护效果的讨论。同时，开发者工具链也在持续演进，从 Node.js 安全模块到设备端语音转文本，都在不断提升效率与安全性。\n \n🏆 今日必读\n🥇 macOS 14.3 的新警告：‘两步前进，尴尬后退？’\nMicrosoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day — krebsonsecurity.com · 10 小时前 · 🔒 安全\n中文摘要\nmacOS 14.3 在系统和应用保护覆盖方面引入了新的警告机制，但其设计被批评为过于激进，可能适得其反。作者认为，当所有事物都伴随警告时，警告本身就失去了意义。这种用户不友好的界面设计，即使出于保护目的，也容易引起用户反感。苹果在用户界面设计上应更注重平衡，避免过度干预。\nEnglish Summary\nmacOS 14.3 introduces a new warning indicator for 'System & App Protection Override,' which is criticized for being overly aggressive and potentially counterproductive. The author argues that if everything has a warning, nothing has a warning. This user-hostile UI, even with protective intentions, can breed resentment. Apple's approach to UI design needs to strike a better balance and avoid excessive intervention.\n💡 为什么值得读: 深入分析了 macOS 新安全警告机制的潜在弊端及其对用户体验的影响。\n💡 Why read it: Provides an in-depth analysis of the potential drawbacks of macOS's new security warning mechanism and its impact on user experience.\n🏷️ microsoft, vulnerabilities, exchange, zero-day\n🥈 macOS 14.3 的‘系统与应用保护覆盖’实时活动指示器\nAnnouncing post-quantum signatures — keygen.sh · 1 天前 · 🔒 安全\n中文摘要\nmacOS 14.3 引入了一个新的实时活动指示器，用于标记‘系统与应用保护覆盖’。这一功能旨在提高透明度，让用户了解何时系统保护被绕过或修改。然而，当所有操作都伴随警告时，这种机制的有效性会大打折扣，可能导致用户对重要安全提示产生麻木感。文章暗示，这种设计可能需要进一步的调整以确保其有效性。\nEnglish Summary\nmacOS 14.3 now features a Live Activity indicator for 'System & App Protection Override,' aiming to inform users when system protections are bypassed or modified. The article critiques this approach, stating that if everything gets a warning, nothing gets a warning, potentially leading to user desensitization. This design choice raises questions about its effectiveness in truly alerting users to critical security events.\n💡 为什么值得读: 探讨了 macOS 新安全指示器在实际应用中可能遇到的问题及其对用户安全意识的影响。\n💡 Why read it: Explores the practical challenges of macOS's new security indicator and its potential impact on user security awareness.\n🏷️ post-quantum cryptography, signatures, ML-DSA-87, CNSA\n🥉 谁为你的助手意见付费？\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky — simonwillison.net · 6 小时前 · 🛠 工具 / 开源\n中文摘要\n文章指出，广告和宣传的本质是相同的技术，只是在数字时代，机器将两者的执行和支付流程合并了。这意味着，我们现在看到的许多AI助手的‘意见’或推荐，可能已经不再是纯粹的、无偏见的建议，而是受到了商业利益的驱动。这种合并使得区分信息来源的真实意图变得更加困难。\nEnglish Summary\nThis piece argues that advertising and propaganda have always employed the same techniques, with digital machines now merging the checkout process for both. This implies that many opinions or recommendations from AI assistants are no longer purely unbiased but are influenced by commercial interests. The merging of these functions makes it harder to discern the true intent behind the information presented.\n💡 为什么值得读: 揭示了数字时代AI助手意见背后可能存在的商业驱动力，引发对信息中立性的思考。\n💡 Why read it: Reveals the potential commercial drivers behind AI assistant opinions in the digital age, prompting reflection on information neutrality.\n🏷️ datasette, sqlite, at protocol, bluesky\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🛠 工具 / 开源\" : 6\n \"🔒 安全\" : 5\n \"💡 观点 / 杂谈\" : 3\n \"🤖 AI / ML\" : 1\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"datasette\", \"ai\", \"sqlite\", \"apple\", \"privacy\", \"macos\", \"user experience\", \"microsoft\", \"vulnerabilities\", \"exchange\", \"zero-day\", \"post-quantum cryptography\"]\n y-axis \"出现次数\" 0 --> 5\n bar [3, 3, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\ndatasette │ ████████████████████ 3\nai │ ████████████████████ 3\nsqlite │ █████████████░░░░░░░ 2\napple │ █████████████░░░░░░░ 2\nprivacy │ █████████████░░░░░░░ 2\nmacos │ █████████████░░░░░░░ 2\nuser experience │ █████████████░░░░░░░ 2\nmicrosoft │ ███████░░░░░░░░░░░░░ 1\nvulnerabilities │ ███████░░░░░░░░░░░░░ 1\nexchange │ ███████░░░░░░░░░░░░░ 1\n🏷️ 话题标签\ndatasette(3) · ai(3) · sqlite(2) · apple(2) · privacy(2) · macos(2) · user experience(2) · microsoft(1) · vulnerabilities(1) · exchange(1) · zero-day(1) · post-quantum cryptography(1) · signatures(1) · ml-dsa-87(1) · cnsa(1) · at protocol(1) · bluesky(1) · data exploration(1) · release(1) · siri(1)\n \n🛠 工具 / 开源\n1. 谁为你的助手意见付费？\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky — simonwillison.net · 6 小时前 · ⭐ 25/30\n中文摘要\n文章指出，广告和宣传的本质是相同的技术，只是在数字时代，机器将两者的执行和支付流程合并了。这意味着，我们现在看到的许多AI助手的‘意见’或推荐，可能已经不再是纯粹的、无偏见的建议，而是受到了商业利益的驱动。这种合并使得区分信息来源的真实意图变得更加困难。\nEnglish Summary\nThis piece argues that advertising and propaganda have always employed the same techniques, with digital machines now merging the checkout process for both. This implies that many opinions or recommendations from AI assistants are no longer purely unbiased but are influenced by commercial interests. The merging of these functions makes it harder to discern the true intent behind the information presented.\n🏷️ datasette, sqlite, at protocol, bluesky\n \n2. 宣布 Helmet v9\ndatasette 1.0a48 — simonwillison.net · 4 小时前 · ⭐ 24/30\n中文摘要\nHelmet.js 的主要版本 v9 已发布，这是一个用于设置安全相关 HTTP 头部的 Node.js 模块。新版本包含一些破坏性更改，但预计不会对大多数用户造成问题。主要更新包括弃用不再支持的 Node.js 版本，并收紧了对无效/不寻常输入的处理。用户可以查阅完整的更新日志以了解详细信息。\nEnglish Summary\nHelmet.js, a module for setting security-related HTTP headers, has released its major version v9. This update includes breaking changes, such as dropping unsupported Node.js versions and tightening input validation, though these are not expected to cause widespread issues. A detailed changelog is available for a full overview of the updates.\n🏷️ datasette, sqlite, data exploration, release\n \n3. Datasette JSON API (Datasette Advent Day 8)\nThe Datasette JSON API (Datasette Advent Day 8) — simonwillison.net · 10 小时前 · ⭐ 24/30\n中文摘要\n这篇内容介绍了 Datasette 1.0 alpha 的 JSON API，支持数据的读取和修改。数据修改功能需要 API 密钥，并演示了如何创建具有特定权限的 API 密钥，方便用户安全地管理数据。\nEnglish Summary\nThis content introduces the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. Data modifications require API keys, and the article demonstrates creating API keys with specific permissions for secure data management.\n🏷️ datasette, json api, data modification, video\n \n4. Earshot：设备上的语音转文本\nEarshot: speech to text that stays on your device — simonwillison.net · 12 小时前 · ⭐ 24/30\n中文摘要\nEarshot 是一个能在设备上运行的语音转文本（STT）解决方案，旨在解决大型 STT 模型（如 Cohere Transcript 2 Nano，933MB）在浏览器中通过 WebAssembly 运行的局限性。该项目利用 Opus 5.5 实现了更轻量级的本地化 STT。\nEnglish Summary\nEarshot is a device-resident speech-to-text (STT) solution designed to overcome the limitations of large STT models (like Cohere Transcript 2 Nano, 933MB) running via WebAssembly in browsers. It leverages Opus 5.5 for more lightweight, on-device transcription.\n🏷️ speech to text, on-device, earshot, privacy\n \n5. 宣布 Helmet v9\nAnnouncing Helmet v9 — evanhahn.com · 1 天前 · ⭐ 23/30\n中文摘要\nHelmet.js 的开发者高兴地宣布了其安全相关 HTTP 头部设置模块的下一个主要版本 v9。此版本包含一些重要的更新，例如移除了不再支持的 Node.js 版本，并加强了对无效或异常输入的处理。尽管存在一些可能引起兼容性问题的重大变更，但作者预计大多数用户不会受到影响。\nEnglish Summary\nThe developer of Helmet.js is pleased to announce the next major version, v9, of their module for setting security-related HTTP headers. This release includes significant updates such as dropping unsupported Node.js versions and tightening handling of invalid or unusual inputs. While there are breaking changes, the author anticipates minimal impact for most users.\n🏷️ Helmet.js, security headers, Node.js, web development\n \n6. 本周源码控制：2026 年 12 月 9 日\nThis Week in Source Control: 9 December 2026 — nesbitt.io · 46 分钟前 · ⭐ 22/30\n中文摘要\n本周源码控制内容涵盖了版本控制和代码托管平台上的最新发布、安全公告以及相关文章。这为开发者和技术人员提供了一个了解行业动态和最佳实践的窗口。通过关注这些信息，可以及时掌握源码控制领域的最新进展和潜在的安全风险。\nEnglish Summary\nThis week in source control covers the latest releases, advisories, and articles from across version control platforms and forges. This provides developers and technical professionals with a window into industry trends and best practices. Staying informed helps in keeping up with the latest developments and potential security risks in the source control domain.\n🏷️ source control, version control, git, releases\n \n🔒 安全\n7. macOS 14.3 的新警告：‘两步前进，尴尬后退？’\nMicrosoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day — krebsonsecurity.com · 10 小时前 · ⭐ 26/30\n中文摘要\nmacOS 14.3 在系统和应用保护覆盖方面引入了新的警告机制，但其设计被批评为过于激进，可能适得其反。作者认为，当所有事物都伴随警告时，警告本身就失去了意义。这种用户不友好的界面设计，即使出于保护目的，也容易引起用户反感。苹果在用户界面设计上应更注重平衡，避免过度干预。\nEnglish Summary\nmacOS 14.3 introduces a new warning indicator for 'System & App Protection Override,' which is criticized for being overly aggressive and potentially counterproductive. The author argues that if everything has a warning, nothing has a warning. This user-hostile UI, even with protective intentions, can breed resentment. Apple's approach to UI design needs to strike a better balance and avoid excessive intervention.\n🏷️ microsoft, vulnerabilities, exchange, zero-day\n \n8. macOS 14.3 的‘系统与应用保护覆盖’实时活动指示器\nAnnouncing post-quantum signatures — keygen.sh · 1 天前 · ⭐ 26/30\n中文摘要\nmacOS 14.3 引入了一个新的实时活动指示器，用于标记‘系统与应用保护覆盖’。这一功能旨在提高透明度，让用户了解何时系统保护被绕过或修改。然而，当所有操作都伴随警告时，这种机制的有效性会大打折扣，可能导致用户对重要安全提示产生麻木感。文章暗示，这种设计可能需要进一步的调整以确保其有效性。\nEnglish Summary\nmacOS 14.3 now features a Live Activity indicator for 'System & App Protection Override,' aiming to inform users when system protections are bypassed or modified. The article critiques this approach, stating that if everything gets a warning, nothing gets a warning, potentially leading to user desensitization. This design choice raises questions about its effectiveness in truly alerting users to critical security events.\n🏷️ post-quantum cryptography, signatures, ML-DSA-87, CNSA\n \n9. 引用 Anthropic\nQuoting Anthropic — simonwillison.net · 15 小时前 · ⭐ 24/30\n中文摘要\nAnthropic 更新了其使用政策，禁止使用 Claude 开发新的或改进的密码学破解方法，或解决其安全所依赖的数学问题。此举旨在加强其 AI 模型的网络安全防护。\nEnglish Summary\nAnthropic has updated its usage policy to prohibit the use of Claude for developing novel or improved methods to break cryptography or solve mathematical problems its security relies on. This update enhances the cyber safeguards for their AI models.\n🏷️ cryptography, AI, Anthropic, security policy\n \n10. 每周更新 533：LifeStance 数据泄露事件\nWeekly Update 533: The LifeStance Breach — troyhunt.com · 1 天前 · ⭐ 24/30\n中文摘要\nTroy Hunt 的每周更新讨论了 LifeStance 数据泄露事件，并指出在事件发生后不久，相关细节已变得模糊。这反映了近期数据泄露事件频发且信息更新迅速的现状。\nEnglish Summary\nTroy Hunt's weekly update discusses the LifeStance data breach, noting how details have become hazy shortly after the incident. This highlights the rapid pace and frequent occurrence of data breaches.\n🏷️ data breach, LifeStance, privacy, cybersecurity\n \n11. macOS 17.3 的‘系统与应用保护覆盖’实时活动指示器\n★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’ — daringfireball.net · 15 小时前 · ⭐ 23/30\n中文摘要\nmacOS 17.3 引入了针对“系统与应用保护覆盖”的实时活动指示器。文章指出，如果所有内容都显示警告，那么就没有真正需要关注的警告了。这种设计可能会稀释警告的有效性，让用户对重要的安全提示感到麻木。因此，需要谨慎设计警告机制，以确保其有效传达关键信息。\nEnglish Summary\nmacOS 17.3 introduces a live activity indicator for 'System & App Protection Override'. The article points out that if everything gets a warning, then nothing truly gets a warning. This design might dilute the effectiveness of warnings, leading to user desensitization to critical security alerts. Therefore, warning mechanisms need careful design to effectively convey crucial information.\n🏷️ macOS, system protection, security alerts, user experience\n \n💡 观点 / 杂谈\n12. 本周源代码控制：2026年12月9日\n★ Britches Resizing — daringfireball.net · 8 小时前 · ⭐ 24/30\n中文摘要\n本周源代码控制摘要涵盖了版本控制和代码托管平台相关的最新发布、安全公告和文章。内容聚焦于 Git、GitHub、GitLab 等工具的更新动态以及行业内的最佳实践和安全建议。旨在为开发者提供一个快速了解源代码控制领域重要进展的窗口。\nEnglish Summary\nThis week's Source Control roundup covers releases, advisories, and articles from across the version control and forges landscape. It highlights updates and news from platforms like Git, GitHub, and GitLab, along with industry best practices and security recommendations. The summary serves as a quick overview of significant developments in the source control domain.\n🏷️ apple, ai, siri, operating system\n \n13. macOS 17.3 的新警告：‘两步前进，尴尬后退？’\nMore on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’ — daringfireball.net · 11 小时前 · ⭐ 23/30\n中文摘要\n苹果在 macOS 17.3 中引入的关于系统和应用保护覆盖的警告功能，被认为可能走向极端。作者认为，当所有事物都收到警告时，就没有真正重要的警告了。这种做法可能导致用户产生抵触情绪，反而适得其反。苹果在保护用户隐私的同时，也需要考虑用户体验的平衡。\nEnglish Summary\nThe new warnings in macOS 17.3 regarding system and app protection overrides are criticized for potentially going too far. The author suggests that when everything receives a warning, nothing truly stands out. This approach might foster user resentment rather than protection. Apple needs to balance user privacy with a positive user experience.\n🏷️ macos, warnings, user experience, apple\n \n14. 谁为助手的意见付费？\nWho Paid for Your Assistant's Opinion? — simone.org · 20 小时前 · ⭐ 23/30\n中文摘要\n文章探讨了广告与宣传的本质区别日益模糊的现象。作者认为，广告和宣传在本质上一直采用相同的技术手段，而如今的机器和技术进步只是将两者的“结账”环节进行了合并。这意味着，在数字时代，广告和宣传的界限变得更加模糊，用户需要警惕信息来源和潜在的商业动机。\nEnglish Summary\nThe article explores the blurring lines between advertising and propaganda. The author argues that advertising and propaganda have always used the same techniques, and modern technology has simply merged their 'checkout' processes. This implies that in the digital age, the distinction between advertising and propaganda is becoming increasingly indistinct, requiring users to be wary of information sources and potential commercial motives.\n🏷️ advertising, propaganda, AI assistants, information control\n \n🤖 AI / ML\n15. The Great SiliConspiracy\nThe Great SiliConspiracy — wheresyoured.at · 17 小时前 · ⭐ 24/30\n中文摘要\n这篇文章（可能是一篇付费内容的前导）讨论了 AI 领域的财务深度分析。作者通过订阅模式提供每周深入探讨 AI 公司财务状况的付费通讯。\nEnglish Summary\nThis article, likely a prelude to premium content, delves into the financial aspects of the AI industry. The author offers a weekly premium newsletter providing in-depth analysis of AI companies' finances through a subscription model.\n🏷️ AI, venture capital, Silicon Valley, finances\n \n生成于 2026-12-09 10:46 | 扫描 82 源 → 获取 2513 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
+  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-10\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦人工智能的赋能与应用：大型语言模型（LLMs）正以前所未有的方式降低副项目启动门槛，而Datasette等工具则在AI驱动的技术搜索和数据管理方面提供新思路。同时，苹果在AI策略上的调整引发讨论，而NASA的最新太空望远镜图像则展现了科技探索的无限可能。\n \n🏆 今日必读\n🥇 Datasette 1.0 Alpha 48 发布：增强的表过滤和 API 令牌管理\nMicrosoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day — krebsonsecurity.com · 1 天前 · 🔒 安全\n中文摘要\nDatasette 1.0 Alpha 系列迎来一次重要的功能更新。新版本引入了一个改进的表过滤表单，现在支持对外部键和常用值的自动完成搜索。此外，创建受限 API 令牌的用户界面也得到了显著优化，允许更精细地控制权限。这些更新旨在提升 Datasette 的数据探索和管理能力。\nEnglish Summary\nDatasette 1.0 alpha 48 introduces significant enhancements to its alpha series. A new table filter form now features autocomplete search against foreign keys and common values, improving data exploration. The UI for creating restricted API tokens has been greatly improved, allowing for more granular permission control. These updates aim to streamline data management and access within Datasette.\n💡 为什么值得读: 了解 Datasette 最新版本在数据过滤和 API 安全方面的关键改进。\n💡 Why read it: Understand key improvements in Datasette's latest release regarding data filtering and API security.\n🏷️ Microsoft, vulnerabilities, zero-day, Exchange\n🥈 Datasette JSON API 详解 (Datasette Advent Day 8)\nQuoting Claude Model 4 — simonwillison.net · 6 小时前 · 🤖 AI / ML\n中文摘要\n本文通过视频形式介绍了 Datasette 1.0 Alpha 版的 JSON API，该 API 支持数据的读取和修改。数据修改功能需要 API 密钥进行授权，视频演示了如何创建具有特定权限的 API 密钥，以代表用户执行操作。这为程序化访问和管理 Datasette 中的数据提供了强大的接口。\nEnglish Summary\nThis video introduces the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. Data modifications require API keys for authorization, and the video demonstrates creating API keys with specific permissions to act on behalf of users. This provides a powerful interface for programmatic access and management of data within Datasette.\n💡 为什么值得读: 学习如何使用 Datasette 的 JSON API 进行数据读写和精细化权限管理。\n💡 Why read it: Learn how to leverage Datasette's JSON API for data read/write operations and granular permission management.\n🏷️ Claude, AI alignment, reasoning\n🥉 技术搜索的结构\nRunning local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) — simonwillison.net · 14 小时前 · 🤖 AI / ML\n中文摘要\n技术搜索被视为一种信息收集过程，旨在通过缩小潜在选项空间来高效地解决新技术的创造问题。这种方法论将技术创新类比为一种搜索活动，强调信息在引导和优化发现过程中的关键作用。\nEnglish Summary\nTechnological search is framed as an information-gathering process, efficiently solving the problem of creating new technology by narrowing down the space of possible options. This methodology likens technological innovation to a search activity, emphasizing the crucial role of information in guiding and optimizing the discovery process.\n💡 为什么值得读: 理解将技术创新视为信息搜索过程的理论框架。\n💡 Why read it: Understand the theoretical framework of viewing technological innovation as an information search process.\n🏷️ LLM, Datasette, local AI\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🛠 工具 / 开源\" : 5\n \"🤖 AI / ML\" : 3\n \"💡 观点 / 杂谈\" : 3\n \"⚙️ 工程\" : 2\n \"🔒 安全\" : 1\n \"📝 其他\" : 1\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"datasette\", \"sqlite\", \"llm\", \"ai\", \"macos\", \"microsoft\", \"vulnerabilities\", \"zero-day\", \"exchange\", \"claude\", \"ai alignment\", \"reasoning\"]\n y-axis \"出现次数\" 0 --> 6\n bar [4, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\ndatasette │ ████████████████████ 4\nsqlite │ ███████████████░░░░░ 3\nllm │ ██████████░░░░░░░░░░ 2\nai │ ██████████░░░░░░░░░░ 2\nmacos │ ██████████░░░░░░░░░░ 2\nmicrosoft │ █████░░░░░░░░░░░░░░░ 1\nvulnerabilities │ █████░░░░░░░░░░░░░░░ 1\nzero-day │ █████░░░░░░░░░░░░░░░ 1\nexchange │ █████░░░░░░░░░░░░░░░ 1\nclaude │ █████░░░░░░░░░░░░░░░ 1\n🏷️ 话题标签\ndatasette(4) · sqlite(3) · llm(2) · ai(2) · macos(2) · microsoft(1) · vulnerabilities(1) · zero-day(1) · exchange(1) · claude(1) · ai alignment(1) · reasoning(1) · local ai(1) · at protocol(1) · bluesky(1) · work(1) · automation(1) · gamification(1) · llms(1) · side projects(1)\n \n🛠 工具 / 开源\n1. 纽约的风险投资家需要爱自己\ndbshare.town publishes SQLite databases via AT Protocol and Bluesky — simonwillison.net · 1 天前 · ⭐ 25/30\n中文摘要\n作者对纽约市科技社区的长期支持者和导师身份，表达了对部分风险投资家缺乏自信的失望。他认为，一些纽约的投资人为了获得硅谷巨头的认可而降低姿态，而这些硅谷巨头却似乎不欣赏纽约的城市特质和价值观。作者呼吁纽约的投资人应重拾自信，并为本地科技生态的繁荣做出贡献。\nEnglish Summary\nDrawing on decades of experience supporting and mentoring New York City's tech community, the author expresses disappointment with some venture capitalists who appear to lack self-esteem. He observes that some NYC investors are seeking approval from Silicon Valley tycoons who seem to disdain the city and its values. The author urges NYC investors to regain confidence and contribute to the thriving of the local tech ecosystem.\n🏷️ Datasette, SQLite, AT Protocol, Bluesky\n \n2. datasette-llama-server-mac 1.1.1a0 发布\ndatasette-llama-server-mac 1.1.1a0 — simonwillison.net · 15 小时前 · ⭐ 23/30\n中文摘要\ndatasette-llama-server-mac 1.1.1a0 是一个用于 macOS 的插件，它打包了 llama.cpp 的最新编译的 llama-server 二进制文件。该插件是为了方便在演示视频中使用 uvx 命令一键启动本地 LLM 服务，从而支持在 Datasette 中运行本地模型。\nEnglish Summary\ndatasette-llama-server-mac 1.1.1a0 is a plugin for macOS that bundles the latest compiled macOS binary of llama-server from llama.cpp. This plugin facilitates the one-liner uvx command for launching local LLM services, enabling local model execution within Datasette.\n🏷️ datasette-llama-server-mac, LLM, macOS\n \n3. 简单自托管的开放徽章 (V2)\nSimple Self-Sovereign OpenBadges (V2) — shkspr.mobi · 1 天前 · ⭐ 23/30\n中文摘要\n文章提供了一种极其简单的方式来使用 V2 标准托管和颁发自己的“开放徽章”（OpenBadges）。这种方法完全免费，无需支付任何提供商的费用，即可生成、存储和颁发包含可验证声明的图像和链接，大大降低了开放徽章的使用门槛。\nEnglish Summary\nThis article presents an extremely simple method for hosting and issuing your own 'OpenBadges' using the V2 standard, entirely for free. It eliminates the need for paid providers to generate, store, or issue badges, allowing users to issue images and links containing Verifiable Claims with minimal fuss.\n🏷️ OpenBadges, self-sovereign identity, verifiable claims, digital credentials\n \n4. Datasette 1.0a48 版本发布\ndatasette 1.0a48 — simonwillison.net · 1 天前 · ⭐ 23/30\n中文摘要\nDatasette alpha 系列迎来又一次重要的功能发布。新版本引入了表格筛选表单，支持基于外键和常用值的自动完成搜索功能。此外，还改进了创建受限 API 令牌的用户界面。此次更新为用户提供了更强大的数据管理和访问控制能力。\nEnglish Summary\nDatasette alpha series receives another substantial feature release. The new version introduces a table filter form with autocomplete search against foreign keys and common values. It also features a much-improved UI for creating restricted API tokens, enhancing data management and access control capabilities.\n🏷️ Datasette, SQLite, release, data exploration\n \n5. Datasette JSON API 介绍（Datasette Advent Day 8）\nThe Datasette JSON API (Datasette Advent Day 8) — simonwillison.net · 1 天前 · ⭐ 23/30\n中文摘要\n这篇内容是一段视频介绍，重点讲解了 Datasette 1.0 alpha 版的 JSON API。视频演示了如何使用该 API 来读取和修改数据。由于数据修改需要 API 密钥，因此视频还展示了创建 API 密钥的新界面，允许用户指定账户权限的子集或全部权限。\nEnglish Summary\nThis content is a video introduction to the Datasette 1.0 alpha JSON API. It demonstrates how to use the API for both reading and modifying data. As data modifications require API keys, the video also showcases the new interface for creating API keys with specific account permissions.\n🏷️ Datasette, JSON API, SQLite, data modification\n \n🤖 AI / ML\n6. Datasette JSON API 详解 (Datasette Advent Day 8)\nQuoting Claude Model 4 — simonwillison.net · 6 小时前 · ⭐ 26/30\n中文摘要\n本文通过视频形式介绍了 Datasette 1.0 Alpha 版的 JSON API，该 API 支持数据的读取和修改。数据修改功能需要 API 密钥进行授权，视频演示了如何创建具有特定权限的 API 密钥，以代表用户执行操作。这为程序化访问和管理 Datasette 中的数据提供了强大的接口。\nEnglish Summary\nThis video introduces the Datasette 1.0 alpha JSON API, which supports both reading and modifying data. Data modifications require API keys for authorization, and the video demonstrates creating API keys with specific permissions to act on behalf of users. This provides a powerful interface for programmatic access and management of data within Datasette.\n🏷️ Claude, AI alignment, reasoning\n \n7. 技术搜索的结构\nRunning local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) — simonwillison.net · 14 小时前 · ⭐ 26/30\n中文摘要\n技术搜索被视为一种信息收集过程，旨在通过缩小潜在选项空间来高效地解决新技术的创造问题。这种方法论将技术创新类比为一种搜索活动，强调信息在引导和优化发现过程中的关键作用。\nEnglish Summary\nTechnological search is framed as an information-gathering process, efficiently solving the problem of creating new technology by narrowing down the space of possible options. This methodology likens technological innovation to a search activity, emphasizing the crucial role of information in guiding and optimizing the discovery process.\n🏷️ LLM, Datasette, local AI\n \n8. ★ Britches Resizing（苹果 AI 策略的讽刺性解读）\n★ Britches Resizing — daringfireball.net · 1 天前 · ⭐ 24/30\n中文摘要\n文章通过讽刺的口吻，质疑了将苹果将 AI 技术和 Siri 能力整合到现有操作系统和界面中的做法视为“公司生存危机”的观点。作者认为，这与 OpenAI、Google、Meta 和 Anthropic 等公司将 AI 能力叠加在苹果现有 OS 之上的做法并无本质区别，暗示了对这种“危机论”的质疑。\nEnglish Summary\nThe article sarcastically questions the notion that Apple layering AI technology and Siri capabilities into its existing OS and interface constitutes a 'dire company-threatening crisis.' It points out the similarity to how OpenAI, Google, Meta, and Anthropic are integrating AI atop Apple's existing OS, implying skepticism towards the 'crisis' narrative.\n🏷️ AI, Siri, Apple, OpenAI\n \n💡 观点 / 杂谈\n9. 关于 macOS 27.3 新警告的更多信息：“两步前进，尴尬地后退？”\nAI Makes Your Job a Gacha Game — anildash.com · 1 天前 · ⭐ 25/30\n中文摘要\n文章批评了 macOS 27.3 中引入的新警告机制，认为苹果在用户界面设计上“两步前进，尴尬地后退”。作者指出，苹果试图通过强制用户接受某些警告来保护用户，但这种方式可能适得其反，引起用户反感。这种用户不友好的设计与 HIG（人机界面指南）的原则相悖。\nEnglish Summary\nThis article criticizes the new warning mechanism introduced in macOS 27.3, suggesting Apple has taken 'two steps forward and an awkward shuffle back' in its UI design. The author argues that Apple's attempt to protect users by forcing them to accept certain warnings is counterproductive and can breed resentment. This user-hostile design contradicts the principles of the HIG (Human Interface Guidelines).\n🏷️ AI, work, automation, gamification\n \n10. “成为”：LLM 如何降低副项目启动门槛\nBecoming — blog.jim-nielsen.com · 18 小时前 · ⭐ 24/30\n中文摘要\n大型语言模型（LLMs）极大地降低了启动副项目或软件的门槛。过去，人们可能会因为时间或重要性不足而放弃想法，但现在，LLMs 的易用性使得“也许我可以试试看”的想法变得更加可行，每个闪现的创意都可能因为知道可以借助 LLM 实现而付诸行动。\nEnglish Summary\nLarge Language Models (LLMs) have significantly lowered the barrier to starting side projects or software. Previously, ideas might have been abandoned due to time constraints or perceived lack of importance, but LLMs now make the thought of 'maybe I'll just try it' more feasible, prompting action on every fleeting idea.\n🏷️ LLMs, side projects, productivity, software development\n \n11. 纽约市的风险投资家需要提升自我认知\nNYC’s venture capitalists need to love themselves — anildash.com · 1 天前 · ⭐ 22/30\n中文摘要\n作者希望纽约市的风险投资家能够提升他们的自我价值感。在支持和指导纽约市科技社区几十年后，作者认为自己有资格指出，一些投资者为了获得硅谷巨头的认可而降低姿态，而这些巨头却并不看好这座城市及其价值观。\nEnglish Summary\nThe author expresses a desire for New York City's venture capitalists to improve their self-esteem. After decades of supporting the city's tech community, the author observes some investors seeking approval from Silicon Valley tycoons who are perceived as dismissive of NYC's values and potential.\n🏷️ venture capital, NYC tech, startup ecosystem, self-esteem\n \n⚙️ 工程\n12. 技术搜索的结构\nThe Structure of Technological Search — construction-physics.com · 57 分钟前 · ⭐ 22/30\n中文摘要\n在近期的多篇论文以及作者在 Progress Conference 上的演讲中，我们探讨了“技术搜索”的各种角度。作者将创造新技术的过程视为一个搜索问题，可以通过收集信息来有效地缩小潜在选项的范围来解决。\nEnglish Summary\nIn several recent essays and a Progress Conference talk, the author explores various angles of 'technological search.' This concept views the process of creating new technology as a search problem, efficiently solved by gathering information to narrow down the space of possible options.\n🏷️ technological search, information gathering, problem solving\n \n13. 关于新的 macOS 27.3 警告：‘两步前进，尴尬后退？’\nMore on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’ — daringfireball.net · 1 天前 · ⭐ 22/30\n中文摘要\nJason Snell 在 Six Colors 上撰文指出，苹果在 Mac 警告提示方面似乎总是做得过火。他认为，苹果在推出一些与 Mac 警告相关的功能时，往往会适得其反，最终不得不进行调整以降低其负面影响。强行向用户推行不友好的用户界面，即使是为了保护用户，也不是一个好方法。\nEnglish Summary\nJason Snell at Six Colors argues that Apple's attempts to improve Mac alert warnings often go too far, leading to user-hostile interfaces that require toning down. He suggests that imposing such UI on users, even with protective intentions, is counterproductive and can breed resentment.\n🏷️ macOS, UI/UX, developer experience, alerts\n \n🔒 安全\n14. Datasette 1.0 Alpha 48 发布：增强的表过滤和 API 令牌管理\nMicrosoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day — krebsonsecurity.com · 1 天前 · ⭐ 27/30\n中文摘要\nDatasette 1.0 Alpha 系列迎来一次重要的功能更新。新版本引入了一个改进的表过滤表单，现在支持对外部键和常用值的自动完成搜索。此外，创建受限 API 令牌的用户界面也得到了显著优化，允许更精细地控制权限。这些更新旨在提升 Datasette 的数据探索和管理能力。\nEnglish Summary\nDatasette 1.0 alpha 48 introduces significant enhancements to its alpha series. A new table filter form now features autocomplete search against foreign keys and common values, improving data exploration. The UI for creating restricted API tokens has been greatly improved, allowing for more granular permission control. These updates aim to streamline data management and access within Datasette.\n🏷️ Microsoft, vulnerabilities, zero-day, Exchange\n \n📝 其他\n15. NASA 发布南希·格蕾丝·罗马空间望远镜首批图像\nNASA Releases First Photos From Nancy Grace Roman Space Telescope — daringfireball.net · 14 小时前 · ⭐ 23/30\n中文摘要\nNASA 发布了七张来自南希·格蕾丝·罗马空间望远镜（Nancy Grace Roman Space Telescope）的首批图像，展示了其高分辨率快速巡天宇宙的能力，并验证了用于直接成像太阳系外行星的新技术。其中最大的一张图像包含 10 吉像素，预示着该望远镜未来的科学探测潜力。\nEnglish Summary\nNASA has released seven initial images from the Nancy Grace Roman Space Telescope, showcasing its capability for high-resolution, rapid sky surveys and validating new technologies for directly imaging exoplanets. The largest image, containing 10 gigapixels, previews the telescope's planned surveys and its potential for future scientific discoveries.\n🏷️ Nancy Grace Roman Space Telescope, NASA, astronomy\n \n生成于 2026-12-10 13:59 | 扫描 82 源 → 获取 2513 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
   <script>
     const text = JSON.parse(document.getElementById('speech-text').textContent);
     const statusEl = document.getElementById('status');
