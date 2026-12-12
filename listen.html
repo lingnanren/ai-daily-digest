@@ -52,201 +52,201 @@
   <main class="shell">
     <article class="card">
       <p>🎧 <a href="https://lingnanren.github.io/ai-daily-digest/listen.html">点这里朗读今日日报</a></p>
-<h1>📰 AI 博客每日精选 — 2026-12-11</h1>
+<h1>📰 AI 博客每日精选 — 2026-12-12</h1>
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 <h2>📝 今日看点</h2>
-<p>今日技术看点聚焦云服务竞争格局与AI驱动的工程创新。欧洲云服务商面临与AWS等巨头的规模挑战，而AI正加速软件工程的自动化与形式化验证，SQLite数据库迁移功能也随之增强。同时，数据隐私与安全问题依然突出，用户文件名被发送至第三方平台引发关注。</p>
+<p>今日技术看点聚焦AI的务实应用与安全挑战。AI领域，文章探讨了重构的实际意义，并警示过度营销的AI项目，强调解决实际问题的重要性。安全方面，开源库orjson曝出关键漏洞，提醒开发者警惕不可信数据源，同时，对大型科技公司依赖的风险也进行了反思。此外，软件工厂的未来以及SQLite数据库迁移工具的更新也值得关注。</p>
 <hr>
 <h2>🏆 今日必读</h2>
-<p>🥇 <strong>欧洲云服务商为何难以匹敌AWS？</strong></p>
-<p><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson</a> — simonwillison.net · 6 小时前 · 🔒 安全</p>
+<p>🥇 <strong>“重构什么，具体来说？”</strong></p>
+<p><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">GPT-6.3 Astra</a> — simonwillison.net · 15 小时前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>尽管欧洲云服务商在荷兰云社区的努力下仍在增长，但与亚马逊AWS等巨头相比，它们在规模上仍存在巨大差距。文章探讨了欧洲云服务商在竞争中生存的独特性，并暗示了其面临的挑战。尽管面临挑战，欧洲云服务商仍在努力维持和发展其市场份额。</blockquote>
+<blockquote>文章探讨了在软件开发中，“重构”这一术语的模糊性，指出在没有明确具体问题的情况下，要求进行根本性的重构如同要求重构医院一样不切实际。作者强调，理解重构的具体目标，例如是改进管道还是医疗实践，对于有效执行至关重要。这种模糊性导致了对现有系统（如 iOS 应用）的持续不满，但缺乏可操作的改进方向。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Despite the resilience and growth of Dutch and European cloud companies, they remain approximately 100 times smaller than Amazon Web Services. The article discusses the unique situation of these European providers continuing to operate and even expand, while acknowledging the significant competitive disadvantage they face against hyperscale cloud giants.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 深入分析了欧洲本土云服务商在与AWS等巨头竞争中的生存现状与挑战。</p>
-<p>💡 <strong>Why read it</strong>: Provides an insightful analysis of the current situation and challenges faced by European cloud providers competing against hyperscale giants like AWS.</p>
-<p>🏷️ orjson, vulnerabilities, JSON parsing, Python</p>
-<p>🥈 <strong>sqlite-utils 数据库迁移功能增强：支持重复应用模式变更</strong></p>
-<p><a href="https://idiallo.com/byte-size/where-is-open-source-ai">Are we ever gonna have open source AI?</a> — idiallo.com · 16 小时前 · 🤖 AI / ML</p>
+<blockquote>This article critiques the vagueness of the term "rearchitect" in software development, likening a broad request to fundamentally rearchitect iOS to rearchitecting a hospital without specifying whether the issue is with plumbing or medical practice. It highlights that without clear, actionable goals, such requests are unhelpful and lead to persistent dissatisfaction with existing systems. The author emphasizes the need for specificity to enable effective improvements.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 这篇文章深刻剖析了软件开发中“重构”的模糊性，并提出了如何更清晰地定义和沟通技术改进目标。</p>
+<p>💡 <strong>Why read it</strong>: This piece offers a sharp critique of the ambiguity in software "rearchitecting" and proposes how to more clearly define and communicate technical improvement goals.</p>
+<p>🏷️ GPT-6.3 Astra, OpenAI, LLM</p>
+<p>🥈 <strong>简单的自托管 OpenBadges (V3)</strong></p>
+<p><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a> — krebsonsecurity.com · 1 天前 · 🔒 安全</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>sqlite-utils 在 v4 版本中引入了数据库迁移功能，并在 v4.3 版本中进一步增强，新增了创建迁移的 CLI 命令。这项功能允许开发者可重复地应用 SQLite 数据库的模式变更，提高了数据库管理的效率和可靠性。</blockquote>
+<blockquote>该博文介绍了如何使用最少的外部依赖来生成经过加密签名的 OpenBadges V3 文档。目前生成的徽章是有效的，但尚无法导入到 Credly 等数字钱包中。作者分享了这一过程的思考，并详细说明了签名和编码公共密钥的步骤。此方法旨在简化自托管 OpenBadges 的创建过程。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The sqlite-utils tool has enhanced its database migration capabilities, first introduced in version 4 and expanded in version 4.3 with new CLI commands for creating migrations. This feature enables developers to repeatedly apply schema changes to a SQLite database, improving management efficiency and reliability.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 了解如何使用 sqlite-utils 工具更高效、可重复地管理 SQLite 数据库的模式变更。</p>
-<p>💡 <strong>Why read it</strong>: Learn how to use the sqlite-utils tool for more efficient and repeatable management of SQLite database schema changes.</p>
-<p>🏷️ open source AI, open weight, training data, copyright</p>
-<p>🥉 <strong>ChatGPT Classic 的每日提示可被“向上滑动”关闭</strong></p>
-<p><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a> — simonwillison.net · 1 天前 · 🤖 AI / ML</p>
+<blockquote>This blog post details the process of generating cryptographically signed OpenBadges V3 documents with minimal external dependencies. While the generated badges are currently valid, they cannot yet be imported into digital wallets like Credly. The author walks through the steps of signing and encoding the public key, aiming for a simpler self-sovereign approach to badge creation.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 提供了生成自托管 OpenBadges V3 的实用指南，并讨论了其当前局限性。</p>
+<p>💡 <strong>Why read it</strong>: Provides a practical guide to generating self-sovereign OpenBadges V3, discussing its current limitations.</p>
+<p>🏷️ cryptocurrency exchange, sanctions, botnet, Cryptomus</p>
+<p>🥉 <strong>糟糕，我们又依赖了微软并再次受挫</strong></p>
+<p><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’</a> — daringfireball.net · 1 天前 · 🔒 安全</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>对于即将于一月底停止服务的 ChatGPT Classic Mac 应用，用户发现可以通过“向上滑动”手势来关闭其每日出现的提示信息。这为在应用停止服务前的剩余时间里，提供了一种更便捷的交互方式，避免了点击提示带来的不便。</blockquote>
+<blockquote>文章指出，科技公司（如微软）的重组、品牌重塑或合并等策略往往不会改变其根本的经营模式，导致用户再次受挫。作者以 IBM 为例，说明其全球销售渠道的整合会扼杀被收购的业务。当今的客户能够要求更灵活的解决方案，但依赖大型科技公司的封闭生态系统，用户最终会因其固有的商业模式而受损。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Users of ChatGPT Classic, the native Mac app slated for discontinuation at the end of January, have found a way to dismiss its daily prompts by using a 'swipe up' gesture. This offers a more convenient interaction method for the remaining weeks of the app's functionality, avoiding the annoyance of clicking the prompts.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 提供了一个实用的技巧，用于关闭即将停用的 ChatGPT Classic Mac 应用的每日提示。</p>
-<p>💡 <strong>Why read it</strong>: Offers a practical tip for dismissing the daily prompts in the soon-to-be-discontinued ChatGPT Classic Mac application.</p>
-<p>🏷️ LLM, AI safety, reasoning, alignment</p>
+<blockquote>The article argues that large tech companies' strategic shifts like reorganizations or rebranding often fail to alter their core business practices, leading to repeated user disappointment. Using IBM as an example, it illustrates how integrating acquisitions into global sales channels can be detrimental. While customers can now demand more flexible solutions, relying on closed ecosystems from major tech players ultimately leads to users being burned by their inherent business models.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 揭示了大型科技公司在重组和整合过程中对用户造成的潜在负面影响。</p>
+<p>💡 <strong>Why read it</strong>: Highlights the potential negative impact on users from large tech companies' restructuring and integration efforts.</p>
+<p>🏷️ Character.AI, user data, privacy, AI</p>
 <hr>
 <h2>📊 数据概览</h2>
-<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>82/92</td><td>2516 篇 → 40 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
+<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>81/92</td><td>2486 篇 → 39 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
 <h3>分类分布</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>pie showData
     title "文章分类分布"
-    "🔒 安全" : 4
-    "💡 观点 / 杂谈" : 4
-    "🛠 工具 / 开源" : 3
+    "🛠 工具 / 开源" : 6
+    "🔒 安全" : 3
+    "💡 观点 / 杂谈" : 3
     "🤖 AI / ML" : 2
-    "⚙️ 工程" : 2</code></pre></div>
+    "⚙️ 工程" : 1</code></pre></div>
 <h3>高频关键词</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>xychart-beta horizontal
     title "高频关键词"
-    x-axis ["orjson", "vulnerabilities", "json parsing", "python", "open source ai", "open weight", "training data", "copyright", "llm", "ai safety", "reasoning", "alignment"]
-    y-axis "出现次数" 0 --&gt; 3
-    bar [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]</code></pre></div>
+    x-axis ["datasette agent", "python", "sqlite-utils", "database", "gpt-6.3 astra", "openai", "llm", "cryptocurrency exchange", "sanctions", "botnet", "cryptomus", "character.ai"]
+    y-axis "出现次数" 0 --&gt; 4
+    bar [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]</code></pre></div>
 <div class="details">
 <p class="summary">📈 纯文本关键词图（终端友好）</p>
-<div class="code-wrap"><pre><code>orjson          │ ████████████████████ 1
-vulnerabilities │ ████████████████████ 1
-json parsing    │ ████████████████████ 1
-python          │ ████████████████████ 1
-open source ai  │ ████████████████████ 1
-open weight     │ ████████████████████ 1
-training data   │ ████████████████████ 1
-copyright       │ ████████████████████ 1
-llm             │ ████████████████████ 1
-ai safety       │ ████████████████████ 1</code></pre></div>
+<div class="code-wrap"><pre><code>datasette agent         │ ████████████████████ 2
+python                  │ ████████████████████ 2
+sqlite-utils            │ ████████████████████ 2
+database                │ ████████████████████ 2
+gpt-6.3 astra           │ ██████████░░░░░░░░░░ 1
+openai                  │ ██████████░░░░░░░░░░ 1
+llm                     │ ██████████░░░░░░░░░░ 1
+cryptocurrency exchange │ ██████████░░░░░░░░░░ 1
+sanctions               │ ██████████░░░░░░░░░░ 1
+botnet                  │ ██████████░░░░░░░░░░ 1</code></pre></div>
 </div>
 <h3>🏷️ 话题标签</h3>
-<p><strong>orjson</strong>(1) · <strong>vulnerabilities</strong>(1) · <strong>json parsing</strong>(1) · python(1) · open source ai(1) · open weight(1) · training data(1) · copyright(1) · llm(1) · ai safety(1) · reasoning(1) · alignment(1) · cryptocurrency exchange(1) · sanctions(1) · botnet(1) · cybercrime(1) · character.ai(1) · user data(1) · bankruptcy(1) · privacy(1)</p>
-<hr>
-<h2>🔒 安全</h2>
-<h3>1. 欧洲云服务商为何难以匹敌AWS？</h3>
-<p><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson</a> — <strong>simonwillison.net</strong> · 6 小时前 · ⭐ 26/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>尽管欧洲云服务商在荷兰云社区的努力下仍在增长，但与亚马逊AWS等巨头相比，它们在规模上仍存在巨大差距。文章探讨了欧洲云服务商在竞争中生存的独特性，并暗示了其面临的挑战。尽管面临挑战，欧洲云服务商仍在努力维持和发展其市场份额。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Despite the resilience and growth of Dutch and European cloud companies, they remain approximately 100 times smaller than Amazon Web Services. The article discusses the unique situation of these European providers continuing to operate and even expand, while acknowledging the significant competitive disadvantage they face against hyperscale cloud giants.</blockquote>
-<p>🏷️ orjson, vulnerabilities, JSON parsing, Python</p>
-<hr>
-<h3>2. 技术搜索的结构化分析</h3>
-<p><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a> — <strong>krebsonsecurity.com</strong> · 1 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>技术搜索被视为一个信息收集以缩小选项空间的问题。文章探讨了技术创新过程的搜索性，并将其与信息论和优化理论联系起来。这种视角有助于理解新技术的发现和发展过程。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Technological search is conceptualized as a problem of gathering information to narrow down the space of possible options. The article explores the search-like nature of technological innovation, linking it to information theory and optimization principles to understand the discovery and development of new technologies.</blockquote>
-<p>🏷️ cryptocurrency exchange, sanctions, botnet, cybercrime</p>
-<hr>
-<h3>3. Keygen 的 Portal 已正式可用</h3>
-<p><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’</a> — <strong>daringfireball.net</strong> · 15 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Keygen 公司宣布其开源仪表板 Portal 已结束 Beta 测试，现已正式可用。Portal 为用户提供了一个管理和监控其服务的界面。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Keygen has announced that Portal, their open-source dashboard, is now generally available after completing its beta testing phase. Portal provides users with an interface for managing and monitoring their services.</blockquote>
-<p>🏷️ Character.AI, user data, bankruptcy, privacy</p>
-<hr>
-<h3>4. Backblaze 客户发现“跟踪像素”将用户文件名发送至 LinkedIn</h3>
-<p><a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/">Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn</a> — <strong>daringfireball.net</strong> · 22 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Backblaze 已从其 B2 云存储服务中移除了一个跟踪工具，该工具曾将用户文件的元数据发送至 LinkedIn。该跟踪行为是由一位用户在浏览上传文件时发现的，并分享了相关截图，显示该服务界面加载了包括 LinkedIn 在内的多个跟踪器。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Backblaze has removed a tracking tool from its B2 cloud storage service that was sending user file metadata to LinkedIn. The tracking was discovered by a user browsing uploaded files, who shared screenshots showing multiple trackers, including one for LinkedIn, loaded on the service's interface.</blockquote>
-<p>🏷️ Backblaze, tracking pixel, LinkedIn, metadata</p>
-<hr>
-<h2>💡 观点 / 杂谈</h2>
-<h3>5. 纽约的风险投资家需要爱自己</h3>
-<p><a href="https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/">NYC’s venture capitalists need to love themselves</a> — <strong>anildash.com</strong> · 19 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>作者认为，纽约的风险投资家在支持本地科技社区几十年后，不应为了迎合硅谷的某些巨头而降低姿态。他批评一些投资者为了获得认可而过度迎合，而这些硅谷巨头可能并不认同纽约的价值观。作者呼吁投资者应更自信，并专注于支持纽约本地的创新。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The author urges New York venture capitalists to maintain their self-esteem and not seek approval from Silicon Valley tycoons who may not share NYC's values. After decades of supporting the local tech community, he criticizes some investors for lowering themselves for validation and advocates for greater confidence and focus on nurturing local innovation.</blockquote>
-<p>🏷️ venture capital, NYC tech, self-esteem, community</p>
-<hr>
-<h3>6. 糟糕，我们又依赖了微软并被坑了</h3>
-<p><a href="https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/">Whoops We All Relied on Microsoft and Got Burned Again</a> — <strong>matduggan.com</strong> · 2 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>文章指出，科技公司（如微软）的重组、品牌重塑或并购等行为，最终往往会损害其收购的产品或服务。作者以 IBM 为例，说明大型企业试图将收购业务整合进其全球销售渠道时，往往会导致被收购方无法生存。文章暗示，对微软的依赖可能再次导致类似结果。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The article argues that corporate restructurings, rebrandings, or mergers by tech companies like Microsoft often lead to the detriment of acquired products or services. Using IBM as an example, it illustrates how large enterprises integrating acquisitions into their global sales channels can cause those acquisitions to fail, suggesting that reliance on Microsoft could lead to similar outcomes.</blockquote>
-<p>🏷️ Microsoft, technology industry, business strategy, vendor lock-in</p>
-<hr>
-<h3>7. 为何不选择我们的云？</h3>
-<p><a href="https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/">Maar waarom toch niet onze cloud?</a> — <strong>berthub.eu</strong> · 3 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>文章回顾了作者在荷兰云社区的演讲，探讨了荷兰及欧洲本土云服务商的现状。尽管这些公司在努力发展，但与亚马逊AWS等巨头相比，规模仍有巨大差距。演讲中还提到了欧洲云服务商能够生存下来的特殊性，并对未来进行了展望。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The author reflects on a presentation given at the Dutch Cloud Community, discussing the current state of Dutch and European cloud providers. Despite their efforts and growth, they remain significantly smaller than giants like Amazon AWS. The talk also touched upon the unique factors enabling European cloud providers to survive and offered future perspectives.</blockquote>
-<p>🏷️ European cloud, Dutch Cloud Community, cloud market, competition</p>
-<hr>
-<h3>8. 技术搜索的结构</h3>
-<p><a href="https://www.construction-physics.com/p/the-structure-of-technological-search">The Structure of Technological Search</a> — <strong>construction-physics.com</strong> · 1 天前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>本文探讨了“技术搜索”的概念，将其视为一个搜索问题。作者在近期的文章和演讲中，从不同角度分析了创造新技术的这个过程。核心观点是将技术创新类比于信息收集以缩小选择空间的过程。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This article explores the concept of 'technological search,' framing it as a search problem. The author analyzes this process of creating new technology from various angles in recent essays and talks. The core idea is to liken technological innovation to gathering information to narrow down the space of possible options.</blockquote>
-<p>🏷️ technological search, innovation, information gathering, problem solving</p>
+<p><strong>datasette agent</strong>(2) · <strong>python</strong>(2) · <strong>sqlite-utils</strong>(2) · database(2) · gpt-6.3 astra(1) · openai(1) · llm(1) · cryptocurrency exchange(1) · sanctions(1) · botnet(1) · cryptomus(1) · character.ai(1) · user data(1) · privacy(1) · ai(1) · datasette(1) · graphql(1) · open source ai(1) · ai training data(1) · copyright(1)</p>
 <hr>
 <h2>🛠 工具 / 开源</h2>
-<h3>9. sqlite-utils 迁移：可重复地应用 SQLite 数据库的模式更改（Advent Day 10）</h3>
-<p><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 22/30</p>
+<h3>1. 软件工厂应有低产出量</h3>
+<p><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a> — <strong>simonwillison.net</strong> · 14 小时前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>该文章介绍了 sqlite-utils 工具在 4.0 版本中新增的数据库迁移功能。随后在 4.3 版本中，作者进一步扩展了该功能，增加了用于创建新迁移的命令行工具。这使得开发者能够更方便地管理和应用 SQLite 数据库的模式更改。</blockquote>
+<blockquote>文章定义“软件工厂”为一种自动化整个软件工程循环（从需求到生产部署）的系统。作者认为，这种自动化工厂的出现，将使软件工程师的角色转变为维护工厂本身，而非直接编写代码。然而，作者提出一个反直觉的观点：软件工厂应该有低产出量，以确保质量和可控性，避免大规模自动化带来的风险。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article introduces the database migration feature added to sqlite-utils in version 4.0. Subsequently, in version 4.3, the author further extended this functionality by adding CLI commands for creating new migrations. This allows developers to more easily manage and apply schema changes to SQLite databases.</blockquote>
-<p>🏷️ sqlite-utils, database migrations, SQLite, schema changes</p>
+<blockquote>The article defines a "software factory" as an agentic system automating the entire software engineering loop, from requirements to production. It posits that software engineers will shift to maintaining these factories rather than writing code directly. Counterintuitively, the author argues that software factories should have a low output volume to ensure quality and controllability, mitigating risks associated with large-scale automation.</blockquote>
+<p>🏷️ Datasette, GraphQL, Datasette Agent</p>
 <hr>
-<h3>10. 你可以“向上滑动”来关闭 ChatGPT Classic 的每日提示</h3>
-<p><a href="https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement">You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover</a> — <strong>daringfireball.net</strong> · 22 小时前 · ⭐ 22/30</p>
+<h3>2. datasette-graphql 3.2a0 版本发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">datasette-graphql 3.2a0</a> — <strong>simonwillison.net</strong> · 17 小时前 · ⭐ 23/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章提到了 OpenAI 即将停止支持的 Mac 原生应用 ChatGPT Classic。作者尚未找到合适的替代品，但分享了一个读者提供的技巧，用于关闭该应用每天出现的烦人提示。这个技巧是通过向上滑动屏幕来实现的。</blockquote>
+<blockquote>datasette-graphql 插件发布了 3.2a0 版本，新增了与 Datasette Agent 的可选集成功能。安装此版本后，Datasette Agent 将获得用于组合和测试 GraphQL 查询的新工具，从而提升了数据查询的灵活性和效率。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The article discusses ChatGPT Classic, a native Mac app from OpenAI that will be discontinued. While the author hasn't found a suitable replacement yet, they share a reader-submitted tip for dismissing the app's annoying daily prompts. This tip involves performing a 'swipe up' gesture.</blockquote>
-<p>🏷️ ChatGPT Classic, dismiss, Mac app, alternatives</p>
+<blockquote>datasette-graphql has released version 3.2a0, introducing optional integration with Datasette Agent. This integration equips the agent with new tools for composing and testing GraphQL queries, enhancing data querying flexibility and efficiency.</blockquote>
+<p>🏷️ datasette-graphql, Datasette Agent, plugin</p>
 <hr>
-<h3>11. Portal 现已全面可用</h3>
-<p><a href="https://keygen.sh/blog/portal-is-now-generally-available/">Portal is now generally available</a> — <strong>keygen.sh</strong> · 1 天前 · ⭐ 22/30</p>
+<h3>3. sqlite-utils 迁移功能，用于可重复地应用 SQLite 数据库的模式更改（Advent Day 10）</h3>
+<p><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 23/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Keygen 公司推出的全新开源仪表板 Portal 已结束 Beta 测试阶段，现已全面可用。这意味着用户可以开始使用这个新的仪表板工具。</blockquote>
+<blockquote>sqlite-utils 在 v4 版本中引入了数据库迁移功能，允许开发者可重复地应用 SQLite 数据库的模式更改。最新发布的 v4.3 版本进一步扩展了此功能，增加了创建新迁移的 CLI 命令，简化了数据库版本管理。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Portal, Keygen's new open-source dashboard, has officially exited its beta phase and is now generally available. This signifies that the new dashboard tool is ready for widespread use.</blockquote>
-<p>🏷️ Keygen, Portal, open source, dashboard</p>
+<blockquote>sqlite-utils introduced database migrations in version 4, enabling repeatable application of schema changes to SQLite databases. The latest release, v4.3, enhances this by adding CLI commands for creating new migrations, simplifying database version management.</blockquote>
+<p>🏷️ sqlite-utils, migrations, SQLite, database</p>
+<hr>
+<h3>4. 本周包管理：2026 年 12 月 12 日</h3>
+<p><a href="https://nesbitt.io/2026/12/12/this-week-in-package-management.html">This Week in Package Management: 12 December 2026</a> — <strong>nesbitt.io</strong> · 4 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>本周包管理动态汇集了来自包管理领域的最新发布、安全公告和相关文章。内容涵盖了不同包管理工具和生态系统的更新信息，为开发者和系统管理员提供了重要的行业资讯。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This week in package management compiles recent releases, advisories, and articles from across the package management landscape. It provides updates on various package management tools and ecosystems, offering essential industry news for developers and administrators.</blockquote>
+<p>🏷️ package management, releases, advisories</p>
+<hr>
+<h3>5. 简易自托管 OpenBadges (V3)</h3>
+<p><a href="https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/">Simple Self-Sovereign OpenBadges (V3)</a> — <strong>shkspr.mobi</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>这篇博文介绍了如何用最少的外部依赖项生成一个经过加密签名的 OpenBadges V3 文档。目前生成的徽章是有效的，但无法导入到 Credly 等数字钱包中。文章内容是作者在没有 AI 帮助下凭记忆撰写的，可能存在一些错误。博文还包含一个目录，解释了徽章的意义以及签名的编码方式。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This blog post details how to create a cryptographically signed OpenBadges V3 document with minimal external dependencies. While the generated badges are currently valid, they cannot be imported into digital wallets like Credly. The author notes the content is stream-of-consciousness and written by a human without AI assistance. It includes a table of contents and discusses the meaning of badges and signature encoding.</blockquote>
+<p>🏷️ OpenBadges, self-sovereign identity, cryptography</p>
+<hr>
+<h3>6. sqlite-utils 4.3</h3>
+<p><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">sqlite-utils 4.3</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>这是 sqlite-utils 4.3 的发布版本。本月，作者在录制关于 sqlite-utils 迁移的年历视频时，受到启发添加了一个新功能。现在可以创建和更新迁移文件，该功能已在 sqlite-utils 的最新文档中得到说明。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This is the release announcement for sqlite-utils 4.3. Inspired by recording an advent calendar video about migrations in sqlite-utils, a new feature has been added. Users can now create and update migration files, as detailed in the latest documentation.</blockquote>
+<p>🏷️ sqlite-utils, release, Python, database</p>
+<hr>
+<h2>🔒 安全</h2>
+<h3>7. 简单的自托管 OpenBadges (V3)</h3>
+<p><a href="https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/">Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</a> — <strong>krebsonsecurity.com</strong> · 1 天前 · ⭐ 26/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>该博文介绍了如何使用最少的外部依赖来生成经过加密签名的 OpenBadges V3 文档。目前生成的徽章是有效的，但尚无法导入到 Credly 等数字钱包中。作者分享了这一过程的思考，并详细说明了签名和编码公共密钥的步骤。此方法旨在简化自托管 OpenBadges 的创建过程。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This blog post details the process of generating cryptographically signed OpenBadges V3 documents with minimal external dependencies. While the generated badges are currently valid, they cannot yet be imported into digital wallets like Credly. The author walks through the steps of signing and encoding the public key, aiming for a simpler self-sovereign approach to badge creation.</blockquote>
+<p>🏷️ cryptocurrency exchange, sanctions, botnet, Cryptomus</p>
+<hr>
+<h3>8. 糟糕，我们又依赖了微软并再次受挫</h3>
+<p><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 26/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章指出，科技公司（如微软）的重组、品牌重塑或合并等策略往往不会改变其根本的经营模式，导致用户再次受挫。作者以 IBM 为例，说明其全球销售渠道的整合会扼杀被收购的业务。当今的客户能够要求更灵活的解决方案，但依赖大型科技公司的封闭生态系统，用户最终会因其固有的商业模式而受损。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The article argues that large tech companies' strategic shifts like reorganizations or rebranding often fail to alter their core business practices, leading to repeated user disappointment. Using IBM as an example, it illustrates how integrating acquisitions into global sales channels can be detrimental. While customers can now demand more flexible solutions, relying on closed ecosystems from major tech players ultimately leads to users being burned by their inherent business models.</blockquote>
+<p>🏷️ Character.AI, user data, privacy, AI</p>
+<hr>
+<h3>9. orjson 存在未修复的关键漏洞</h3>
+<p><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 24/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>Trail of Bits 发现 Python/C JSON 解析库 orjson 存在关键漏洞，但维护者未能及时发布补丁。如果用户使用该库处理来自不可信来源的 JSON 数据，应立即采取措施，例如移除该库或切换到其他替代方案，以防范潜在的安全风险。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Trail of Bits has identified critical vulnerabilities in the orjson Python/C JSON parsing library, with the maintainer failing to release a patch. Users handling JSON from untrusted sources should take immediate action, such as removing or switching from orjson, to mitigate security risks.</blockquote>
+<p>🏷️ vulnerabilities, orjson, Python, security</p>
+<hr>
+<h2>💡 观点 / 杂谈</h2>
+<h3>10. 最“响亮”的 AI 是那些推销 AI 的 AI</h3>
+<p><a href="https://idiallo.com/blog/loud">Loud</a> — <strong>idiallo.com</strong> · 19 小时前 · ⭐ 23/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章指出，那些最受关注的 AI 项目往往是那些极力推销自己、制造紧迫感（“不采用就落后”）的 AI 公司。这些项目通过跨平台营销和夸大其词来吸引眼球，但真正成功的 AI 项目需要的是解决实际问题，而非仅仅是营销噱头。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The article posits that the 'loudest' AI projects are those aggressively marketing themselves, creating a sense of urgency. These often rely on cross-platform promotion and hype rather than demonstrating genuine utility in solving real-world problems.</blockquote>
+<p>🏷️ loudest AI, AI sales, hype</p>
+<hr>
+<h3>11. “重构什么，具体来说？”</h3>
+<p><a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">‘Rebuild What, Exactly?’</a> — <strong>daringfireball.net</strong> · 17 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>Sam Henri Gold 扩展了他本周引用的精彩推文，这次他表示是“对原始材料的诚实接触”。他认为，如果以重构 iOS 系统为生，这就像被要求重构医院一样不切实际。他需要知道对方是质疑管道问题还是医疗实践本身。文章还提到，Gurman 对应用程序的持久性感到沮丧。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Sam Henri Gold expands on his tweet, offering an "honest engagement with the source material." He argues that being asked to fundamentally rearchitect iOS is as actionable as rearchitecting a hospital. The author highlights the need for specificity, questioning whether the issue lies with the plumbing or the practice of medicine itself. The piece also touches upon Gurman's lament regarding app persistence.</blockquote>
+<p>🏷️ rearchitect, iOS, software engineering</p>
+<hr>
+<h3>12. 糟糕，我们又依赖微软了，结果又被坑了</h3>
+<p><a href="https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/">Whoops We All Relied on Microsoft and Got Burned Again</a> — <strong>matduggan.com</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>在科技行业待久了，你会了解每个公司的套路：更换 CEO、重组、品牌重塑、合并，这些都无关紧要。IBM 会毁掉它收购的任何东西，因为它试图将其纳入其全球销售渠道，没有人能在这种过程中生存下来。文章指出，如今每个客户都可以要求...</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The author observes that in the tech industry, company tactics like CEO changes, reorganizations, rebranding, and mergers are cyclical and ultimately ineffective. IBM is cited as an example of a company that ruins its acquisitions by forcing them into its global sales channels, a process from which no entity can survive. The article implies that customers now have leverage to demand...</blockquote>
+<p>🏷️ Microsoft, IBM, tech industry, business strategy</p>
 <hr>
 <h2>🤖 AI / ML</h2>
-<h3>12. sqlite-utils 数据库迁移功能增强：支持重复应用模式变更</h3>
-<p><a href="https://idiallo.com/byte-size/where-is-open-source-ai">Are we ever gonna have open source AI?</a> — <strong>idiallo.com</strong> · 16 小时前 · ⭐ 26/30</p>
+<h3>13. “重构什么，具体来说？”</h3>
+<p><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">GPT-6.3 Astra</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 28/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>sqlite-utils 在 v4 版本中引入了数据库迁移功能，并在 v4.3 版本中进一步增强，新增了创建迁移的 CLI 命令。这项功能允许开发者可重复地应用 SQLite 数据库的模式变更，提高了数据库管理的效率和可靠性。</blockquote>
+<blockquote>文章探讨了在软件开发中，“重构”这一术语的模糊性，指出在没有明确具体问题的情况下，要求进行根本性的重构如同要求重构医院一样不切实际。作者强调，理解重构的具体目标，例如是改进管道还是医疗实践，对于有效执行至关重要。这种模糊性导致了对现有系统（如 iOS 应用）的持续不满，但缺乏可操作的改进方向。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The sqlite-utils tool has enhanced its database migration capabilities, first introduced in version 4 and expanded in version 4.3 with new CLI commands for creating migrations. This feature enables developers to repeatedly apply schema changes to a SQLite database, improving management efficiency and reliability.</blockquote>
-<p>🏷️ open source AI, open weight, training data, copyright</p>
+<blockquote>This article critiques the vagueness of the term "rearchitect" in software development, likening a broad request to fundamentally rearchitect iOS to rearchitecting a hospital without specifying whether the issue is with plumbing or medical practice. It highlights that without clear, actionable goals, such requests are unhelpful and lead to persistent dissatisfaction with existing systems. The author emphasizes the need for specificity to enable effective improvements.</blockquote>
+<p>🏷️ GPT-6.3 Astra, OpenAI, LLM</p>
 <hr>
-<h3>13. ChatGPT Classic 的每日提示可被“向上滑动”关闭</h3>
-<p><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 26/30</p>
+<h3>14. sqlite-utils 4.3 发布</h3>
+<p><a href="https://idiallo.com/byte-size/where-is-open-source-ai">Are we ever gonna have open source AI?</a> — <strong>idiallo.com</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>对于即将于一月底停止服务的 ChatGPT Classic Mac 应用，用户发现可以通过“向上滑动”手势来关闭其每日出现的提示信息。这为在应用停止服务前的剩余时间里，提供了一种更便捷的交互方式，避免了点击提示带来的不便。</blockquote>
+<blockquote>sqlite-utils 4.3 版本现已发布，新增了创建和更新迁移文件的功能。这一改进受到作者在制作关于 <code>sqlite-utils</code> 迁移的 advent calendar 视频的启发。新功能允许用户直接在命令行中管理数据库迁移脚本，简化了数据库模式的版本控制和演进过程。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Users of ChatGPT Classic, the native Mac app slated for discontinuation at the end of January, have found a way to dismiss its daily prompts by using a 'swipe up' gesture. This offers a more convenient interaction method for the remaining weeks of the app's functionality, avoiding the annoyance of clicking the prompts.</blockquote>
-<p>🏷️ LLM, AI safety, reasoning, alignment</p>
+<blockquote>Version 4.3 of sqlite-utils has been released, introducing the ability to create and update migration files. This feature was inspired by the author's advent calendar video series on migrations. The update simplifies database schema versioning and evolution by allowing users to manage migration scripts directly via the command line.</blockquote>
+<p>🏷️ open source AI, AI training data, copyright, open weight</p>
 <hr>
 <h2>⚙️ 工程</h2>
-<h3>14. 软件工厂应有低产出量</h3>
-<p><a href="https://seangoedecke.com/software-factories-should-have-a-low-output-volume/">Software factories should have a low output volume</a> — <strong>seangoedecke.com</strong> · 14 小时前 · ⭐ 23/30</p>
+<h3>15. 软件工厂应有较低的产出量</h3>
+<p><a href="https://seangoedecke.com/software-factories-should-have-a-low-output-volume/">Software factories should have a low output volume</a> — <strong>seangoedecke.com</strong> · 1 天前 · ⭐ 22/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章提出，“软件工厂”是指自动化整个软件工程循环（从需求到生产部署）的代理系统。作者认为，这类系统的理想状态是低产出量，因为高产出量可能导致质量下降或难以管理，而软件工程师的角色应转变为维护和优化这些工厂，而非直接编写代码。</blockquote>
+<blockquote>“软件工厂”被定义为一个自动化整个软件工程循环的智能系统，包括接收需求、起草变更、审查和测试代码，以及将其部署到生产环境。该理念的支持者认为，软件工程师的职责将转变为维护这个工厂，而不是编写实际的代码。文章探讨了这种自动化模式对软件开发的影响。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>A 'software factory' is defined as an agentic system automating the entire software engineering loop. The author argues that such systems should have a low output volume to maintain quality and manageability, with software engineers shifting to maintaining and optimizing these factories rather than direct coding.</blockquote>
-<p>🏷️ software factory, agentic systems, automation, software engineering</p>
+<blockquote>A "software factory" is described as an agentic system that automates the entire software engineering loop, from requirements gathering to deployment. Proponents believe software engineers will shift to maintaining these factories rather than writing code. The article explores the implications of this automated approach on software development.</blockquote>
+<p>🏷️ software factory, automation, AI agents, engineering</p>
 <hr>
-<h3>15. 形式化方法剧场</h3>
-<p><a href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/">Formal Methods Theater</a> — <strong>buttondown.com/hillelwayne</strong> · 22 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>随着 AI 实验室在证明 C 代码和改变数学领域方面取得进展，形式化方法（Formal Methods）正变得热门。文章指出，当 AI 能够处理形式化过程中最枯燥的部分时，许多人开始尝试利用这一趋势，但这种“剧场化”的尝试可能掩盖了实际的挑战和局限性。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Formal methods are gaining traction as AI labs demonstrate capabilities in proving C code and advancing mathematics. The article suggests that as AI agents handle the most tedious aspects of formalization, many are attempting to capitalize on this trend, potentially creating a 'theater' that obscures the actual challenges and limitations.</blockquote>
-<p>🏷️ formal methods, AI, verification, mathematics</p>
-<hr>
-<p>*生成于 2026-12-11 14:35 | 扫描 82 源 → 获取 2516 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
+<p>*生成于 2026-12-12 14:24 | 扫描 81 源 → 获取 2486 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
     </article>
   </main>
-  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-11\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦云服务竞争格局与AI驱动的工程创新。欧洲云服务商面临与AWS等巨头的规模挑战，而AI正加速软件工程的自动化与形式化验证，SQLite数据库迁移功能也随之增强。同时，数据隐私与安全问题依然突出，用户文件名被发送至第三方平台引发关注。\n \n🏆 今日必读\n🥇 欧洲云服务商为何难以匹敌AWS？\nUnpatched critical vulnerabilities in orjson — simonwillison.net · 6 小时前 · 🔒 安全\n中文摘要\n尽管欧洲云服务商在荷兰云社区的努力下仍在增长，但与亚马逊AWS等巨头相比，它们在规模上仍存在巨大差距。文章探讨了欧洲云服务商在竞争中生存的独特性，并暗示了其面临的挑战。尽管面临挑战，欧洲云服务商仍在努力维持和发展其市场份额。\nEnglish Summary\nDespite the resilience and growth of Dutch and European cloud companies, they remain approximately 100 times smaller than Amazon Web Services. The article discusses the unique situation of these European providers continuing to operate and even expand, while acknowledging the significant competitive disadvantage they face against hyperscale cloud giants.\n💡 为什么值得读: 深入分析了欧洲本土云服务商在与AWS等巨头竞争中的生存现状与挑战。\n💡 Why read it: Provides an insightful analysis of the current situation and challenges faced by European cloud providers competing against hyperscale giants like AWS.\n🏷️ orjson, vulnerabilities, JSON parsing, Python\n🥈 sqlite-utils 数据库迁移功能增强：支持重复应用模式变更\nAre we ever gonna have open source AI? — idiallo.com · 16 小时前 · 🤖 AI / ML\n中文摘要\nsqlite-utils 在 v4 版本中引入了数据库迁移功能，并在 v4.3 版本中进一步增强，新增了创建迁移的 CLI 命令。这项功能允许开发者可重复地应用 SQLite 数据库的模式变更，提高了数据库管理的效率和可靠性。\nEnglish Summary\nThe sqlite-utils tool has enhanced its database migration capabilities, first introduced in version 4 and expanded in version 4.3 with new CLI commands for creating migrations. This feature enables developers to repeatedly apply schema changes to a SQLite database, improving management efficiency and reliability.\n💡 为什么值得读: 了解如何使用 sqlite-utils 工具更高效、可重复地管理 SQLite 数据库的模式变更。\n💡 Why read it: Learn how to use the sqlite-utils tool for more efficient and repeatable management of SQLite database schema changes.\n🏷️ open source AI, open weight, training data, copyright\n🥉 ChatGPT Classic 的每日提示可被“向上滑动”关闭\nQuoting Claude Model 4 — simonwillison.net · 1 天前 · 🤖 AI / ML\n中文摘要\n对于即将于一月底停止服务的 ChatGPT Classic Mac 应用，用户发现可以通过“向上滑动”手势来关闭其每日出现的提示信息。这为在应用停止服务前的剩余时间里，提供了一种更便捷的交互方式，避免了点击提示带来的不便。\nEnglish Summary\nUsers of ChatGPT Classic, the native Mac app slated for discontinuation at the end of January, have found a way to dismiss its daily prompts by using a 'swipe up' gesture. This offers a more convenient interaction method for the remaining weeks of the app's functionality, avoiding the annoyance of clicking the prompts.\n💡 为什么值得读: 提供了一个实用的技巧，用于关闭即将停用的 ChatGPT Classic Mac 应用的每日提示。\n💡 Why read it: Offers a practical tip for dismissing the daily prompts in the soon-to-be-discontinued ChatGPT Classic Mac application.\n🏷️ LLM, AI safety, reasoning, alignment\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🔒 安全\" : 4\n \"💡 观点 / 杂谈\" : 4\n \"🛠 工具 / 开源\" : 3\n \"🤖 AI / ML\" : 2\n \"⚙️ 工程\" : 2\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"orjson\", \"vulnerabilities\", \"json parsing\", \"python\", \"open source ai\", \"open weight\", \"training data\", \"copyright\", \"llm\", \"ai safety\", \"reasoning\", \"alignment\"]\n y-axis \"出现次数\" 0 --> 3\n bar [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\norjson │ ████████████████████ 1\nvulnerabilities │ ████████████████████ 1\njson parsing │ ████████████████████ 1\npython │ ████████████████████ 1\nopen source ai │ ████████████████████ 1\nopen weight │ ████████████████████ 1\ntraining data │ ████████████████████ 1\ncopyright │ ████████████████████ 1\nllm │ ████████████████████ 1\nai safety │ ████████████████████ 1\n🏷️ 话题标签\norjson(1) · vulnerabilities(1) · json parsing(1) · python(1) · open source ai(1) · open weight(1) · training data(1) · copyright(1) · llm(1) · ai safety(1) · reasoning(1) · alignment(1) · cryptocurrency exchange(1) · sanctions(1) · botnet(1) · cybercrime(1) · character.ai(1) · user data(1) · bankruptcy(1) · privacy(1)\n \n🔒 安全\n1. 欧洲云服务商为何难以匹敌AWS？\nUnpatched critical vulnerabilities in orjson — simonwillison.net · 6 小时前 · ⭐ 26/30\n中文摘要\n尽管欧洲云服务商在荷兰云社区的努力下仍在增长，但与亚马逊AWS等巨头相比，它们在规模上仍存在巨大差距。文章探讨了欧洲云服务商在竞争中生存的独特性，并暗示了其面临的挑战。尽管面临挑战，欧洲云服务商仍在努力维持和发展其市场份额。\nEnglish Summary\nDespite the resilience and growth of Dutch and European cloud companies, they remain approximately 100 times smaller than Amazon Web Services. The article discusses the unique situation of these European providers continuing to operate and even expand, while acknowledging the significant competitive disadvantage they face against hyperscale cloud giants.\n🏷️ orjson, vulnerabilities, JSON parsing, Python\n \n2. 技术搜索的结构化分析\nSanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model — krebsonsecurity.com · 1 小时前 · ⭐ 24/30\n中文摘要\n技术搜索被视为一个信息收集以缩小选项空间的问题。文章探讨了技术创新过程的搜索性，并将其与信息论和优化理论联系起来。这种视角有助于理解新技术的发现和发展过程。\nEnglish Summary\nTechnological search is conceptualized as a problem of gathering information to narrow down the space of possible options. The article explores the search-like nature of technological innovation, linking it to information theory and optimization principles to understand the discovery and development of new technologies.\n🏷️ cryptocurrency exchange, sanctions, botnet, cybercrime\n \n3. Keygen 的 Portal 已正式可用\n‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’ — daringfireball.net · 15 小时前 · ⭐ 24/30\n中文摘要\nKeygen 公司宣布其开源仪表板 Portal 已结束 Beta 测试，现已正式可用。Portal 为用户提供了一个管理和监控其服务的界面。\nEnglish Summary\nKeygen has announced that Portal, their open-source dashboard, is now generally available after completing its beta testing phase. Portal provides users with an interface for managing and monitoring their services.\n🏷️ Character.AI, user data, bankruptcy, privacy\n \n4. Backblaze 客户发现“跟踪像素”将用户文件名发送至 LinkedIn\nBackblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn — daringfireball.net · 22 小时前 · ⭐ 24/30\n中文摘要\nBackblaze 已从其 B2 云存储服务中移除了一个跟踪工具，该工具曾将用户文件的元数据发送至 LinkedIn。该跟踪行为是由一位用户在浏览上传文件时发现的，并分享了相关截图，显示该服务界面加载了包括 LinkedIn 在内的多个跟踪器。\nEnglish Summary\nBackblaze has removed a tracking tool from its B2 cloud storage service that was sending user file metadata to LinkedIn. The tracking was discovered by a user browsing uploaded files, who shared screenshots showing multiple trackers, including one for LinkedIn, loaded on the service's interface.\n🏷️ Backblaze, tracking pixel, LinkedIn, metadata\n \n💡 观点 / 杂谈\n5. 纽约的风险投资家需要爱自己\nNYC’s venture capitalists need to love themselves — anildash.com · 19 小时前 · ⭐ 23/30\n中文摘要\n作者认为，纽约的风险投资家在支持本地科技社区几十年后，不应为了迎合硅谷的某些巨头而降低姿态。他批评一些投资者为了获得认可而过度迎合，而这些硅谷巨头可能并不认同纽约的价值观。作者呼吁投资者应更自信，并专注于支持纽约本地的创新。\nEnglish Summary\nThe author urges New York venture capitalists to maintain their self-esteem and not seek approval from Silicon Valley tycoons who may not share NYC's values. After decades of supporting the local tech community, he criticizes some investors for lowering themselves for validation and advocates for greater confidence and focus on nurturing local innovation.\n🏷️ venture capital, NYC tech, self-esteem, community\n \n6. 糟糕，我们又依赖了微软并被坑了\nWhoops We All Relied on Microsoft and Got Burned Again — matduggan.com · 2 小时前 · ⭐ 22/30\n中文摘要\n文章指出，科技公司（如微软）的重组、品牌重塑或并购等行为，最终往往会损害其收购的产品或服务。作者以 IBM 为例，说明大型企业试图将收购业务整合进其全球销售渠道时，往往会导致被收购方无法生存。文章暗示，对微软的依赖可能再次导致类似结果。\nEnglish Summary\nThe article argues that corporate restructurings, rebrandings, or mergers by tech companies like Microsoft often lead to the detriment of acquired products or services. Using IBM as an example, it illustrates how large enterprises integrating acquisitions into their global sales channels can cause those acquisitions to fail, suggesting that reliance on Microsoft could lead to similar outcomes.\n🏷️ Microsoft, technology industry, business strategy, vendor lock-in\n \n7. 为何不选择我们的云？\nMaar waarom toch niet onze cloud? — berthub.eu · 3 小时前 · ⭐ 22/30\n中文摘要\n文章回顾了作者在荷兰云社区的演讲，探讨了荷兰及欧洲本土云服务商的现状。尽管这些公司在努力发展，但与亚马逊AWS等巨头相比，规模仍有巨大差距。演讲中还提到了欧洲云服务商能够生存下来的特殊性，并对未来进行了展望。\nEnglish Summary\nThe author reflects on a presentation given at the Dutch Cloud Community, discussing the current state of Dutch and European cloud providers. Despite their efforts and growth, they remain significantly smaller than giants like Amazon AWS. The talk also touched upon the unique factors enabling European cloud providers to survive and offered future perspectives.\n🏷️ European cloud, Dutch Cloud Community, cloud market, competition\n \n8. 技术搜索的结构\nThe Structure of Technological Search — construction-physics.com · 1 天前 · ⭐ 22/30\n中文摘要\n本文探讨了“技术搜索”的概念，将其视为一个搜索问题。作者在近期的文章和演讲中，从不同角度分析了创造新技术的这个过程。核心观点是将技术创新类比于信息收集以缩小选择空间的过程。\nEnglish Summary\nThis article explores the concept of 'technological search,' framing it as a search problem. The author analyzes this process of creating new technology from various angles in recent essays and talks. The core idea is to liken technological innovation to gathering information to narrow down the space of possible options.\n🏷️ technological search, innovation, information gathering, problem solving\n \n🛠 工具 / 开源\n9. sqlite-utils 迁移：可重复地应用 SQLite 数据库的模式更改（Advent Day 10）\nsqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) — simonwillison.net · 15 小时前 · ⭐ 22/30\n中文摘要\n该文章介绍了 sqlite-utils 工具在 4.0 版本中新增的数据库迁移功能。随后在 4.3 版本中，作者进一步扩展了该功能，增加了用于创建新迁移的命令行工具。这使得开发者能够更方便地管理和应用 SQLite 数据库的模式更改。\nEnglish Summary\nThis article introduces the database migration feature added to sqlite-utils in version 4.0. Subsequently, in version 4.3, the author further extended this functionality by adding CLI commands for creating new migrations. This allows developers to more easily manage and apply schema changes to SQLite databases.\n🏷️ sqlite-utils, database migrations, SQLite, schema changes\n \n10. 你可以“向上滑动”来关闭 ChatGPT Classic 的每日提示\nYou Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover — daringfireball.net · 22 小时前 · ⭐ 22/30\n中文摘要\n文章提到了 OpenAI 即将停止支持的 Mac 原生应用 ChatGPT Classic。作者尚未找到合适的替代品，但分享了一个读者提供的技巧，用于关闭该应用每天出现的烦人提示。这个技巧是通过向上滑动屏幕来实现的。\nEnglish Summary\nThe article discusses ChatGPT Classic, a native Mac app from OpenAI that will be discontinued. While the author hasn't found a suitable replacement yet, they share a reader-submitted tip for dismissing the app's annoying daily prompts. This tip involves performing a 'swipe up' gesture.\n🏷️ ChatGPT Classic, dismiss, Mac app, alternatives\n \n11. Portal 现已全面可用\nPortal is now generally available — keygen.sh · 1 天前 · ⭐ 22/30\n中文摘要\nKeygen 公司推出的全新开源仪表板 Portal 已结束 Beta 测试阶段，现已全面可用。这意味着用户可以开始使用这个新的仪表板工具。\nEnglish Summary\nPortal, Keygen's new open-source dashboard, has officially exited its beta phase and is now generally available. This signifies that the new dashboard tool is ready for widespread use.\n🏷️ Keygen, Portal, open source, dashboard\n \n🤖 AI / ML\n12. sqlite-utils 数据库迁移功能增强：支持重复应用模式变更\nAre we ever gonna have open source AI? — idiallo.com · 16 小时前 · ⭐ 26/30\n中文摘要\nsqlite-utils 在 v4 版本中引入了数据库迁移功能，并在 v4.3 版本中进一步增强，新增了创建迁移的 CLI 命令。这项功能允许开发者可重复地应用 SQLite 数据库的模式变更，提高了数据库管理的效率和可靠性。\nEnglish Summary\nThe sqlite-utils tool has enhanced its database migration capabilities, first introduced in version 4 and expanded in version 4.3 with new CLI commands for creating migrations. This feature enables developers to repeatedly apply schema changes to a SQLite database, improving management efficiency and reliability.\n🏷️ open source AI, open weight, training data, copyright\n \n13. ChatGPT Classic 的每日提示可被“向上滑动”关闭\nQuoting Claude Model 4 — simonwillison.net · 1 天前 · ⭐ 26/30\n中文摘要\n对于即将于一月底停止服务的 ChatGPT Classic Mac 应用，用户发现可以通过“向上滑动”手势来关闭其每日出现的提示信息。这为在应用停止服务前的剩余时间里，提供了一种更便捷的交互方式，避免了点击提示带来的不便。\nEnglish Summary\nUsers of ChatGPT Classic, the native Mac app slated for discontinuation at the end of January, have found a way to dismiss its daily prompts by using a 'swipe up' gesture. This offers a more convenient interaction method for the remaining weeks of the app's functionality, avoiding the annoyance of clicking the prompts.\n🏷️ LLM, AI safety, reasoning, alignment\n \n⚙️ 工程\n14. 软件工厂应有低产出量\nSoftware factories should have a low output volume — seangoedecke.com · 14 小时前 · ⭐ 23/30\n中文摘要\n文章提出，“软件工厂”是指自动化整个软件工程循环（从需求到生产部署）的代理系统。作者认为，这类系统的理想状态是低产出量，因为高产出量可能导致质量下降或难以管理，而软件工程师的角色应转变为维护和优化这些工厂，而非直接编写代码。\nEnglish Summary\nA 'software factory' is defined as an agentic system automating the entire software engineering loop. The author argues that such systems should have a low output volume to maintain quality and manageability, with software engineers shifting to maintaining and optimizing these factories rather than direct coding.\n🏷️ software factory, agentic systems, automation, software engineering\n \n15. 形式化方法剧场\nFormal Methods Theater — buttondown.com/hillelwayne · 22 小时前 · ⭐ 23/30\n中文摘要\n随着 AI 实验室在证明 C 代码和改变数学领域方面取得进展，形式化方法（Formal Methods）正变得热门。文章指出，当 AI 能够处理形式化过程中最枯燥的部分时，许多人开始尝试利用这一趋势，但这种“剧场化”的尝试可能掩盖了实际的挑战和局限性。\nEnglish Summary\nFormal methods are gaining traction as AI labs demonstrate capabilities in proving C code and advancing mathematics. The article suggests that as AI agents handle the most tedious aspects of formalization, many are attempting to capitalize on this trend, potentially creating a 'theater' that obscures the actual challenges and limitations.\n🏷️ formal methods, AI, verification, mathematics\n \n生成于 2026-12-11 14:35 | 扫描 82 源 → 获取 2516 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
+  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-12\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦AI的务实应用与安全挑战。AI领域，文章探讨了重构的实际意义，并警示过度营销的AI项目，强调解决实际问题的重要性。安全方面，开源库orjson曝出关键漏洞，提醒开发者警惕不可信数据源，同时，对大型科技公司依赖的风险也进行了反思。此外，软件工厂的未来以及SQLite数据库迁移工具的更新也值得关注。\n \n🏆 今日必读\n🥇 “重构什么，具体来说？”\nGPT-6.3 Astra — simonwillison.net · 15 小时前 · 🤖 AI / ML\n中文摘要\n文章探讨了在软件开发中，“重构”这一术语的模糊性，指出在没有明确具体问题的情况下，要求进行根本性的重构如同要求重构医院一样不切实际。作者强调，理解重构的具体目标，例如是改进管道还是医疗实践，对于有效执行至关重要。这种模糊性导致了对现有系统（如 iOS 应用）的持续不满，但缺乏可操作的改进方向。\nEnglish Summary\nThis article critiques the vagueness of the term \"rearchitect\" in software development, likening a broad request to fundamentally rearchitect iOS to rearchitecting a hospital without specifying whether the issue is with plumbing or medical practice. It highlights that without clear, actionable goals, such requests are unhelpful and lead to persistent dissatisfaction with existing systems. The author emphasizes the need for specificity to enable effective improvements.\n💡 为什么值得读: 这篇文章深刻剖析了软件开发中“重构”的模糊性，并提出了如何更清晰地定义和沟通技术改进目标。\n💡 Why read it: This piece offers a sharp critique of the ambiguity in software \"rearchitecting\" and proposes how to more clearly define and communicate technical improvement goals.\n🏷️ GPT-6.3 Astra, OpenAI, LLM\n🥈 简单的自托管 OpenBadges (V3)\nSanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model — krebsonsecurity.com · 1 天前 · 🔒 安全\n中文摘要\n该博文介绍了如何使用最少的外部依赖来生成经过加密签名的 OpenBadges V3 文档。目前生成的徽章是有效的，但尚无法导入到 Credly 等数字钱包中。作者分享了这一过程的思考，并详细说明了签名和编码公共密钥的步骤。此方法旨在简化自托管 OpenBadges 的创建过程。\nEnglish Summary\nThis blog post details the process of generating cryptographically signed OpenBadges V3 documents with minimal external dependencies. While the generated badges are currently valid, they cannot yet be imported into digital wallets like Credly. The author walks through the steps of signing and encoding the public key, aiming for a simpler self-sovereign approach to badge creation.\n💡 为什么值得读: 提供了生成自托管 OpenBadges V3 的实用指南，并讨论了其当前局限性。\n💡 Why read it: Provides a practical guide to generating self-sovereign OpenBadges V3, discussing its current limitations.\n🏷️ cryptocurrency exchange, sanctions, botnet, Cryptomus\n🥉 糟糕，我们又依赖了微软并再次受挫\n‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’ — daringfireball.net · 1 天前 · 🔒 安全\n中文摘要\n文章指出，科技公司（如微软）的重组、品牌重塑或合并等策略往往不会改变其根本的经营模式，导致用户再次受挫。作者以 IBM 为例，说明其全球销售渠道的整合会扼杀被收购的业务。当今的客户能够要求更灵活的解决方案，但依赖大型科技公司的封闭生态系统，用户最终会因其固有的商业模式而受损。\nEnglish Summary\nThe article argues that large tech companies' strategic shifts like reorganizations or rebranding often fail to alter their core business practices, leading to repeated user disappointment. Using IBM as an example, it illustrates how integrating acquisitions into global sales channels can be detrimental. While customers can now demand more flexible solutions, relying on closed ecosystems from major tech players ultimately leads to users being burned by their inherent business models.\n💡 为什么值得读: 揭示了大型科技公司在重组和整合过程中对用户造成的潜在负面影响。\n💡 Why read it: Highlights the potential negative impact on users from large tech companies' restructuring and integration efforts.\n🏷️ Character.AI, user data, privacy, AI\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🛠 工具 / 开源\" : 6\n \"🔒 安全\" : 3\n \"💡 观点 / 杂谈\" : 3\n \"🤖 AI / ML\" : 2\n \"⚙️ 工程\" : 1\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"datasette agent\", \"python\", \"sqlite-utils\", \"database\", \"gpt-6.3 astra\", \"openai\", \"llm\", \"cryptocurrency exchange\", \"sanctions\", \"botnet\", \"cryptomus\", \"character.ai\"]\n y-axis \"出现次数\" 0 --> 4\n bar [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\ndatasette agent │ ████████████████████ 2\npython │ ████████████████████ 2\nsqlite-utils │ ████████████████████ 2\ndatabase │ ████████████████████ 2\ngpt-6.3 astra │ ██████████░░░░░░░░░░ 1\nopenai │ ██████████░░░░░░░░░░ 1\nllm │ ██████████░░░░░░░░░░ 1\ncryptocurrency exchange │ ██████████░░░░░░░░░░ 1\nsanctions │ ██████████░░░░░░░░░░ 1\nbotnet │ ██████████░░░░░░░░░░ 1\n🏷️ 话题标签\ndatasette agent(2) · python(2) · sqlite-utils(2) · database(2) · gpt-6.3 astra(1) · openai(1) · llm(1) · cryptocurrency exchange(1) · sanctions(1) · botnet(1) · cryptomus(1) · character.ai(1) · user data(1) · privacy(1) · ai(1) · datasette(1) · graphql(1) · open source ai(1) · ai training data(1) · copyright(1)\n \n🛠 工具 / 开源\n1. 软件工厂应有低产出量\nAdding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) — simonwillison.net · 14 小时前 · ⭐ 25/30\n中文摘要\n文章定义“软件工厂”为一种自动化整个软件工程循环（从需求到生产部署）的系统。作者认为，这种自动化工厂的出现，将使软件工程师的角色转变为维护工厂本身，而非直接编写代码。然而，作者提出一个反直觉的观点：软件工厂应该有低产出量，以确保质量和可控性，避免大规模自动化带来的风险。\nEnglish Summary\nThe article defines a \"software factory\" as an agentic system automating the entire software engineering loop, from requirements to production. It posits that software engineers will shift to maintaining these factories rather than writing code directly. Counterintuitively, the author argues that software factories should have a low output volume to ensure quality and controllability, mitigating risks associated with large-scale automation.\n🏷️ Datasette, GraphQL, Datasette Agent\n \n2. datasette-graphql 3.2a0 版本发布\ndatasette-graphql 3.2a0 — simonwillison.net · 17 小时前 · ⭐ 23/30\n中文摘要\ndatasette-graphql 插件发布了 3.2a0 版本，新增了与 Datasette Agent 的可选集成功能。安装此版本后，Datasette Agent 将获得用于组合和测试 GraphQL 查询的新工具，从而提升了数据查询的灵活性和效率。\nEnglish Summary\ndatasette-graphql has released version 3.2a0, introducing optional integration with Datasette Agent. This integration equips the agent with new tools for composing and testing GraphQL queries, enhancing data querying flexibility and efficiency.\n🏷️ datasette-graphql, Datasette Agent, plugin\n \n3. sqlite-utils 迁移功能，用于可重复地应用 SQLite 数据库的模式更改（Advent Day 10）\nsqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) — simonwillison.net · 1 天前 · ⭐ 23/30\n中文摘要\nsqlite-utils 在 v4 版本中引入了数据库迁移功能，允许开发者可重复地应用 SQLite 数据库的模式更改。最新发布的 v4.3 版本进一步扩展了此功能，增加了创建新迁移的 CLI 命令，简化了数据库版本管理。\nEnglish Summary\nsqlite-utils introduced database migrations in version 4, enabling repeatable application of schema changes to SQLite databases. The latest release, v4.3, enhances this by adding CLI commands for creating new migrations, simplifying database version management.\n🏷️ sqlite-utils, migrations, SQLite, database\n \n4. 本周包管理：2026 年 12 月 12 日\nThis Week in Package Management: 12 December 2026 — nesbitt.io · 4 小时前 · ⭐ 22/30\n中文摘要\n本周包管理动态汇集了来自包管理领域的最新发布、安全公告和相关文章。内容涵盖了不同包管理工具和生态系统的更新信息，为开发者和系统管理员提供了重要的行业资讯。\nEnglish Summary\nThis week in package management compiles recent releases, advisories, and articles from across the package management landscape. It provides updates on various package management tools and ecosystems, offering essential industry news for developers and administrators.\n🏷️ package management, releases, advisories\n \n5. 简易自托管 OpenBadges (V3)\nSimple Self-Sovereign OpenBadges (V3) — shkspr.mobi · 1 天前 · ⭐ 22/30\n中文摘要\n这篇博文介绍了如何用最少的外部依赖项生成一个经过加密签名的 OpenBadges V3 文档。目前生成的徽章是有效的，但无法导入到 Credly 等数字钱包中。文章内容是作者在没有 AI 帮助下凭记忆撰写的，可能存在一些错误。博文还包含一个目录，解释了徽章的意义以及签名的编码方式。\nEnglish Summary\nThis blog post details how to create a cryptographically signed OpenBadges V3 document with minimal external dependencies. While the generated badges are currently valid, they cannot be imported into digital wallets like Credly. The author notes the content is stream-of-consciousness and written by a human without AI assistance. It includes a table of contents and discusses the meaning of badges and signature encoding.\n🏷️ OpenBadges, self-sovereign identity, cryptography\n \n6. sqlite-utils 4.3\nsqlite-utils 4.3 — simonwillison.net · 1 天前 · ⭐ 22/30\n中文摘要\n这是 sqlite-utils 4.3 的发布版本。本月，作者在录制关于 sqlite-utils 迁移的年历视频时，受到启发添加了一个新功能。现在可以创建和更新迁移文件，该功能已在 sqlite-utils 的最新文档中得到说明。\nEnglish Summary\nThis is the release announcement for sqlite-utils 4.3. Inspired by recording an advent calendar video about migrations in sqlite-utils, a new feature has been added. Users can now create and update migration files, as detailed in the latest documentation.\n🏷️ sqlite-utils, release, Python, database\n \n🔒 安全\n7. 简单的自托管 OpenBadges (V3)\nSanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model — krebsonsecurity.com · 1 天前 · ⭐ 26/30\n中文摘要\n该博文介绍了如何使用最少的外部依赖来生成经过加密签名的 OpenBadges V3 文档。目前生成的徽章是有效的，但尚无法导入到 Credly 等数字钱包中。作者分享了这一过程的思考，并详细说明了签名和编码公共密钥的步骤。此方法旨在简化自托管 OpenBadges 的创建过程。\nEnglish Summary\nThis blog post details the process of generating cryptographically signed OpenBadges V3 documents with minimal external dependencies. While the generated badges are currently valid, they cannot yet be imported into digital wallets like Credly. The author walks through the steps of signing and encoding the public key, aiming for a simpler self-sovereign approach to badge creation.\n🏷️ cryptocurrency exchange, sanctions, botnet, Cryptomus\n \n8. 糟糕，我们又依赖了微软并再次受挫\n‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’ — daringfireball.net · 1 天前 · ⭐ 26/30\n中文摘要\n文章指出，科技公司（如微软）的重组、品牌重塑或合并等策略往往不会改变其根本的经营模式，导致用户再次受挫。作者以 IBM 为例，说明其全球销售渠道的整合会扼杀被收购的业务。当今的客户能够要求更灵活的解决方案，但依赖大型科技公司的封闭生态系统，用户最终会因其固有的商业模式而受损。\nEnglish Summary\nThe article argues that large tech companies' strategic shifts like reorganizations or rebranding often fail to alter their core business practices, leading to repeated user disappointment. Using IBM as an example, it illustrates how integrating acquisitions into global sales channels can be detrimental. While customers can now demand more flexible solutions, relying on closed ecosystems from major tech players ultimately leads to users being burned by their inherent business models.\n🏷️ Character.AI, user data, privacy, AI\n \n9. orjson 存在未修复的关键漏洞\nUnpatched critical vulnerabilities in orjson — simonwillison.net · 1 天前 · ⭐ 24/30\n中文摘要\nTrail of Bits 发现 Python/C JSON 解析库 orjson 存在关键漏洞，但维护者未能及时发布补丁。如果用户使用该库处理来自不可信来源的 JSON 数据，应立即采取措施，例如移除该库或切换到其他替代方案，以防范潜在的安全风险。\nEnglish Summary\nTrail of Bits has identified critical vulnerabilities in the orjson Python/C JSON parsing library, with the maintainer failing to release a patch. Users handling JSON from untrusted sources should take immediate action, such as removing or switching from orjson, to mitigate security risks.\n🏷️ vulnerabilities, orjson, Python, security\n \n💡 观点 / 杂谈\n10. 最“响亮”的 AI 是那些推销 AI 的 AI\nLoud — idiallo.com · 19 小时前 · ⭐ 23/30\n中文摘要\n文章指出，那些最受关注的 AI 项目往往是那些极力推销自己、制造紧迫感（“不采用就落后”）的 AI 公司。这些项目通过跨平台营销和夸大其词来吸引眼球，但真正成功的 AI 项目需要的是解决实际问题，而非仅仅是营销噱头。\nEnglish Summary\nThe article posits that the 'loudest' AI projects are those aggressively marketing themselves, creating a sense of urgency. These often rely on cross-platform promotion and hype rather than demonstrating genuine utility in solving real-world problems.\n🏷️ loudest AI, AI sales, hype\n \n11. “重构什么，具体来说？”\n‘Rebuild What, Exactly?’ — daringfireball.net · 17 小时前 · ⭐ 22/30\n中文摘要\nSam Henri Gold 扩展了他本周引用的精彩推文，这次他表示是“对原始材料的诚实接触”。他认为，如果以重构 iOS 系统为生，这就像被要求重构医院一样不切实际。他需要知道对方是质疑管道问题还是医疗实践本身。文章还提到，Gurman 对应用程序的持久性感到沮丧。\nEnglish Summary\nSam Henri Gold expands on his tweet, offering an \"honest engagement with the source material.\" He argues that being asked to fundamentally rearchitect iOS is as actionable as rearchitecting a hospital. The author highlights the need for specificity, questioning whether the issue lies with the plumbing or the practice of medicine itself. The piece also touches upon Gurman's lament regarding app persistence.\n🏷️ rearchitect, iOS, software engineering\n \n12. 糟糕，我们又依赖微软了，结果又被坑了\nWhoops We All Relied on Microsoft and Got Burned Again — matduggan.com · 1 天前 · ⭐ 22/30\n中文摘要\n在科技行业待久了，你会了解每个公司的套路：更换 CEO、重组、品牌重塑、合并，这些都无关紧要。IBM 会毁掉它收购的任何东西，因为它试图将其纳入其全球销售渠道，没有人能在这种过程中生存下来。文章指出，如今每个客户都可以要求...\nEnglish Summary\nThe author observes that in the tech industry, company tactics like CEO changes, reorganizations, rebranding, and mergers are cyclical and ultimately ineffective. IBM is cited as an example of a company that ruins its acquisitions by forcing them into its global sales channels, a process from which no entity can survive. The article implies that customers now have leverage to demand...\n🏷️ Microsoft, IBM, tech industry, business strategy\n \n🤖 AI / ML\n13. “重构什么，具体来说？”\nGPT-6.3 Astra — simonwillison.net · 15 小时前 · ⭐ 28/30\n中文摘要\n文章探讨了在软件开发中，“重构”这一术语的模糊性，指出在没有明确具体问题的情况下，要求进行根本性的重构如同要求重构医院一样不切实际。作者强调，理解重构的具体目标，例如是改进管道还是医疗实践，对于有效执行至关重要。这种模糊性导致了对现有系统（如 iOS 应用）的持续不满，但缺乏可操作的改进方向。\nEnglish Summary\nThis article critiques the vagueness of the term \"rearchitect\" in software development, likening a broad request to fundamentally rearchitect iOS to rearchitecting a hospital without specifying whether the issue is with plumbing or medical practice. It highlights that without clear, actionable goals, such requests are unhelpful and lead to persistent dissatisfaction with existing systems. The author emphasizes the need for specificity to enable effective improvements.\n🏷️ GPT-6.3 Astra, OpenAI, LLM\n \n14. sqlite-utils 4.3 发布\nAre we ever gonna have open source AI? — idiallo.com · 1 天前 · ⭐ 25/30\n中文摘要\nsqlite-utils 4.3 版本现已发布，新增了创建和更新迁移文件的功能。这一改进受到作者在制作关于 sqlite-utils 迁移的 advent calendar 视频的启发。新功能允许用户直接在命令行中管理数据库迁移脚本，简化了数据库模式的版本控制和演进过程。\nEnglish Summary\nVersion 4.3 of sqlite-utils has been released, introducing the ability to create and update migration files. This feature was inspired by the author's advent calendar video series on migrations. The update simplifies database schema versioning and evolution by allowing users to manage migration scripts directly via the command line.\n🏷️ open source AI, AI training data, copyright, open weight\n \n⚙️ 工程\n15. 软件工厂应有较低的产出量\nSoftware factories should have a low output volume — seangoedecke.com · 1 天前 · ⭐ 22/30\n中文摘要\n“软件工厂”被定义为一个自动化整个软件工程循环的智能系统，包括接收需求、起草变更、审查和测试代码，以及将其部署到生产环境。该理念的支持者认为，软件工程师的职责将转变为维护这个工厂，而不是编写实际的代码。文章探讨了这种自动化模式对软件开发的影响。\nEnglish Summary\nA \"software factory\" is described as an agentic system that automates the entire software engineering loop, from requirements gathering to deployment. Proponents believe software engineers will shift to maintaining these factories rather than writing code. The article explores the implications of this automated approach on software development.\n🏷️ software factory, automation, AI agents, engineering\n \n生成于 2026-12-12 14:24 | 扫描 81 源 → 获取 2486 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
   <script>
     const text = JSON.parse(document.getElementById('speech-text').textContent);
     const statusEl = document.getElementById('status');
