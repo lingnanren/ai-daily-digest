@@ -52,199 +52,201 @@
   <main class="shell">
     <article class="card">
       <p>🎧 <a href="https://lingnanren.github.io/ai-daily-digest/listen.html">点这里朗读今日日报</a></p>
-<h1>📰 AI 博客每日精选 — 2026-12-15</h1>
+<h1>📰 AI 博客每日精选 — 2026-12-16</h1>
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 <h2>📝 今日看点</h2>
-<p>今日技术看点聚焦人工智能的快速发展及其对各领域的影响。一方面，大型语言模型（LLM）在内容生成和应用中的潜力日益显现，但也引发了关于原创性证明的讨论；另一方面，AI 技术正加速 WebAssembly 的普及，并被集成到如 Siri 等产品中以提升用户体验。同时，安全领域在密码学算法和数据安全方面也取得了新进展。</p>
+<p>今日技术看点聚焦AI的最新进展与挑战，从数学猜想的突破到Siri AI的体验优化，再到代码执行沙盒的创新。同时，安全领域也动态频频，包括源代码控制的更新以及在非传统硬件上运行操作系统的探索，显示出技术边界的不断拓展。</p>
 <hr>
 <h2>🏆 今日必读</h2>
-<p>🥇 <strong>奇数特征域上的离散对数问题</strong></p>
-<p><a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/">Introducing Pwned Rewind: Your Data Breach History in Review</a> — troyhunt.com · 3 小时前 · 🔒 安全</p>
+<p>🥇 <strong>SkyVault AI 试图阻止对一篇报道的公开访问</strong></p>
+<p><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI Attack Tools are Making Margin Calls on Tech Debt</a> — krebsonsecurity.com · 8 小时前 · 🔒 安全</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章讨论了求解有限域上离散对数问题的最新算法进展。继前一天关于特征为2的域的算法之后，今天又出现了一个针对素数p特征的域的算法。这些进展对于密码学和相关领域具有重要意义。</blockquote>
+<blockquote>SkyVault AI 公司因一篇关于其业务的报道向作者发出了法律威胁。作者在文章中详细记录了这些威胁，并提供了相关证据。尽管面临法律压力，作者仍选择公开这些信息，以揭示 SkyVault AI 的行为。此举旨在让公众了解该公司的运作方式以及其试图压制批评性报道的意图。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This post discusses recent algorithmic advancements in solving the discrete logarithm problem over finite fields. Following a paper on algorithms for fields of characteristic 2, a new algorithm for fields with characteristic p (where p is prime) has been published. These developments are significant for cryptography and related fields.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 了解求解离散对数问题的最新算法进展，这对于密码学研究至关重要。</p>
-<p>💡 <strong>Why read it</strong>: Understand the latest algorithmic progress in solving the discrete logarithm problem, which is crucial for cryptography research.</p>
-<p>🏷️ data breaches, Have I Been Pwned, personal data, cybersecurity</p>
-<p>🥈 <strong>使用“提取列”功能重构 Datasette 表格（Datasette Advent Day 14）</strong></p>
-<p><a href="https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/">Major Generalization of Fermat’s Theorem</a> — johndcook.com · 4 小时前 · 🤖 AI / ML</p>
+<blockquote>SkyVault AI LLC has issued legal threats to an author following their reporting on the company. The author details these threats and provides evidence of SkyVault AI's attempts to suppress the article. Despite the legal pressure, the author has chosen to make the information public to expose the company's actions. This aims to inform the public about SkyVault AI's operations and their efforts to silence critical reporting.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 了解科技公司如何试图压制负面报道，以及作者如何应对法律威胁。</p>
+<p>💡 <strong>Why read it</strong>: Understand how tech companies attempt to suppress negative reporting and how authors respond to legal threats.</p>
+<p>🏷️ AI, cyberattack, tech debt, data breaches</p>
+<p>🥈 <strong>费马大定理的重大推广：Beal 猜想被证明</strong></p>
+<p><a href="https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/">You can have power over AI’s presence in your life</a> — anildash.com · 1 天前 · 💡 观点 / 杂谈</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Datasette 引入了一项名为“提取列”的新功能，允许用户通过将一个或多个列提取到单独的外键关系表中来重构反规范化的表。此功能旨在简化数据模型，提高数据规范化程度，并可能改善查询性能。该功能已合并到主分支，但尚未正式发布。</blockquote>
+<blockquote>OpenAI 发布了一项新定理，该定理是 Beal 猜想的证明，并对费马大定理进行了重大推广。新定理指出，如果正整数 x, y, z 和整数 i, j, k (≥ 3) 满足 xi + yj = zk，那么 x, y, 和 z 必定有一个共同的素数因子。费马大定理是该定理在 i = j = k 时的特例。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Datasette introduces a new 'extract columns' feature that allows users to refactor denormalized tables by extracting one or more columns into a separate foreign key relationship table. This feature aims to simplify data models, improve normalization, and potentially enhance query performance. The functionality has been merged but not yet officially released.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 了解 Datasette 中用于简化数据模型和重构表格的新功能。</p>
-<p>💡 <strong>Why read it</strong>: Learn about a new feature in Datasette for simplifying data models and refactoring tables.</p>
-<p>🏷️ OpenAI, Fermat's Theorem, Beal's conjecture, number theory</p>
-<p>🥉 <strong>引用 Sarah Drasner 关于 WebAssembly 的观点</strong></p>
-<p><a href="https://www.troyhunt.com/weekly-update-534/">Weekly Update 534: Live from Vienna, all the week’s data breaches</a> — troyhunt.com · 5 小时前 · 🔒 安全</p>
+<blockquote>A significant generalization of Fermat's Last Theorem has been proven, which is also a proof of Beal's Conjecture. The new theorem states that if positive integers x, y, and z, and integers i, j, and k (≥ 3) satisfy xi + yj = zk, then x, y, and z must share a common prime factor. Fermat's Last Theorem is a special case where i = j = k.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 探索数论领域的最新突破，了解一个著名猜想如何被证明并推广。</p>
+<p>💡 <strong>Why read it</strong>: Explore a recent breakthrough in number theory and understand how a famous conjecture has been proven and generalized.</p>
+<p>🏷️ AI, control, privacy, Big Tech</p>
+<p>🥉 <strong>本周源代码控制动态：2026年12月16日</strong></p>
+<p><a href="https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/">Handen uit de mouwen, voordat we compleet de moeder gehackt worden</a> — berthub.eu · 2 小时前 · 🔒 安全</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Sarah Drasner 认为，人工智能的兴起极大地降低了 WebAssembly (WASM) 的使用门槛，因为它吸收了许多原本阻碍团队采用 WASM 的工具链和 FFI/绑定摩擦。同时，AI 催生了对快速、可移植沙箱的巨大新需求。这使得 WASM 对于构建插件系统、边缘计算、多客户端共享逻辑或沙箱化 AI 生成代码等场景变得更加可行，不再仅限于大型平台团队。</blockquote>
+<blockquote>本周源代码控制领域发布了多项更新、安全公告和相关文章。内容涵盖了版本控制系统和代码托管平台（forges）的最新动态。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Sarah Drasner posits that AI has significantly lowered the barrier to entry for WebAssembly (WASM) by absorbing toolchain and FFI/binding friction. This, coupled with a growing need for fast, portable sandboxes, makes WASM increasingly attractive for plugin systems, edge compute, shared logic, and sandboxing AI-generated code, even for smaller teams.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 了解 AI 如何改变 WebAssembly 的应用前景，以及其在现代开发中的新机遇。</p>
-<p>💡 <strong>Why read it</strong>: Understand how AI is reshaping the prospects of WebAssembly and its new opportunities in modern development.</p>
-<p>🏷️ data breaches, cybersecurity, Australia, incident response</p>
+<blockquote>This week in source control features releases, advisories, and articles from across the version control and forges ecosystem. It provides a snapshot of recent developments in the field.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 快速了解版本控制和代码托管领域的最新技术动态和安全信息。</p>
+<p>💡 <strong>Why read it</strong>: Quickly catch up on the latest developments and security information in version control and code hosting.</p>
+<p>🏷️ cybersecurity, hacking, DigiD, government</p>
 <hr>
 <h2>📊 数据概览</h2>
-<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>83/92</td><td>2594 篇 → 38 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
+<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>83/92</td><td>2595 篇 → 47 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
 <h3>分类分布</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>pie showData
     title "文章分类分布"
-    "🤖 AI / ML" : 6
-    "💡 观点 / 杂谈" : 4
-    "🔒 安全" : 3
-    "🛠 工具 / 开源" : 2</code></pre></div>
+    "🔒 安全" : 5
+    "🛠 工具 / 开源" : 4
+    "💡 观点 / 杂谈" : 2
+    "⚙️ 工程" : 2
+    "📝 其他" : 2</code></pre></div>
 <h3>高频关键词</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>xychart-beta horizontal
     title "高频关键词"
-    x-axis ["ai", "siri", "data breaches", "cybersecurity", "apple", "have i been pwned", "personal data", "openai", "fermat's theorem", "beal's conjecture", "number theory", "australia"]
-    y-axis "出现次数" 0 --&gt; 7
-    bar [5, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]</code></pre></div>
+    x-axis ["ai", "data breaches", "privacy", "cybersecurity", "datasette", "release", "sandbox", "cyberattack", "tech debt", "control", "big tech", "hacking"]
+    y-axis "出现次数" 0 --&gt; 6
+    bar [4, 3, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]</code></pre></div>
 <div class="details">
 <p class="summary">📈 纯文本关键词图（终端友好）</p>
-<div class="code-wrap"><pre><code>ai                │ ████████████████████ 5
-siri              │ ████████████░░░░░░░░ 3
-data breaches     │ ████████░░░░░░░░░░░░ 2
-cybersecurity     │ ████████░░░░░░░░░░░░ 2
-apple             │ ████████░░░░░░░░░░░░ 2
-have i been pwned │ ████░░░░░░░░░░░░░░░░ 1
-personal data     │ ████░░░░░░░░░░░░░░░░ 1
-openai            │ ████░░░░░░░░░░░░░░░░ 1
-fermat's theorem  │ ████░░░░░░░░░░░░░░░░ 1
-beal's conjecture │ ████░░░░░░░░░░░░░░░░ 1</code></pre></div>
+<div class="code-wrap"><pre><code>ai            │ ████████████████████ 4
+data breaches │ ███████████████░░░░░ 3
+privacy       │ ██████████░░░░░░░░░░ 2
+cybersecurity │ ██████████░░░░░░░░░░ 2
+datasette     │ ██████████░░░░░░░░░░ 2
+release       │ ██████████░░░░░░░░░░ 2
+sandbox       │ ██████████░░░░░░░░░░ 2
+cyberattack   │ █████░░░░░░░░░░░░░░░ 1
+tech debt     │ █████░░░░░░░░░░░░░░░ 1
+control       │ █████░░░░░░░░░░░░░░░ 1</code></pre></div>
 </div>
 <h3>🏷️ 话题标签</h3>
-<p><strong>ai</strong>(5) · <strong>siri</strong>(3) · <strong>data breaches</strong>(2) · cybersecurity(2) · apple(2) · have i been pwned(1) · personal data(1) · openai(1) · fermat's theorem(1) · beal's conjecture(1) · number theory(1) · australia(1) · incident response(1) · control(1) · privacy(1) · big tech(1) · ai agents(1) · authentication(1) · workos(1) · identity(1)</p>
-<hr>
-<h2>🤖 AI / ML</h2>
-<h3>1. 使用“提取列”功能重构 Datasette 表格（Datasette Advent Day 14）</h3>
-<p><a href="https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/">Major Generalization of Fermat’s Theorem</a> — <strong>johndcook.com</strong> · 4 小时前 · ⭐ 25/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Datasette 引入了一项名为“提取列”的新功能，允许用户通过将一个或多个列提取到单独的外键关系表中来重构反规范化的表。此功能旨在简化数据模型，提高数据规范化程度，并可能改善查询性能。该功能已合并到主分支，但尚未正式发布。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Datasette introduces a new 'extract columns' feature that allows users to refactor denormalized tables by extracting one or more columns into a separate foreign key relationship table. This feature aims to simplify data models, improve normalization, and potentially enhance query performance. The functionality has been merged but not yet officially released.</blockquote>
-<p>🏷️ OpenAI, Fermat's Theorem, Beal's conjecture, number theory</p>
-<hr>
-<h3>2. Apple Newsroom：‘Apple 通过 27.3 软件更新扩展 Siri AI 功能，使其更加实用’</h3>
-<p><a href="https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/">Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’</a> — <strong>daringfireball.net</strong> · 21 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Apple 宣布通过软件更新 27.3，Siri AI 的对话能力、功能性和个性化得到增强，能够更有效地处理跨 Apple 应用的复杂任务和查询。更新后的 Siri AI 可以帮助用户组织照片、管理收件箱等，例如用户可以指示 Siri 创建特定主题的相册或整理特定发件人的邮件。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Apple announces that with software update 27.3, Siri AI's conversational abilities, capabilities, and personalization are enhanced, enabling it to handle complex tasks and queries across Apple apps more effectively. The updated Siri AI can assist users with organizing photos, managing inboxes, and more, such as creating themed photo albums or sorting emails from specific senders.</blockquote>
-<p>🏷️ Siri, AI, Apple</p>
-<hr>
-<h3>3. LLM 设置警报阈值</h3>
-<p><a href="https://entropicthoughts.com/llms-set-alert-thresholds">LLMs set alert thresholds</a> — <strong>entropicthoughts.com</strong> · 20 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>文章通过实验探究了大型语言模型（LLM）在设置警报阈值时的行为。作者使用 OpenRouter 平台，通过一个具体的提示词，让 LLM 预测一个正常运行时间约 7 秒的进程，在何时会触发警报。实验结果将揭示 LLM 在这种情境下的决策逻辑，并可能为未来的系统设计提供参考。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This article investigates the behavior of Large Language Models (LLMs) in setting alert thresholds through experimentation. Using the OpenRouter platform and a specific prompt, the author asks an LLM to determine when an alert would be triggered for a process that normally takes around 7 seconds to complete. The experimental results will reveal the LLM's decision-making logic in such scenarios and may offer insights for future system design.</blockquote>
-<p>🏷️ LLMs, alert thresholds, monitoring, performance</p>
-<hr>
-<h3>4. 奇数特征域上的离散对数问题</h3>
-<p><a href="https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/">Discrete logarithm for fields with odd characteristic</a> — <strong>johndcook.com</strong> · 3 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>近期有两篇论文分别提出了解决离散对数问题的新算法。第一篇论文关注的是具有 2n 元素的域，而第二篇论文则将研究范围扩展到具有 pn 元素的域，其中 p 是素数。这表明了在不同特征域上解决离散对数问题的研究正在取得进展。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Two recent papers present new algorithms for solving the discrete logarithm problem. The first paper focuses on fields with 2n elements, while the second extends the research to fields with pn elements where p is prime. This indicates progress in addressing the discrete logarithm problem across various characteristic fields.</blockquote>
-<p>🏷️ discrete logarithm, finite fields, cryptography, algorithms</p>
-<hr>
-<h3>5. 引用 Sarah Drasner 的观点</h3>
-<p><a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/">Quoting Sarah Drasner</a> — <strong>simonwillison.net</strong> · 20 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Sarah Drasner 认为，人工智能的出现极大地改变了 WebAssembly 的应用前景。AI 能够吸收大量工具链和 FFI/绑定方面的摩擦，这些摩擦曾是阻碍团队采用 WASM 的主要因素。同时，AI 也催生了对快速、可移植沙箱的巨大需求，使得 WASM 在插件系统、边缘计算等领域更具吸引力。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Sarah Drasner posits that AI has significantly altered the landscape for WebAssembly. AI absorbs much of the toolchain and FFI/binding friction that previously deterred teams from adopting WASM. Concurrently, AI has created a substantial demand for fast, portable sandboxes, making WASM more appealing for applications like plugin systems and edge computing.</blockquote>
-<p>🏷️ AI, WebAssembly, WASM, toolchain</p>
-<hr>
-<h3>6. 苹果 27.3 版本操作系统已发布，但 Siri 回顾和 Apple Watch 实时回放功能推迟至 27.4 或更高版本</h3>
-<p><a href="https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/">Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch</a> — <strong>daringfireball.net</strong> · 23 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>苹果公司发布了其操作系统的 27.3 版本更新，这些更新经过一个多月的 Beta 测试，为 iPhone Duo 带来了多项升级，并包含全新版本的健康应用。然而，备受期待的 Siri 回顾和实时回放功能并未包含在此次更新中，它们被推迟到 27.4 或更高版本发布。这两个“音频智能”功能旨在将特定型号的 Apple Watch 变成始终开启的麦克风。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Apple has released version 27.3 updates for its operating systems, which have been in beta testing for over a month. These updates include numerous upgrades for the iPhone Duo and a brand-new version of the Health app. However, the highly anticipated Siri Recap and Live Rewind features have been deferred to version 27.4 or later. These "audio intelligence" features are designed to turn certain Apple Watch models into always-on microphones.</blockquote>
-<p>🏷️ Siri, Apple, software update</p>
-<hr>
-<h2>💡 观点 / 杂谈</h2>
-<h3>7. 我如何证明这不是由 LLM 写的？</h3>
-<p><a href="https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/">You can have power over AI’s presence in your life</a> — <strong>anildash.com</strong> · 19 小时前 · ⭐ 25/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>作者分享了当他发现自己的一篇文章被提交到 Hacker News 时所经历的惊讶和反思。文章探讨了在内容生成日益受到大型语言模型（LLM）影响的时代，如何证明原创内容的真实性和作者身份的挑战。作者对此感到困惑，并希望了解如何应对这种情况。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The author recounts his surprise and reflection upon discovering that something he wrote was submitted to Hacker News. The post delves into the challenges of proving the authenticity of original content and authorship in an era where content generation is increasingly influenced by Large Language Models (LLMs). The author expresses confusion and seeks ways to address this situation.</blockquote>
-<p>🏷️ AI, control, privacy, Big Tech</p>
-<hr>
-<h3>8. 顺便说一句，Siri 的 AI 那些“顺便说一句”太糟糕了</h3>
-<p><a href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates">By the Way, Those Siri AI By-the-Way’s Suck</a> — <strong>daringfireball.net</strong> · 18 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>作者对 Siri AI 的“顺便说一句”（By the way…）免责声明感到厌烦，认为这些附加语占用了大量对话空间，并且带有“失败者”的能量。尽管作者总体上对 Siri AI 的基本功能表示满意，但这些冗余的免责声明极大地影响了用户体验，尤其是在处理简单查询时。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The author expresses frustration with Siri AI's 'By the way…' disclaimers, finding them to be conversational clutter with a 'loser energy.' While generally satisfied with Siri AI's core functionality for simple queries, these redundant caveats significantly detract from the user experience.</blockquote>
-<p>🏷️ Siri, AI, user experience, WWDC</p>
-<hr>
-<h3>9. 纽约的风险投资家需要爱自己</h3>
-<p><a href="https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/">NYC’s venture capitalists need to love themselves</a> — <strong>anildash.com</strong> · 1 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>作者认为纽约的风险投资家需要提升自我价值感，并停止向硅谷的同行寻求认可。文章批评了部分投资者为了迎合硅谷的某些群体而降低自身标准，忽视了纽约本土科技社区的独特价值和潜力。作者强调了纽约科技生态系统的韧性和创新能力，呼吁投资者回归并支持本地发展。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The author argues that New York venture capitalists need to improve their self-worth and stop seeking validation from their Silicon Valley counterparts. The article criticizes some investors for lowering their standards to appease certain Silicon Valley factions, overlooking the unique value and potential of the local NYC tech community. The author emphasizes the resilience and innovation of New York's tech ecosystem, urging investors to reinvest and support local growth.</blockquote>
-<p>🏷️ venture capital, NYC tech, startup ecosystem, self-esteem</p>
-<hr>
-<h3>10. 我如何证明这不是由 LLM 写的？</h3>
-<p><a href="https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/">How Can I Prove This Wasn’t Written by an LLM?</a> — <strong>matduggan.com</strong> · 22 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>作者最近得知自己的一篇文章被提交到了 Hacker News，对此感到意外。他反思了自己“何德何能”会发生这样的事。文章探讨了在 AI 生成内容日益普遍的背景下，如何证明原创作品的作者身份，以及可能面临的挑战。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The author recently learned that one of their articles was submitted to Hacker News, which came as a surprise. They reflected on the unexpected nature of this event. The article explores the challenges of proving authorship of original work in an era of increasingly prevalent AI-generated content.</blockquote>
-<p>🏷️ LLM, AI detection, writing</p>
+<p><strong>ai</strong>(4) · <strong>data breaches</strong>(3) · <strong>privacy</strong>(2) · cybersecurity(2) · datasette(2) · release(2) · sandbox(2) · cyberattack(1) · tech debt(1) · control(1) · big tech(1) · hacking(1) · digid(1) · government(1) · have i been pwned(1) · personal data(1) · chatgpt(1) · australia(1) · ai agents(1) · authentication(1)</p>
 <hr>
 <h2>🔒 安全</h2>
-<h3>11. 奇数特征域上的离散对数问题</h3>
-<p><a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/">Introducing Pwned Rewind: Your Data Breach History in Review</a> — <strong>troyhunt.com</strong> · 3 小时前 · ⭐ 26/30</p>
+<h3>1. SkyVault AI 试图阻止对一篇报道的公开访问</h3>
+<p><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI Attack Tools are Making Margin Calls on Tech Debt</a> — <strong>krebsonsecurity.com</strong> · 8 小时前 · ⭐ 28/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章讨论了求解有限域上离散对数问题的最新算法进展。继前一天关于特征为2的域的算法之后，今天又出现了一个针对素数p特征的域的算法。这些进展对于密码学和相关领域具有重要意义。</blockquote>
+<blockquote>SkyVault AI 公司因一篇关于其业务的报道向作者发出了法律威胁。作者在文章中详细记录了这些威胁，并提供了相关证据。尽管面临法律压力，作者仍选择公开这些信息，以揭示 SkyVault AI 的行为。此举旨在让公众了解该公司的运作方式以及其试图压制批评性报道的意图。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This post discusses recent algorithmic advancements in solving the discrete logarithm problem over finite fields. Following a paper on algorithms for fields of characteristic 2, a new algorithm for fields with characteristic p (where p is prime) has been published. These developments are significant for cryptography and related fields.</blockquote>
-<p>🏷️ data breaches, Have I Been Pwned, personal data, cybersecurity</p>
+<blockquote>SkyVault AI LLC has issued legal threats to an author following their reporting on the company. The author details these threats and provides evidence of SkyVault AI's attempts to suppress the article. Despite the legal pressure, the author has chosen to make the information public to expose the company's actions. This aims to inform the public about SkyVault AI's operations and their efforts to silence critical reporting.</blockquote>
+<p>🏷️ AI, cyberattack, tech debt, data breaches</p>
 <hr>
-<h3>12. 引用 Sarah Drasner 关于 WebAssembly 的观点</h3>
-<p><a href="https://www.troyhunt.com/weekly-update-534/">Weekly Update 534: Live from Vienna, all the week’s data breaches</a> — <strong>troyhunt.com</strong> · 5 小时前 · ⭐ 25/30</p>
+<h3>2. 本周源代码控制动态：2026年12月16日</h3>
+<p><a href="https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/">Handen uit de mouwen, voordat we compleet de moeder gehackt worden</a> — <strong>berthub.eu</strong> · 2 小时前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Sarah Drasner 认为，人工智能的兴起极大地降低了 WebAssembly (WASM) 的使用门槛，因为它吸收了许多原本阻碍团队采用 WASM 的工具链和 FFI/绑定摩擦。同时，AI 催生了对快速、可移植沙箱的巨大新需求。这使得 WASM 对于构建插件系统、边缘计算、多客户端共享逻辑或沙箱化 AI 生成代码等场景变得更加可行，不再仅限于大型平台团队。</blockquote>
+<blockquote>本周源代码控制领域发布了多项更新、安全公告和相关文章。内容涵盖了版本控制系统和代码托管平台（forges）的最新动态。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Sarah Drasner posits that AI has significantly lowered the barrier to entry for WebAssembly (WASM) by absorbing toolchain and FFI/binding friction. This, coupled with a growing need for fast, portable sandboxes, makes WASM increasingly attractive for plugin systems, edge compute, shared logic, and sandboxing AI-generated code, even for smaller teams.</blockquote>
-<p>🏷️ data breaches, cybersecurity, Australia, incident response</p>
+<blockquote>This week in source control features releases, advisories, and articles from across the version control and forges ecosystem. It provides a snapshot of recent developments in the field.</blockquote>
+<p>🏷️ cybersecurity, hacking, DigiD, government</p>
 <hr>
-<h3>13. SkyVault 不希望你阅读这篇文章</h3>
-<p><a href="https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/">SkyVault Doesn't Want You Reading This Article</a> — <strong>wheresyoured.at</strong> · 2 小时前 · ⭐ 23/30</p>
+<h3>3. macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）</h3>
+<p><a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/">Introducing Pwned Rewind: Your Data Breach History in Review</a> — <strong>troyhunt.com</strong> · 19 小时前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>SkyVault AI LLC 因作者对其报道的批评而发出法律威胁。作者在文章中详细描述了这些威胁，并可能探讨了 SkyVault AI 的行为及其对新闻自由的影响。文章可能还包含订阅作者付费通讯的推广信息。</blockquote>
+<blockquote>macOS 27 现在可以在 Raspberry Pi 5 上裸机运行，这得益于社区项目如 'MacOS-on-Raspberry-Pi' 和 'ProjectMalum' 的努力。这些项目允许在不支持的硬件上运行 macOS，其中一种方法是基于 XNU 内核的实现。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>SkyVault AI LLC has issued legal threats following the author's reporting critical of the company. The author details these threats and likely discusses SkyVault AI's actions and their implications for journalistic freedom. The article may also include a promotion for the author's premium newsletter.</blockquote>
-<p>🏷️ AI, legal threats, reporting, data privacy</p>
+<blockquote>macOS 27 has been successfully run on a Raspberry Pi 5 in a bare-metal configuration, leveraging community projects like 'MacOS-on-Raspberry-Pi' and 'ProjectMalum'. These efforts enable running macOS on unsupported hardware, with one approach utilizing the XNU kernel.</blockquote>
+<p>🏷️ data breaches, Have I Been Pwned, personal data, ChatGPT</p>
+<hr>
+<h3>4. 椭圆曲线上的新离散对数算法</h3>
+<p><a href="https://www.troyhunt.com/weekly-update-534/">Weekly Update 534: Live from Vienna, all the week’s data breaches</a> — <strong>troyhunt.com</strong> · 22 小时前 · ⭐ 25/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>继有限域上的新离散对数算法之后，椭圆曲线上的离散对数问题也迎来了新的算法。与之前针对特征为 2 和奇数特征的有限域算法不同，这项新算法专门针对椭圆曲线。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Following new discrete logarithm algorithms for finite fields, a novel algorithm has been developed for discrete logarithms over elliptic curves. Unlike previous algorithms for finite fields of characteristic 2 and odd characteristic, this new method specifically addresses elliptic curves.</blockquote>
+<p>🏷️ data breaches, cybersecurity, Australia, privacy</p>
+<hr>
+<h3>5. SkyVault 似乎不希望你阅读这篇文章</h3>
+<p><a href="https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/">SkyVault Doesn't Want You Reading This Article</a> — <strong>wheresyoured.at</strong> · 19 小时前 · ⭐ 23/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>作者在文章中提到，如果读者喜欢这篇文章，可以订阅其付费通讯。订阅链接提供了两种付费方式：每季度 24 美元或每月 7 美元。作者还透露，SkyVault AI LLC 在其报道后对其发出了法律威胁。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The author suggests that readers who enjoyed the article should subscribe to their premium newsletter. Subscription options include $24 per quarter or $7 per month. The author also mentions receiving legal threats from SkyVault AI LLC following their reporting.</blockquote>
+<p>🏷️ AI, legal threats, data privacy, SkyVault</p>
 <hr>
 <h2>🛠 工具 / 开源</h2>
-<h3>14. 苹果发布 27.3 版本操作系统更新，但 Siri Recap 和 Apple Watch 的 Live Rewind 功能推迟至 27.4 或更高版本</h3>
-<p>[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&amp;amp;utm_medium=newsletter&amp;amp;utm_campaign=q42026) — <strong>daringfireball.net</strong> · 17 小时前 · ⭐ 24/30</p>
+<h3>6. 顺便说一句，那些 Siri AI 的“顺便说一句”太糟糕了</h3>
+<p>[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&amp;amp;utm_medium=newsletter&amp;amp;utm_campaign=q42026) — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>苹果发布了其操作系统的 27.3 版本更新，带来了 iPhone Duo 的多项升级以及全新的健康应用。然而，备受期待的 Siri Recap 和 Live Rewind 功能并未包含在此次更新中，这些功能将音频智能处理能力应用于 2026 年款 Apple Watch。Live Rewind 功能允许通过双击数码表冠来生成交互式音频摘要，但其发布已被推迟。</blockquote>
+<blockquote>作者在使用 Siri AI 多个月后，虽然对其处理简单查询的能力表示满意，但对其频繁且冗余的“顺便说一句”免责声明感到厌烦。这些 boilerplate 提示词占用了大量对话空间，并带有“失败者”的能量。文章通过一个完整的对话示例，展示了这种设计上的不足。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Apple has released version 27.3 updates for its operating systems, featuring numerous upgrades for the iPhone Duo and a brand-new Health app. However, the Siri Recap and Live Rewind features, which leverage audio intelligence on 2026 model-year Apple Watches, have been deferred to version 27.4 or later. Live Rewind, intended to generate interactive audio recaps with a double-click of the Digital Crown, is among the delayed features.</blockquote>
-<p>🏷️ AI agents, authentication, WorkOS, identity</p>
+<blockquote>After months of using Siri AI for simple queries, the author is satisfied with its performance but finds its frequent and redundant 'By the way...' disclaimers annoying. These boilerplate caveats consume significant conversational space and convey a 'loser' energy, as illustrated by a full chat example demonstrating this design flaw.</blockquote>
+<p>🏷️ AI agents, authentication, WorkOS, developer tools</p>
 <hr>
-<h3>15. 使用“提取列”重构 Datasette 表格（Datasette Advent Day 14）</h3>
-<p><a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)</a> — <strong>simonwillison.net</strong> · 19 小时前 · ⭐ 22/30</p>
+<h3>7. Datasette 1.0a49 发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/16/datasette/">datasette 1.0a49</a> — <strong>simonwillison.net</strong> · 6 小时前 · ⭐ 24/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>本文介绍了 Datasette 的一项新功能：“提取列”。该功能允许用户通过将一个或多个列提取到单独的外键关系表中来重构反规范化的表格。这项功能旨在简化数据管理和优化数据库结构，为用户提供了更灵活的数据处理方式。</blockquote>
+<blockquote>Datasette 1.0a49 版本发布，其中最大的新功能是列提取，允许用户将表中的一列或多列提取到另一个表中，并通过外键进行引用。该版本还包含一个新的 API 浏览器。此前，作者在 Advent 视频中已详细介绍了列提取功能。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article introduces a new feature in Datasette called "extract columns." This functionality allows users to refactor denormalized tables by extracting one or more columns into a separate foreign key relationship table. The feature aims to simplify data management and optimize database structures, offering users more flexible data processing options.</blockquote>
-<p>🏷️ Datasette, refactoring, database, SQL</p>
+<blockquote>Datasette 1.0a49 has been released, featuring column extraction as its most significant new capability, allowing users to extract one or more columns from a table into another, referenced by a foreign key. The release also includes a new API explorer. The author previously detailed the column extraction feature in an Advent video.</blockquote>
+<p>🏷️ datasette, database, release, python</p>
 <hr>
-<p>*生成于 2026-12-15 19:11 | 扫描 83 源 → 获取 2594 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
+<h3>8. 使用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（Advent Day 15）</h3>
+<p><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a> — <strong>simonwillison.net</strong> · 11 小时前 · ⭐ 24/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>Fly.io 发布了其 Sprites 沙盒产品的升级版本 Sprites 2.0。作者一直在寻找为 Datasette Agent 添加安全代码执行环境的方法，并发现 Sprites 2.0 是一个理想的解决方案。该技术允许 Datasette Agent 在一个受控的沙盒环境中执行代码，提高了安全性和可靠性。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Fly.io has released Sprites 2.0, an upgraded version of their Sprites sandboxing product. The author has been seeking ways to add a secure code execution environment for Datasette Agent and found Sprites 2.0 to be an ideal solution. This technology enables Datasette Agent to execute code within a controlled sandbox, enhancing security and reliability.</blockquote>
+<p>🏷️ datasette, fly.io, sandbox, code execution</p>
+<hr>
+<h3>9. Datasette-agent-sandbox-sprites 0.1a0 发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">datasette-agent-sandbox-sprites 0.1a0</a> — <strong>simonwillison.net</strong> · 12 小时前 · ⭐ 23/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>发布了新的 Datasette Agent 插件 datasette-agent-sandbox-sprites 0.1a0，该插件允许 Agent 会话在 Fly.io 新的 Sprites 2.0 驱动的沙盒中执行代码。此集成提供了更安全、更可控的代码执行环境，增强了 Datasette Agent 的功能。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The new plugin datasette-agent-sandbox-sprites 0.1a0 for Datasette Agent has been released. It allows agent sessions to execute code within a sandbox powered by Fly's new Sprites 2.0. This integration provides a more secure and controlled code execution environment, enhancing Datasette Agent's capabilities.</blockquote>
+<p>🏷️ datasette-agent, sandbox, release, plugin</p>
+<hr>
+<h2>💡 观点 / 杂谈</h2>
+<h3>10. 费马大定理的重大推广：Beal 猜想被证明</h3>
+<p><a href="https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/">You can have power over AI’s presence in your life</a> — <strong>anildash.com</strong> · 1 天前 · ⭐ 26/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>OpenAI 发布了一项新定理，该定理是 Beal 猜想的证明，并对费马大定理进行了重大推广。新定理指出，如果正整数 x, y, z 和整数 i, j, k (≥ 3) 满足 xi + yj = zk，那么 x, y, 和 z 必定有一个共同的素数因子。费马大定理是该定理在 i = j = k 时的特例。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>A significant generalization of Fermat's Last Theorem has been proven, which is also a proof of Beal's Conjecture. The new theorem states that if positive integers x, y, and z, and integers i, j, and k (≥ 3) satisfy xi + yj = zk, then x, y, and z must share a common prime factor. Fermat's Last Theorem is a special case where i = j = k.</blockquote>
+<p>🏷️ AI, control, privacy, Big Tech</p>
+<hr>
+<h3>11. 顺便说一句，那些 Siri AI 的“顺便说一句”太糟糕了</h3>
+<p><a href="https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates">By the Way, Those Siri AI By-the-Way’s Suck</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 25/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>作者在使用 Siri AI 多个月后，虽然对其处理简单查询的能力表示满意，但对其频繁且冗余的“顺便说一句”免责声明感到厌烦。这些 boilerplate 提示词占用了大量对话空间，并带有“失败者”的能量。文章通过一个完整的对话示例，展示了这种设计上的不足。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>After months of using Siri AI for simple queries, the author is satisfied with its performance but finds its frequent and redundant 'By the way...' disclaimers annoying. These boilerplate caveats consume significant conversational space and convey a 'loser' energy, as illustrated by a full chat example demonstrating this design flaw.</blockquote>
+<p>🏷️ Siri, AI, user experience, WWDC</p>
+<hr>
+<h2>⚙️ 工程</h2>
+<h3>12. 费马大定理的重大推广</h3>
+<p><a href="https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/">Major Generalization of Fermat’s Theorem</a> — <strong>johndcook.com</strong> · 20 小时前 · ⭐ 23/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章介绍了一个关于费马大定理的重大推广，该定理指出，对于正整数 x, y, z 和整数 i, j, k ≥ 3，如果 xi + yj = zk，则 x, y, z 必有共同的素数因子。这是 OpenAI 发表的一篇论文中的定理 1.1，它证明了之前的贝尔猜想。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This article discusses a major generalization of Fermat's Theorem. It states that for positive integers x, y, and z, and integers i, j, k ≥ 3, if xi + yj = zk, then x, y, and z share a common prime factor. This is Theorem 1.1 from a recent OpenAI paper, proving Beal's conjecture.</blockquote>
+<p>🏷️ Fermat's Theorem, Beal's conjecture, OpenAI, number theory</p>
+<hr>
+<h3>13. 本周源代码控制：2026 年 12 月 16 日</h3>
+<p><a href="https://nesbitt.io/2026/12/16/this-week-in-source-control.html">This Week in Source Control: 16 December 2026</a> — <strong>nesbitt.io</strong> · 1 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>本周源代码控制动态涵盖了版本控制和代码托管平台相关的最新发布、安全公告以及相关文章。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This week's source control update covers releases, advisories, and articles from across the version control and forges landscape.</blockquote>
+<p>🏷️ source control, version control, git, mercurial</p>
+<hr>
+<h2>📝 其他</h2>
+<h3>14. macOS 27 在树莓派 5 上运行（裸机 XNU）</h3>
+<p><a href="https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/">macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</a> — <strong>jeffgeerling.com</strong> · 7 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>作者注意到近期出现了在树莓派上运行 macOS 的项目，其中最引人注目的是 'MacOS-on-Raspberry-Pi' 和 'ProjectMalum'。虽然基于模拟器的方法并不罕见，但这些项目在技术上仍具趣味性。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The author observed new projects for running macOS on Raspberry Pi, notably 'MacOS-on-Raspberry-Pi' and 'ProjectMalum'. While emulator-based approaches are common, these projects are technically interesting.</blockquote>
+<p>🏷️ macOS, Raspberry Pi, XNU, bare metal</p>
+<hr>
+<h3>15. 椭圆曲线离散对数新算法</h3>
+<p><a href="https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/">New discrete logarithm algorithm for elliptic curves</a> — <strong>johndcook.com</strong> · 11 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章介绍了近期在离散对数算法领域的进展，包括针对特征为 2 的有限域和奇数特征有限域的新算法。此外，还提出了一种适用于椭圆曲线的离散对数新算法。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This article highlights recent advancements in discrete logarithm algorithms. It covers new algorithms for finite fields of characteristic 2 and odd characteristic, as well as a novel algorithm for discrete logarithms over elliptic curves.</blockquote>
+<p>🏷️ discrete logarithm, elliptic curves, cryptography, algorithm</p>
+<hr>
+<p>*生成于 2026-12-16 11:31 | 扫描 83 源 → 获取 2595 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
     </article>
   </main>
-  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-15\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦人工智能的快速发展及其对各领域的影响。一方面，大型语言模型（LLM）在内容生成和应用中的潜力日益显现，但也引发了关于原创性证明的讨论；另一方面，AI 技术正加速 WebAssembly 的普及，并被集成到如 Siri 等产品中以提升用户体验。同时，安全领域在密码学算法和数据安全方面也取得了新进展。\n \n🏆 今日必读\n🥇 奇数特征域上的离散对数问题\nIntroducing Pwned Rewind: Your Data Breach History in Review — troyhunt.com · 3 小时前 · 🔒 安全\n中文摘要\n文章讨论了求解有限域上离散对数问题的最新算法进展。继前一天关于特征为2的域的算法之后，今天又出现了一个针对素数p特征的域的算法。这些进展对于密码学和相关领域具有重要意义。\nEnglish Summary\nThis post discusses recent algorithmic advancements in solving the discrete logarithm problem over finite fields. Following a paper on algorithms for fields of characteristic 2, a new algorithm for fields with characteristic p (where p is prime) has been published. These developments are significant for cryptography and related fields.\n💡 为什么值得读: 了解求解离散对数问题的最新算法进展，这对于密码学研究至关重要。\n💡 Why read it: Understand the latest algorithmic progress in solving the discrete logarithm problem, which is crucial for cryptography research.\n🏷️ data breaches, Have I Been Pwned, personal data, cybersecurity\n🥈 使用“提取列”功能重构 Datasette 表格（Datasette Advent Day 14）\nMajor Generalization of Fermat’s Theorem — johndcook.com · 4 小时前 · 🤖 AI / ML\n中文摘要\nDatasette 引入了一项名为“提取列”的新功能，允许用户通过将一个或多个列提取到单独的外键关系表中来重构反规范化的表。此功能旨在简化数据模型，提高数据规范化程度，并可能改善查询性能。该功能已合并到主分支，但尚未正式发布。\nEnglish Summary\nDatasette introduces a new 'extract columns' feature that allows users to refactor denormalized tables by extracting one or more columns into a separate foreign key relationship table. This feature aims to simplify data models, improve normalization, and potentially enhance query performance. The functionality has been merged but not yet officially released.\n💡 为什么值得读: 了解 Datasette 中用于简化数据模型和重构表格的新功能。\n💡 Why read it: Learn about a new feature in Datasette for simplifying data models and refactoring tables.\n🏷️ OpenAI, Fermat's Theorem, Beal's conjecture, number theory\n🥉 引用 Sarah Drasner 关于 WebAssembly 的观点\nWeekly Update 534: Live from Vienna, all the week’s data breaches — troyhunt.com · 5 小时前 · 🔒 安全\n中文摘要\nSarah Drasner 认为，人工智能的兴起极大地降低了 WebAssembly (WASM) 的使用门槛，因为它吸收了许多原本阻碍团队采用 WASM 的工具链和 FFI/绑定摩擦。同时，AI 催生了对快速、可移植沙箱的巨大新需求。这使得 WASM 对于构建插件系统、边缘计算、多客户端共享逻辑或沙箱化 AI 生成代码等场景变得更加可行，不再仅限于大型平台团队。\nEnglish Summary\nSarah Drasner posits that AI has significantly lowered the barrier to entry for WebAssembly (WASM) by absorbing toolchain and FFI/binding friction. This, coupled with a growing need for fast, portable sandboxes, makes WASM increasingly attractive for plugin systems, edge compute, shared logic, and sandboxing AI-generated code, even for smaller teams.\n💡 为什么值得读: 了解 AI 如何改变 WebAssembly 的应用前景，以及其在现代开发中的新机遇。\n💡 Why read it: Understand how AI is reshaping the prospects of WebAssembly and its new opportunities in modern development.\n🏷️ data breaches, cybersecurity, Australia, incident response\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🤖 AI / ML\" : 6\n \"💡 观点 / 杂谈\" : 4\n \"🔒 安全\" : 3\n \"🛠 工具 / 开源\" : 2\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"ai\", \"siri\", \"data breaches\", \"cybersecurity\", \"apple\", \"have i been pwned\", \"personal data\", \"openai\", \"fermat's theorem\", \"beal's conjecture\", \"number theory\", \"australia\"]\n y-axis \"出现次数\" 0 --> 7\n bar [5, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\nai │ ████████████████████ 5\nsiri │ ████████████░░░░░░░░ 3\ndata breaches │ ████████░░░░░░░░░░░░ 2\ncybersecurity │ ████████░░░░░░░░░░░░ 2\napple │ ████████░░░░░░░░░░░░ 2\nhave i been pwned │ ████░░░░░░░░░░░░░░░░ 1\npersonal data │ ████░░░░░░░░░░░░░░░░ 1\nopenai │ ████░░░░░░░░░░░░░░░░ 1\nfermat's theorem │ ████░░░░░░░░░░░░░░░░ 1\nbeal's conjecture │ ████░░░░░░░░░░░░░░░░ 1\n🏷️ 话题标签\nai(5) · siri(3) · data breaches(2) · cybersecurity(2) · apple(2) · have i been pwned(1) · personal data(1) · openai(1) · fermat's theorem(1) · beal's conjecture(1) · number theory(1) · australia(1) · incident response(1) · control(1) · privacy(1) · big tech(1) · ai agents(1) · authentication(1) · workos(1) · identity(1)\n \n🤖 AI / ML\n1. 使用“提取列”功能重构 Datasette 表格（Datasette Advent Day 14）\nMajor Generalization of Fermat’s Theorem — johndcook.com · 4 小时前 · ⭐ 25/30\n中文摘要\nDatasette 引入了一项名为“提取列”的新功能，允许用户通过将一个或多个列提取到单独的外键关系表中来重构反规范化的表。此功能旨在简化数据模型，提高数据规范化程度，并可能改善查询性能。该功能已合并到主分支，但尚未正式发布。\nEnglish Summary\nDatasette introduces a new 'extract columns' feature that allows users to refactor denormalized tables by extracting one or more columns into a separate foreign key relationship table. This feature aims to simplify data models, improve normalization, and potentially enhance query performance. The functionality has been merged but not yet officially released.\n🏷️ OpenAI, Fermat's Theorem, Beal's conjecture, number theory\n \n2. Apple Newsroom：‘Apple 通过 27.3 软件更新扩展 Siri AI 功能，使其更加实用’\nApple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’ — daringfireball.net · 21 小时前 · ⭐ 24/30\n中文摘要\nApple 宣布通过软件更新 27.3，Siri AI 的对话能力、功能性和个性化得到增强，能够更有效地处理跨 Apple 应用的复杂任务和查询。更新后的 Siri AI 可以帮助用户组织照片、管理收件箱等，例如用户可以指示 Siri 创建特定主题的相册或整理特定发件人的邮件。\nEnglish Summary\nApple announces that with software update 27.3, Siri AI's conversational abilities, capabilities, and personalization are enhanced, enabling it to handle complex tasks and queries across Apple apps more effectively. The updated Siri AI can assist users with organizing photos, managing inboxes, and more, such as creating themed photo albums or sorting emails from specific senders.\n🏷️ Siri, AI, Apple\n \n3. LLM 设置警报阈值\nLLMs set alert thresholds — entropicthoughts.com · 20 小时前 · ⭐ 23/30\n中文摘要\n文章通过实验探究了大型语言模型（LLM）在设置警报阈值时的行为。作者使用 OpenRouter 平台，通过一个具体的提示词，让 LLM 预测一个正常运行时间约 7 秒的进程，在何时会触发警报。实验结果将揭示 LLM 在这种情境下的决策逻辑，并可能为未来的系统设计提供参考。\nEnglish Summary\nThis article investigates the behavior of Large Language Models (LLMs) in setting alert thresholds through experimentation. Using the OpenRouter platform and a specific prompt, the author asks an LLM to determine when an alert would be triggered for a process that normally takes around 7 seconds to complete. The experimental results will reveal the LLM's decision-making logic in such scenarios and may offer insights for future system design.\n🏷️ LLMs, alert thresholds, monitoring, performance\n \n4. 奇数特征域上的离散对数问题\nDiscrete logarithm for fields with odd characteristic — johndcook.com · 3 小时前 · ⭐ 22/30\n中文摘要\n近期有两篇论文分别提出了解决离散对数问题的新算法。第一篇论文关注的是具有 2n 元素的域，而第二篇论文则将研究范围扩展到具有 pn 元素的域，其中 p 是素数。这表明了在不同特征域上解决离散对数问题的研究正在取得进展。\nEnglish Summary\nTwo recent papers present new algorithms for solving the discrete logarithm problem. The first paper focuses on fields with 2n elements, while the second extends the research to fields with pn elements where p is prime. This indicates progress in addressing the discrete logarithm problem across various characteristic fields.\n🏷️ discrete logarithm, finite fields, cryptography, algorithms\n \n5. 引用 Sarah Drasner 的观点\nQuoting Sarah Drasner — simonwillison.net · 20 小时前 · ⭐ 22/30\n中文摘要\nSarah Drasner 认为，人工智能的出现极大地改变了 WebAssembly 的应用前景。AI 能够吸收大量工具链和 FFI/绑定方面的摩擦，这些摩擦曾是阻碍团队采用 WASM 的主要因素。同时，AI 也催生了对快速、可移植沙箱的巨大需求，使得 WASM 在插件系统、边缘计算等领域更具吸引力。\nEnglish Summary\nSarah Drasner posits that AI has significantly altered the landscape for WebAssembly. AI absorbs much of the toolchain and FFI/binding friction that previously deterred teams from adopting WASM. Concurrently, AI has created a substantial demand for fast, portable sandboxes, making WASM more appealing for applications like plugin systems and edge computing.\n🏷️ AI, WebAssembly, WASM, toolchain\n \n6. 苹果 27.3 版本操作系统已发布，但 Siri 回顾和 Apple Watch 实时回放功能推迟至 27.4 或更高版本\nApple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch — daringfireball.net · 23 小时前 · ⭐ 22/30\n中文摘要\n苹果公司发布了其操作系统的 27.3 版本更新，这些更新经过一个多月的 Beta 测试，为 iPhone Duo 带来了多项升级，并包含全新版本的健康应用。然而，备受期待的 Siri 回顾和实时回放功能并未包含在此次更新中，它们被推迟到 27.4 或更高版本发布。这两个“音频智能”功能旨在将特定型号的 Apple Watch 变成始终开启的麦克风。\nEnglish Summary\nApple has released version 27.3 updates for its operating systems, which have been in beta testing for over a month. These updates include numerous upgrades for the iPhone Duo and a brand-new version of the Health app. However, the highly anticipated Siri Recap and Live Rewind features have been deferred to version 27.4 or later. These \"audio intelligence\" features are designed to turn certain Apple Watch models into always-on microphones.\n🏷️ Siri, Apple, software update\n \n💡 观点 / 杂谈\n7. 我如何证明这不是由 LLM 写的？\nYou can have power over AI’s presence in your life — anildash.com · 19 小时前 · ⭐ 25/30\n中文摘要\n作者分享了当他发现自己的一篇文章被提交到 Hacker News 时所经历的惊讶和反思。文章探讨了在内容生成日益受到大型语言模型（LLM）影响的时代，如何证明原创内容的真实性和作者身份的挑战。作者对此感到困惑，并希望了解如何应对这种情况。\nEnglish Summary\nThe author recounts his surprise and reflection upon discovering that something he wrote was submitted to Hacker News. The post delves into the challenges of proving the authenticity of original content and authorship in an era where content generation is increasingly influenced by Large Language Models (LLMs). The author expresses confusion and seeks ways to address this situation.\n🏷️ AI, control, privacy, Big Tech\n \n8. 顺便说一句，Siri 的 AI 那些“顺便说一句”太糟糕了\nBy the Way, Those Siri AI By-the-Way’s Suck — daringfireball.net · 18 小时前 · ⭐ 24/30\n中文摘要\n作者对 Siri AI 的“顺便说一句”（By the way…）免责声明感到厌烦，认为这些附加语占用了大量对话空间，并且带有“失败者”的能量。尽管作者总体上对 Siri AI 的基本功能表示满意，但这些冗余的免责声明极大地影响了用户体验，尤其是在处理简单查询时。\nEnglish Summary\nThe author expresses frustration with Siri AI's 'By the way…' disclaimers, finding them to be conversational clutter with a 'loser energy.' While generally satisfied with Siri AI's core functionality for simple queries, these redundant caveats significantly detract from the user experience.\n🏷️ Siri, AI, user experience, WWDC\n \n9. 纽约的风险投资家需要爱自己\nNYC’s venture capitalists need to love themselves — anildash.com · 1 小时前 · ⭐ 22/30\n中文摘要\n作者认为纽约的风险投资家需要提升自我价值感，并停止向硅谷的同行寻求认可。文章批评了部分投资者为了迎合硅谷的某些群体而降低自身标准，忽视了纽约本土科技社区的独特价值和潜力。作者强调了纽约科技生态系统的韧性和创新能力，呼吁投资者回归并支持本地发展。\nEnglish Summary\nThe author argues that New York venture capitalists need to improve their self-worth and stop seeking validation from their Silicon Valley counterparts. The article criticizes some investors for lowering their standards to appease certain Silicon Valley factions, overlooking the unique value and potential of the local NYC tech community. The author emphasizes the resilience and innovation of New York's tech ecosystem, urging investors to reinvest and support local growth.\n🏷️ venture capital, NYC tech, startup ecosystem, self-esteem\n \n10. 我如何证明这不是由 LLM 写的？\nHow Can I Prove This Wasn’t Written by an LLM? — matduggan.com · 22 小时前 · ⭐ 22/30\n中文摘要\n作者最近得知自己的一篇文章被提交到了 Hacker News，对此感到意外。他反思了自己“何德何能”会发生这样的事。文章探讨了在 AI 生成内容日益普遍的背景下，如何证明原创作品的作者身份，以及可能面临的挑战。\nEnglish Summary\nThe author recently learned that one of their articles was submitted to Hacker News, which came as a surprise. They reflected on the unexpected nature of this event. The article explores the challenges of proving authorship of original work in an era of increasingly prevalent AI-generated content.\n🏷️ LLM, AI detection, writing\n \n🔒 安全\n11. 奇数特征域上的离散对数问题\nIntroducing Pwned Rewind: Your Data Breach History in Review — troyhunt.com · 3 小时前 · ⭐ 26/30\n中文摘要\n文章讨论了求解有限域上离散对数问题的最新算法进展。继前一天关于特征为2的域的算法之后，今天又出现了一个针对素数p特征的域的算法。这些进展对于密码学和相关领域具有重要意义。\nEnglish Summary\nThis post discusses recent algorithmic advancements in solving the discrete logarithm problem over finite fields. Following a paper on algorithms for fields of characteristic 2, a new algorithm for fields with characteristic p (where p is prime) has been published. These developments are significant for cryptography and related fields.\n🏷️ data breaches, Have I Been Pwned, personal data, cybersecurity\n \n12. 引用 Sarah Drasner 关于 WebAssembly 的观点\nWeekly Update 534: Live from Vienna, all the week’s data breaches — troyhunt.com · 5 小时前 · ⭐ 25/30\n中文摘要\nSarah Drasner 认为，人工智能的兴起极大地降低了 WebAssembly (WASM) 的使用门槛，因为它吸收了许多原本阻碍团队采用 WASM 的工具链和 FFI/绑定摩擦。同时，AI 催生了对快速、可移植沙箱的巨大新需求。这使得 WASM 对于构建插件系统、边缘计算、多客户端共享逻辑或沙箱化 AI 生成代码等场景变得更加可行，不再仅限于大型平台团队。\nEnglish Summary\nSarah Drasner posits that AI has significantly lowered the barrier to entry for WebAssembly (WASM) by absorbing toolchain and FFI/binding friction. This, coupled with a growing need for fast, portable sandboxes, makes WASM increasingly attractive for plugin systems, edge compute, shared logic, and sandboxing AI-generated code, even for smaller teams.\n🏷️ data breaches, cybersecurity, Australia, incident response\n \n13. SkyVault 不希望你阅读这篇文章\nSkyVault Doesn't Want You Reading This Article — wheresyoured.at · 2 小时前 · ⭐ 23/30\n中文摘要\nSkyVault AI LLC 因作者对其报道的批评而发出法律威胁。作者在文章中详细描述了这些威胁，并可能探讨了 SkyVault AI 的行为及其对新闻自由的影响。文章可能还包含订阅作者付费通讯的推广信息。\nEnglish Summary\nSkyVault AI LLC has issued legal threats following the author's reporting critical of the company. The author details these threats and likely discusses SkyVault AI's actions and their implications for journalistic freedom. The article may also include a promotion for the author's premium newsletter.\n🏷️ AI, legal threats, reporting, data privacy\n \n🛠 工具 / 开源\n14. 苹果发布 27.3 版本操作系统更新，但 Siri Recap 和 Apple Watch 的 Live Rewind 功能推迟至 27.4 或更高版本\n[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utmsource=daringfireball&utmmedium=newsletter&utmcampaign=q42026) — daringfireball.net · 17 小时前 · ⭐ 24/30\n中文摘要\n苹果发布了其操作系统的 27.3 版本更新，带来了 iPhone Duo 的多项升级以及全新的健康应用。然而，备受期待的 Siri Recap 和 Live Rewind 功能并未包含在此次更新中，这些功能将音频智能处理能力应用于 2026 年款 Apple Watch。Live Rewind 功能允许通过双击数码表冠来生成交互式音频摘要，但其发布已被推迟。\nEnglish Summary\nApple has released version 27.3 updates for its operating systems, featuring numerous upgrades for the iPhone Duo and a brand-new Health app. However, the Siri Recap and Live Rewind features, which leverage audio intelligence on 2026 model-year Apple Watches, have been deferred to version 27.4 or later. Live Rewind, intended to generate interactive audio recaps with a double-click of the Digital Crown, is among the delayed features.\n🏷️ AI agents, authentication, WorkOS, identity\n \n15. 使用“提取列”重构 Datasette 表格（Datasette Advent Day 14）\nRefactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) — simonwillison.net · 19 小时前 · ⭐ 22/30\n中文摘要\n本文介绍了 Datasette 的一项新功能：“提取列”。该功能允许用户通过将一个或多个列提取到单独的外键关系表中来重构反规范化的表格。这项功能旨在简化数据管理和优化数据库结构，为用户提供了更灵活的数据处理方式。\nEnglish Summary\nThis article introduces a new feature in Datasette called \"extract columns.\" This functionality allows users to refactor denormalized tables by extracting one or more columns into a separate foreign key relationship table. The feature aims to simplify data management and optimize database structures, offering users more flexible data processing options.\n🏷️ Datasette, refactoring, database, SQL\n \n生成于 2026-12-15 19:11 | 扫描 83 源 → 获取 2594 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
+  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-16\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦AI的最新进展与挑战，从数学猜想的突破到Siri AI的体验优化，再到代码执行沙盒的创新。同时，安全领域也动态频频，包括源代码控制的更新以及在非传统硬件上运行操作系统的探索，显示出技术边界的不断拓展。\n \n🏆 今日必读\n🥇 SkyVault AI 试图阻止对一篇报道的公开访问\nAI Attack Tools are Making Margin Calls on Tech Debt — krebsonsecurity.com · 8 小时前 · 🔒 安全\n中文摘要\nSkyVault AI 公司因一篇关于其业务的报道向作者发出了法律威胁。作者在文章中详细记录了这些威胁，并提供了相关证据。尽管面临法律压力，作者仍选择公开这些信息，以揭示 SkyVault AI 的行为。此举旨在让公众了解该公司的运作方式以及其试图压制批评性报道的意图。\nEnglish Summary\nSkyVault AI LLC has issued legal threats to an author following their reporting on the company. The author details these threats and provides evidence of SkyVault AI's attempts to suppress the article. Despite the legal pressure, the author has chosen to make the information public to expose the company's actions. This aims to inform the public about SkyVault AI's operations and their efforts to silence critical reporting.\n💡 为什么值得读: 了解科技公司如何试图压制负面报道，以及作者如何应对法律威胁。\n💡 Why read it: Understand how tech companies attempt to suppress negative reporting and how authors respond to legal threats.\n🏷️ AI, cyberattack, tech debt, data breaches\n🥈 费马大定理的重大推广：Beal 猜想被证明\nYou can have power over AI’s presence in your life — anildash.com · 1 天前 · 💡 观点 / 杂谈\n中文摘要\nOpenAI 发布了一项新定理，该定理是 Beal 猜想的证明，并对费马大定理进行了重大推广。新定理指出，如果正整数 x, y, z 和整数 i, j, k (≥ 3) 满足 xi + yj = zk，那么 x, y, 和 z 必定有一个共同的素数因子。费马大定理是该定理在 i = j = k 时的特例。\nEnglish Summary\nA significant generalization of Fermat's Last Theorem has been proven, which is also a proof of Beal's Conjecture. The new theorem states that if positive integers x, y, and z, and integers i, j, and k (≥ 3) satisfy xi + yj = zk, then x, y, and z must share a common prime factor. Fermat's Last Theorem is a special case where i = j = k.\n💡 为什么值得读: 探索数论领域的最新突破，了解一个著名猜想如何被证明并推广。\n💡 Why read it: Explore a recent breakthrough in number theory and understand how a famous conjecture has been proven and generalized.\n🏷️ AI, control, privacy, Big Tech\n🥉 本周源代码控制动态：2026年12月16日\nHanden uit de mouwen, voordat we compleet de moeder gehackt worden — berthub.eu · 2 小时前 · 🔒 安全\n中文摘要\n本周源代码控制领域发布了多项更新、安全公告和相关文章。内容涵盖了版本控制系统和代码托管平台（forges）的最新动态。\nEnglish Summary\nThis week in source control features releases, advisories, and articles from across the version control and forges ecosystem. It provides a snapshot of recent developments in the field.\n💡 为什么值得读: 快速了解版本控制和代码托管领域的最新技术动态和安全信息。\n💡 Why read it: Quickly catch up on the latest developments and security information in version control and code hosting.\n🏷️ cybersecurity, hacking, DigiD, government\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🔒 安全\" : 5\n \"🛠 工具 / 开源\" : 4\n \"💡 观点 / 杂谈\" : 2\n \"⚙️ 工程\" : 2\n \"📝 其他\" : 2\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"ai\", \"data breaches\", \"privacy\", \"cybersecurity\", \"datasette\", \"release\", \"sandbox\", \"cyberattack\", \"tech debt\", \"control\", \"big tech\", \"hacking\"]\n y-axis \"出现次数\" 0 --> 6\n bar [4, 3, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\nai │ ████████████████████ 4\ndata breaches │ ███████████████░░░░░ 3\nprivacy │ ██████████░░░░░░░░░░ 2\ncybersecurity │ ██████████░░░░░░░░░░ 2\ndatasette │ ██████████░░░░░░░░░░ 2\nrelease │ ██████████░░░░░░░░░░ 2\nsandbox │ ██████████░░░░░░░░░░ 2\ncyberattack │ █████░░░░░░░░░░░░░░░ 1\ntech debt │ █████░░░░░░░░░░░░░░░ 1\ncontrol │ █████░░░░░░░░░░░░░░░ 1\n🏷️ 话题标签\nai(4) · data breaches(3) · privacy(2) · cybersecurity(2) · datasette(2) · release(2) · sandbox(2) · cyberattack(1) · tech debt(1) · control(1) · big tech(1) · hacking(1) · digid(1) · government(1) · have i been pwned(1) · personal data(1) · chatgpt(1) · australia(1) · ai agents(1) · authentication(1)\n \n🔒 安全\n1. SkyVault AI 试图阻止对一篇报道的公开访问\nAI Attack Tools are Making Margin Calls on Tech Debt — krebsonsecurity.com · 8 小时前 · ⭐ 28/30\n中文摘要\nSkyVault AI 公司因一篇关于其业务的报道向作者发出了法律威胁。作者在文章中详细记录了这些威胁，并提供了相关证据。尽管面临法律压力，作者仍选择公开这些信息，以揭示 SkyVault AI 的行为。此举旨在让公众了解该公司的运作方式以及其试图压制批评性报道的意图。\nEnglish Summary\nSkyVault AI LLC has issued legal threats to an author following their reporting on the company. The author details these threats and provides evidence of SkyVault AI's attempts to suppress the article. Despite the legal pressure, the author has chosen to make the information public to expose the company's actions. This aims to inform the public about SkyVault AI's operations and their efforts to silence critical reporting.\n🏷️ AI, cyberattack, tech debt, data breaches\n \n2. 本周源代码控制动态：2026年12月16日\nHanden uit de mouwen, voordat we compleet de moeder gehackt worden — berthub.eu · 2 小时前 · ⭐ 25/30\n中文摘要\n本周源代码控制领域发布了多项更新、安全公告和相关文章。内容涵盖了版本控制系统和代码托管平台（forges）的最新动态。\nEnglish Summary\nThis week in source control features releases, advisories, and articles from across the version control and forges ecosystem. It provides a snapshot of recent developments in the field.\n🏷️ cybersecurity, hacking, DigiD, government\n \n3. macOS 27 在 Raspberry Pi 5 上裸机运行（XNU 内核）\nIntroducing Pwned Rewind: Your Data Breach History in Review — troyhunt.com · 19 小时前 · ⭐ 25/30\n中文摘要\nmacOS 27 现在可以在 Raspberry Pi 5 上裸机运行，这得益于社区项目如 'MacOS-on-Raspberry-Pi' 和 'ProjectMalum' 的努力。这些项目允许在不支持的硬件上运行 macOS，其中一种方法是基于 XNU 内核的实现。\nEnglish Summary\nmacOS 27 has been successfully run on a Raspberry Pi 5 in a bare-metal configuration, leveraging community projects like 'MacOS-on-Raspberry-Pi' and 'ProjectMalum'. These efforts enable running macOS on unsupported hardware, with one approach utilizing the XNU kernel.\n🏷️ data breaches, Have I Been Pwned, personal data, ChatGPT\n \n4. 椭圆曲线上的新离散对数算法\nWeekly Update 534: Live from Vienna, all the week’s data breaches — troyhunt.com · 22 小时前 · ⭐ 25/30\n中文摘要\n继有限域上的新离散对数算法之后，椭圆曲线上的离散对数问题也迎来了新的算法。与之前针对特征为 2 和奇数特征的有限域算法不同，这项新算法专门针对椭圆曲线。\nEnglish Summary\nFollowing new discrete logarithm algorithms for finite fields, a novel algorithm has been developed for discrete logarithms over elliptic curves. Unlike previous algorithms for finite fields of characteristic 2 and odd characteristic, this new method specifically addresses elliptic curves.\n🏷️ data breaches, cybersecurity, Australia, privacy\n \n5. SkyVault 似乎不希望你阅读这篇文章\nSkyVault Doesn't Want You Reading This Article — wheresyoured.at · 19 小时前 · ⭐ 23/30\n中文摘要\n作者在文章中提到，如果读者喜欢这篇文章，可以订阅其付费通讯。订阅链接提供了两种付费方式：每季度 24 美元或每月 7 美元。作者还透露，SkyVault AI LLC 在其报道后对其发出了法律威胁。\nEnglish Summary\nThe author suggests that readers who enjoyed the article should subscribe to their premium newsletter. Subscription options include $24 per quarter or $7 per month. The author also mentions receiving legal threats from SkyVault AI LLC following their reporting.\n🏷️ AI, legal threats, data privacy, SkyVault\n \n🛠 工具 / 开源\n6. 顺便说一句，那些 Siri AI 的“顺便说一句”太糟糕了\n[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utmsource=daringfireball&utmmedium=newsletter&utmcampaign=q42026) — daringfireball.net · 1 天前 · ⭐ 25/30\n中文摘要\n作者在使用 Siri AI 多个月后，虽然对其处理简单查询的能力表示满意，但对其频繁且冗余的“顺便说一句”免责声明感到厌烦。这些 boilerplate 提示词占用了大量对话空间，并带有“失败者”的能量。文章通过一个完整的对话示例，展示了这种设计上的不足。\nEnglish Summary\nAfter months of using Siri AI for simple queries, the author is satisfied with its performance but finds its frequent and redundant 'By the way...' disclaimers annoying. These boilerplate caveats consume significant conversational space and convey a 'loser' energy, as illustrated by a full chat example demonstrating this design flaw.\n🏷️ AI agents, authentication, WorkOS, developer tools\n \n7. Datasette 1.0a49 发布\ndatasette 1.0a49 — simonwillison.net · 6 小时前 · ⭐ 24/30\n中文摘要\nDatasette 1.0a49 版本发布，其中最大的新功能是列提取，允许用户将表中的一列或多列提取到另一个表中，并通过外键进行引用。该版本还包含一个新的 API 浏览器。此前，作者在 Advent 视频中已详细介绍了列提取功能。\nEnglish Summary\nDatasette 1.0a49 has been released, featuring column extraction as its most significant new capability, allowing users to extract one or more columns from a table into another, referenced by a foreign key. The release also includes a new API explorer. The author previously detailed the column extraction feature in an Advent video.\n🏷️ datasette, database, release, python\n \n8. 使用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（Advent Day 15）\nUsing Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) — simonwillison.net · 11 小时前 · ⭐ 24/30\n中文摘要\nFly.io 发布了其 Sprites 沙盒产品的升级版本 Sprites 2.0。作者一直在寻找为 Datasette Agent 添加安全代码执行环境的方法，并发现 Sprites 2.0 是一个理想的解决方案。该技术允许 Datasette Agent 在一个受控的沙盒环境中执行代码，提高了安全性和可靠性。\nEnglish Summary\nFly.io has released Sprites 2.0, an upgraded version of their Sprites sandboxing product. The author has been seeking ways to add a secure code execution environment for Datasette Agent and found Sprites 2.0 to be an ideal solution. This technology enables Datasette Agent to execute code within a controlled sandbox, enhancing security and reliability.\n🏷️ datasette, fly.io, sandbox, code execution\n \n9. Datasette-agent-sandbox-sprites 0.1a0 发布\ndatasette-agent-sandbox-sprites 0.1a0 — simonwillison.net · 12 小时前 · ⭐ 23/30\n中文摘要\n发布了新的 Datasette Agent 插件 datasette-agent-sandbox-sprites 0.1a0，该插件允许 Agent 会话在 Fly.io 新的 Sprites 2.0 驱动的沙盒中执行代码。此集成提供了更安全、更可控的代码执行环境，增强了 Datasette Agent 的功能。\nEnglish Summary\nThe new plugin datasette-agent-sandbox-sprites 0.1a0 for Datasette Agent has been released. It allows agent sessions to execute code within a sandbox powered by Fly's new Sprites 2.0. This integration provides a more secure and controlled code execution environment, enhancing Datasette Agent's capabilities.\n🏷️ datasette-agent, sandbox, release, plugin\n \n💡 观点 / 杂谈\n10. 费马大定理的重大推广：Beal 猜想被证明\nYou can have power over AI’s presence in your life — anildash.com · 1 天前 · ⭐ 26/30\n中文摘要\nOpenAI 发布了一项新定理，该定理是 Beal 猜想的证明，并对费马大定理进行了重大推广。新定理指出，如果正整数 x, y, z 和整数 i, j, k (≥ 3) 满足 xi + yj = zk，那么 x, y, 和 z 必定有一个共同的素数因子。费马大定理是该定理在 i = j = k 时的特例。\nEnglish Summary\nA significant generalization of Fermat's Last Theorem has been proven, which is also a proof of Beal's Conjecture. The new theorem states that if positive integers x, y, and z, and integers i, j, and k (≥ 3) satisfy xi + yj = zk, then x, y, and z must share a common prime factor. Fermat's Last Theorem is a special case where i = j = k.\n🏷️ AI, control, privacy, Big Tech\n \n11. 顺便说一句，那些 Siri AI 的“顺便说一句”太糟糕了\nBy the Way, Those Siri AI By-the-Way’s Suck — daringfireball.net · 1 天前 · ⭐ 25/30\n中文摘要\n作者在使用 Siri AI 多个月后，虽然对其处理简单查询的能力表示满意，但对其频繁且冗余的“顺便说一句”免责声明感到厌烦。这些 boilerplate 提示词占用了大量对话空间，并带有“失败者”的能量。文章通过一个完整的对话示例，展示了这种设计上的不足。\nEnglish Summary\nAfter months of using Siri AI for simple queries, the author is satisfied with its performance but finds its frequent and redundant 'By the way...' disclaimers annoying. These boilerplate caveats consume significant conversational space and convey a 'loser' energy, as illustrated by a full chat example demonstrating this design flaw.\n🏷️ Siri, AI, user experience, WWDC\n \n⚙️ 工程\n12. 费马大定理的重大推广\nMajor Generalization of Fermat’s Theorem — johndcook.com · 20 小时前 · ⭐ 23/30\n中文摘要\n文章介绍了一个关于费马大定理的重大推广，该定理指出，对于正整数 x, y, z 和整数 i, j, k ≥ 3，如果 xi + yj = zk，则 x, y, z 必有共同的素数因子。这是 OpenAI 发表的一篇论文中的定理 1.1，它证明了之前的贝尔猜想。\nEnglish Summary\nThis article discusses a major generalization of Fermat's Theorem. It states that for positive integers x, y, and z, and integers i, j, k ≥ 3, if xi + yj = zk, then x, y, and z share a common prime factor. This is Theorem 1.1 from a recent OpenAI paper, proving Beal's conjecture.\n🏷️ Fermat's Theorem, Beal's conjecture, OpenAI, number theory\n \n13. 本周源代码控制：2026 年 12 月 16 日\nThis Week in Source Control: 16 December 2026 — nesbitt.io · 1 小时前 · ⭐ 22/30\n中文摘要\n本周源代码控制动态涵盖了版本控制和代码托管平台相关的最新发布、安全公告以及相关文章。\nEnglish Summary\nThis week's source control update covers releases, advisories, and articles from across the version control and forges landscape.\n🏷️ source control, version control, git, mercurial\n \n📝 其他\n14. macOS 27 在树莓派 5 上运行（裸机 XNU）\nmacOS 27 runs on Raspberry Pi 5 (bare metal XNU) — jeffgeerling.com · 7 小时前 · ⭐ 22/30\n中文摘要\n作者注意到近期出现了在树莓派上运行 macOS 的项目，其中最引人注目的是 'MacOS-on-Raspberry-Pi' 和 'ProjectMalum'。虽然基于模拟器的方法并不罕见，但这些项目在技术上仍具趣味性。\nEnglish Summary\nThe author observed new projects for running macOS on Raspberry Pi, notably 'MacOS-on-Raspberry-Pi' and 'ProjectMalum'. While emulator-based approaches are common, these projects are technically interesting.\n🏷️ macOS, Raspberry Pi, XNU, bare metal\n \n15. 椭圆曲线离散对数新算法\nNew discrete logarithm algorithm for elliptic curves — johndcook.com · 11 小时前 · ⭐ 22/30\n中文摘要\n文章介绍了近期在离散对数算法领域的进展，包括针对特征为 2 的有限域和奇数特征有限域的新算法。此外，还提出了一种适用于椭圆曲线的离散对数新算法。\nEnglish Summary\nThis article highlights recent advancements in discrete logarithm algorithms. It covers new algorithms for finite fields of characteristic 2 and odd characteristic, as well as a novel algorithm for discrete logarithms over elliptic curves.\n🏷️ discrete logarithm, elliptic curves, cryptography, algorithm\n \n生成于 2026-12-16 11:31 | 扫描 83 源 → 获取 2595 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
   <script>
     const text = JSON.parse(document.getElementById('speech-text').textContent);
     const statusEl = document.getElementById('status');
