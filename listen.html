@@ -52,201 +52,201 @@
   <main class="shell">
     <article class="card">
       <p>🎧 <a href="https://lingnanren.github.io/ai-daily-digest/listen.html">点这里朗读今日日报</a></p>
-<h1>📰 AI 博客每日精选 — 2026-12-23</h1>
+<h1>📰 AI 博客每日精选 — 2026-12-24</h1>
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 <h2>📝 今日看点</h2>
-<p>今日技术看点聚焦人工智能与安全领域：AI大模型持续迭代，新版本支持更强大的Claude Opus和Sonnet模型，同时安全漏洞修复和检测技术也备受关注。此外，工程领域对模型检查器数量激增的讨论，以及对网络链接价值的深度思考，共同勾勒出技术前沿的动态图景。</p>
+<p>今日技术看点聚焦人工智能的快速发展与潜在风险，从LLM模型更新到对AI泡沫的审慎分析。同时，数据安全与隐私保护依然是核心议题，早期泄露事件警示我们对第三方访问的警惕。此外，工程领域在性能优化和工具创新上持续发力，而传统行业的数字化转型则面临技术停滞的挑战。</p>
 <hr>
 <h2>🏆 今日必读</h2>
-<p>🥇 <strong>Datasette 导出数据库插件 0.3a3 版本发布：修复安全漏洞</strong></p>
-<p><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a> — simonwillison.net · 1 天前 · 🤖 AI / ML</p>
+<p>🥇 <strong>你的电脑上的文件是什么？</strong></p>
+<p><a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">Quoting Boris Cherny</a> — simonwillison.net · 19 小时前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Datasette 导出数据库插件发布了 0.3a3 版本，修复了一个关键安全漏洞。该漏洞允许恶意构造的文件名触发代码执行。此更新由 Claude Opus 5.6 发现，并已集成到其他项目中。</blockquote>
+<blockquote>文章对允许第三方完全访问用户计算机的“Skydive”等技术表示担忧。作者强调了对个人数据和隐私的谨慎态度，尤其是在计算机被连接到拥有广泛访问权限的第三方服务时。这种对技术便利性的警惕，与人们对OpenCl等技术的随意态度形成对比，突显了对技术潜在风险的关注。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Datasette-export-database version 0.3a3 has been released, addressing a critical security vulnerability. The bug allowed malicious filenames to trigger code execution. This fix was spotted by Claude Opus 5.6 and has been integrated into other projects.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 了解 Datasette 插件的安全更新，特别是关于文件上传和代码执行风险的修复。</p>
-<p>💡 <strong>Why read it</strong>: Understand a critical security update for the Datasette export database plugin, specifically addressing a code execution vulnerability via malicious filenames.</p>
-<p>🏷️ Claude 5.6, Anthropic, LLM</p>
-<p>🥈 <strong>ASGI-Gzip 插件 0.4 版本发布：同步 Starlette 的 gzip 实现</strong></p>
-<p><a href="https://www.troyhunt.com/weekly-update-535/">Weekly Update 535: Live From Oslo With Stefán</a> — troyhunt.com · 1 天前 · 🤖 AI / ML</p>
+<blockquote>The article expresses concerns about technologies like 'Skydive' that grant third parties omniscient access to a user's computer. The author emphasizes a cautious approach to personal data and privacy, especially when computers are tethered to third-party services with extensive access. This wariness towards technological convenience contrasts with the casual attitude towards technologies like OpenCl, highlighting a concern for potential risks.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 探讨了计算机访问权限和数据隐私的潜在风险，引发对技术便利性与安全性的思考。</p>
+<p>💡 <strong>Why read it</strong>: Explores the potential risks of computer access and data privacy, prompting reflection on technological convenience versus security.</p>
+<p>🏷️ AI coding, LLM, software development</p>
+<p>🥈 <strong>Egghead 2000 年的泄露事件</strong></p>
+<p><a href="https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;amp;amp;utm_medium=rss&amp;amp;amp;utm_campaign=feed">An overview of inference economics</a> — martinalderson.com · 1 天前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>ASGI-Gzip 插件发布了 0.4 版本，旨在模仿 Starlette 库的 gzip 压缩支持。该插件通过抓取技术来监控 Starlette 的相关变更，并在此次更新中同步了 Starlette 的最新实现。</blockquote>
+<blockquote>2000 年 12 月 22 日，Egghead.com 网站遭到黑客攻击，导致 350 万张信用卡信息泄露。这一事件引发了关于支付信息安全性的长期疑问。该事件是早期大规模数据泄露的案例之一，凸显了电子商务早期阶段在安全措施上的不足。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>ASGI-Gzip version 0.4 is released, aiming to mimic gzip compression support from Starlette. The library uses a scraping technique to monitor changes in Starlette and has now caught up to its most recent implementation.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 关注 ASGI 框架下的 Web 性能优化，特别是 gzip 压缩的实现细节和同步更新。</p>
-<p>💡 <strong>Why read it</strong>: Track updates in ASGI web framework performance optimization, specifically regarding the implementation and synchronization of gzip compression.</p>
-<p>🏷️ AI, Have I Been Pwned, code generation</p>
-<p>🥉 <strong>在提出解决方案前，先确保它是正确的问题：点聚类</strong></p>
-<p><a href="https://www.dwarkesh.com/p/sergey-levine-2">Sergey Levine – Will we unlock general-purpose robotics in 2027?</a> — dwarkesh.com · 12 小时前 · 🤖 AI / ML</p>
+<blockquote>On December 22, 2000, Egghead.com's website was hacked, exposing 3.5 million credit card numbers. This incident raised questions about the safety of payment information that persist to this day. It serves as an early example of a large-scale data breach, highlighting security shortcomings in the early days of e-commerce.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 回顾了 2000 年 Egghead 网站的重大数据泄露事件，强调了支付信息安全的重要性。</p>
+<p>💡 <strong>Why read it</strong>: Recalls the significant data breach at Egghead in 2000, emphasizing the importance of payment information security.</p>
+<p>🏷️ LLM, inference economics, cost, hardware</p>
+<p>🥉 <strong>llm-anthropic 0.32 版本发布</strong></p>
+<p><a href="https://www.dwarkesh.com/p/sergey-levine-2">Sergey Levine – Will we unlock general-purpose robotics in 2027?</a> — dwarkesh.com · 1 天前 · 🤖 AI / ML</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>在解决问题时，关键在于首先确认所面对的是否是真正需要解决的问题。文章以“点聚类”为例，强调了在正确坐标系下解决问题的必要性，避免将精力浪费在错误的起点上。</blockquote>
+<blockquote>llm-anthropic 0.32 版本已发布，新增了对 Claude Opus 5.6 和 Claude Sonnet 5.6 模型的支持。此次更新通过 #110 号 issue 实现，为使用 Anthropic LLM 的开发者提供了更多模型选择。该版本专注于集成最新的 Anthropic 模型，以增强其语言模型能力。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Before devising a solution, it's crucial to ensure you're addressing the right problem. This post uses 'point clustering' as an example to highlight the importance of solving problems within the correct coordinate space, preventing wasted effort on the wrong starting point.</blockquote>
-<p>💡 <strong>为什么值得读</strong>: 学习解决问题的思维方式，强调在技术实践中定义和理解问题的准确性。</p>
-<p>💡 <strong>Why read it</strong>: Learn a crucial problem-solving mindset emphasizing the accuracy of problem definition and understanding in technical practice.</p>
-<p>🏷️ robotics, AI, general-purpose AI, future trends</p>
+<blockquote>llm-anthropic version 0.32 has been released, adding support for the <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> models. This update, implemented via issue #110, provides developers with more model options for interacting with Anthropic's LLMs. The release focuses on integrating the latest Anthropic models to enhance language model capabilities.</blockquote>
+<p>💡 <strong>为什么值得读</strong>: 宣布了 llm-anthropic 0.32 版本，重点增加了对 Claude Opus 5.6 和 Claude Sonnet 5.6 模型的支持。</p>
+<p>💡 <strong>Why read it</strong>: Announces the release of llm-anthropic version 0.32, highlighting the addition of support for Claude Opus 5.6 and Claude Sonnet 5.6 models.</p>
+<p>🏷️ robotics, AI, general-purpose AI, future</p>
 <hr>
 <h2>📊 数据概览</h2>
-<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>83/92</td><td>2602 篇 → 30 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
+<table><thead><tr><th>扫描源</th><th>抓取文章</th><th>时间范围</th><th>精选</th></tr></thead><tbody><tr><td>83/92</td><td>2604 篇 → 22 篇</td><td>48h</td><td><strong>15 篇</strong></td></tr></tbody></table>
 <h3>分类分布</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>pie showData
     title "文章分类分布"
-    "🤖 AI / ML" : 5
-    "🛠 工具 / 开源" : 4
+    "🤖 AI / ML" : 4
+    "🔒 安全" : 3
+    "🛠 工具 / 开源" : 3
     "⚙️ 工程" : 3
-    "🔒 安全" : 2
-    "💡 观点 / 杂谈" : 1</code></pre></div>
+    "💡 观点 / 杂谈" : 2</code></pre></div>
 <h3>高频关键词</h3>
 <div class="code-wrap"><div class="code-title">mermaid</div><pre><code>xychart-beta horizontal
     title "高频关键词"
-    x-axis ["anthropic", "llm", "ai", "datasette", "claude 5.6", "have i been pwned", "code generation", "robotics", "general-purpose ai", "future trends", "post-quantum cryptography", "digital signatures"]
-    y-axis "出现次数" 0 --&gt; 4
-    bar [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]</code></pre></div>
+    x-axis ["llm", "ai bubble", "tech criticism", "newsletter", "datasette", "ai coding", "software development", "inference economics", "cost", "hardware", "robotics", "ai"]
+    y-axis "出现次数" 0 --&gt; 5
+    bar [3, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]</code></pre></div>
 <div class="details">
 <p class="summary">📈 纯文本关键词图（终端友好）</p>
-<div class="code-wrap"><pre><code>anthropic          │ ████████████████████ 2
-llm                │ ████████████████████ 2
-ai                 │ ████████████████████ 2
-datasette          │ ████████████████████ 2
-claude 5.6         │ ██████████░░░░░░░░░░ 1
-have i been pwned  │ ██████████░░░░░░░░░░ 1
-code generation    │ ██████████░░░░░░░░░░ 1
-robotics           │ ██████████░░░░░░░░░░ 1
-general-purpose ai │ ██████████░░░░░░░░░░ 1
-future trends      │ ██████████░░░░░░░░░░ 1</code></pre></div>
+<div class="code-wrap"><pre><code>llm                  │ ████████████████████ 3
+ai bubble            │ █████████████░░░░░░░ 2
+tech criticism       │ █████████████░░░░░░░ 2
+newsletter           │ █████████████░░░░░░░ 2
+datasette            │ █████████████░░░░░░░ 2
+ai coding            │ ███████░░░░░░░░░░░░░ 1
+software development │ ███████░░░░░░░░░░░░░ 1
+inference economics  │ ███████░░░░░░░░░░░░░ 1
+cost                 │ ███████░░░░░░░░░░░░░ 1
+hardware             │ ███████░░░░░░░░░░░░░ 1</code></pre></div>
 </div>
 <h3>🏷️ 话题标签</h3>
-<p><strong>anthropic</strong>(2) · <strong>llm</strong>(2) · <strong>ai</strong>(2) · datasette(2) · claude 5.6(1) · have i been pwned(1) · code generation(1) · robotics(1) · general-purpose ai(1) · future trends(1) · post-quantum cryptography(1) · digital signatures(1) · quantum computing(1) · cryptography(1) · claude opus(1) · claude sonnet(1) · ai index(1) · cybercrime(1) · shinyhunters(1) · indictment(1)</p>
+<p><strong>llm</strong>(3) · <strong>ai bubble</strong>(2) · <strong>tech criticism</strong>(2) · newsletter(2) · datasette(2) · ai coding(1) · software development(1) · inference economics(1) · cost(1) · hardware(1) · robotics(1) · ai(1) · general-purpose ai(1) · future(1) · post-quantum cryptography(1) · digital signatures(1) · quantum computing(1) · cryptography(1) · sqlite(1) · data editing(1)</p>
 <hr>
 <h2>🤖 AI / ML</h2>
-<h3>1. Datasette 导出数据库插件 0.3a3 版本发布：修复安全漏洞</h3>
-<p><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 26/30</p>
+<h3>1. 你的电脑上的文件是什么？</h3>
+<p><a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">Quoting Boris Cherny</a> — <strong>simonwillison.net</strong> · 19 小时前 · ⭐ 26/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>Datasette 导出数据库插件发布了 0.3a3 版本，修复了一个关键安全漏洞。该漏洞允许恶意构造的文件名触发代码执行。此更新由 Claude Opus 5.6 发现，并已集成到其他项目中。</blockquote>
+<blockquote>文章对允许第三方完全访问用户计算机的“Skydive”等技术表示担忧。作者强调了对个人数据和隐私的谨慎态度，尤其是在计算机被连接到拥有广泛访问权限的第三方服务时。这种对技术便利性的警惕，与人们对OpenCl等技术的随意态度形成对比，突显了对技术潜在风险的关注。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Datasette-export-database version 0.3a3 has been released, addressing a critical security vulnerability. The bug allowed malicious filenames to trigger code execution. This fix was spotted by Claude Opus 5.6 and has been integrated into other projects.</blockquote>
-<p>🏷️ Claude 5.6, Anthropic, LLM</p>
+<blockquote>The article expresses concerns about technologies like 'Skydive' that grant third parties omniscient access to a user's computer. The author emphasizes a cautious approach to personal data and privacy, especially when computers are tethered to third-party services with extensive access. This wariness towards technological convenience contrasts with the casual attitude towards technologies like OpenCl, highlighting a concern for potential risks.</blockquote>
+<p>🏷️ AI coding, LLM, software development</p>
 <hr>
-<h3>2. ASGI-Gzip 插件 0.4 版本发布：同步 Starlette 的 gzip 实现</h3>
-<p><a href="https://www.troyhunt.com/weekly-update-535/">Weekly Update 535: Live From Oslo With Stefán</a> — <strong>troyhunt.com</strong> · 1 天前 · ⭐ 26/30</p>
+<h3>2. Egghead 2000 年的泄露事件</h3>
+<p><a href="https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;amp;amp;utm_medium=rss&amp;amp;amp;utm_campaign=feed">An overview of inference economics</a> — <strong>martinalderson.com</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>ASGI-Gzip 插件发布了 0.4 版本，旨在模仿 Starlette 库的 gzip 压缩支持。该插件通过抓取技术来监控 Starlette 的相关变更，并在此次更新中同步了 Starlette 的最新实现。</blockquote>
+<blockquote>2000 年 12 月 22 日，Egghead.com 网站遭到黑客攻击，导致 350 万张信用卡信息泄露。这一事件引发了关于支付信息安全性的长期疑问。该事件是早期大规模数据泄露的案例之一，凸显了电子商务早期阶段在安全措施上的不足。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>ASGI-Gzip version 0.4 is released, aiming to mimic gzip compression support from Starlette. The library uses a scraping technique to monitor changes in Starlette and has now caught up to its most recent implementation.</blockquote>
-<p>🏷️ AI, Have I Been Pwned, code generation</p>
+<blockquote>On December 22, 2000, Egghead.com's website was hacked, exposing 3.5 million credit card numbers. This incident raised questions about the safety of payment information that persist to this day. It serves as an early example of a large-scale data breach, highlighting security shortcomings in the early days of e-commerce.</blockquote>
+<p>🏷️ LLM, inference economics, cost, hardware</p>
 <hr>
-<h3>3. 在提出解决方案前，先确保它是正确的问题：点聚类</h3>
-<p><a href="https://www.dwarkesh.com/p/sergey-levine-2">Sergey Levine – Will we unlock general-purpose robotics in 2027?</a> — <strong>dwarkesh.com</strong> · 12 小时前 · ⭐ 25/30</p>
+<h3>3. llm-anthropic 0.32 版本发布</h3>
+<p><a href="https://www.dwarkesh.com/p/sergey-levine-2">Sergey Levine – Will we unlock general-purpose robotics in 2027?</a> — <strong>dwarkesh.com</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>在解决问题时，关键在于首先确认所面对的是否是真正需要解决的问题。文章以“点聚类”为例，强调了在正确坐标系下解决问题的必要性，避免将精力浪费在错误的起点上。</blockquote>
+<blockquote>llm-anthropic 0.32 版本已发布，新增了对 Claude Opus 5.6 和 Claude Sonnet 5.6 模型的支持。此次更新通过 #110 号 issue 实现，为使用 Anthropic LLM 的开发者提供了更多模型选择。该版本专注于集成最新的 Anthropic 模型，以增强其语言模型能力。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>Before devising a solution, it's crucial to ensure you're addressing the right problem. This post uses 'point clustering' as an example to highlight the importance of solving problems within the correct coordinate space, preventing wasted effort on the wrong starting point.</blockquote>
-<p>🏷️ robotics, AI, general-purpose AI, future trends</p>
+<blockquote>llm-anthropic version 0.32 has been released, adding support for the <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> models. This update, implemented via issue #110, provides developers with more model options for interacting with Anthropic's LLMs. The release focuses on integrating the latest Anthropic models to enhance language model capabilities.</blockquote>
+<p>🏷️ robotics, AI, general-purpose AI, future</p>
 <hr>
-<h3>4. NetBSD 的底层：Xen、NVMM 和 ZFS</h3>
-<p><a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/">Quoting Artificial Analysis</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 25/30</p>
+<h3>4. llm-anthropic 0.32 版本发布</h3>
+<p><a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">llm-anthropic 0.32</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 21/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章回顾了作者在 2010 年留下的一个服务器，在 2021 年因客户防火墙变更而需要进行维护。此次维护涉及了 NetBSD 的底层技术，包括 Xen 虚拟化、NVMM（New Virtual Machine Monitor）以及 ZFS 文件系统，展示了这些技术在长期服务器管理中的作用。</blockquote>
+<blockquote>本次更新发布了llm-anthropic的0.32版本。新版本增加了对claude-opus-5.6和claude-sonnet-5.6模型的支持。此次更新与GitHub上的相关问题#110相关联。文章还提及了与LLM和Anthropic相关的标签。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This post revisits a server left by the author in 2010, requiring maintenance in 2021 due to a client's firewall changes. The maintenance involved NetBSD's underlying technologies: Xen virtualization, NVMM (New Virtual Machine Monitor), and the ZFS file system, illustrating their role in long-term server management.</blockquote>
-<p>🏷️ Claude Opus, Claude Sonnet, AI Index</p>
-<hr>
-<h3>5. llm-anthropic 库更新至 0.32 版本，支持 Claude Opus 5.6 和 Sonnet 5.6</h3>
-<p><a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">llm-anthropic 0.32</a> — <strong>simonwillison.net</strong> · 5 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>llm-anthropic 库已发布 0.32 版本，新增支持了 <code>claude-opus-5.6</code> 和 <code>claude-sonnet-5.6</code> 模型。此次更新为开发者提供了使用 Anthropic 最新模型的便捷接口。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The llm-anthropic library has been updated to version 0.32, adding support for the <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> models. This update provides developers with a convenient interface to utilize Anthropic's latest models.</blockquote>
+<blockquote>The llm-anthropic library has released version 0.32. This update introduces support for the claude-opus-5.6 and claude-sonnet-5.6 models. The release is linked to issue #110 on GitHub. The post also mentions tags related to LLM and Anthropic.</blockquote>
 <p>🏷️ LLM, Anthropic, Claude, models</p>
 <hr>
-<h2>🛠 工具 / 开源</h2>
-<h3>6. 在 Datasette 中使用 OpenTelemetry Traces 解决慢 SQL 查询问题</h3>
-<p><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a> — <strong>simonwillison.net</strong> · 5 小时前 · ⭐ 24/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>Datasette 已集成 OpenTelemetry 支持，允许用户通过追踪来诊断性能问题。本文展示了如何利用 OpenTelemetry Traces 来定位并解决一个处理 700 万条航班数据的仪表盘中的慢 SQL 查询。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Datasette now supports OpenTelemetry, enabling users to diagnose performance issues through tracing. This article demonstrates how OpenTelemetry traces were used to identify and resolve a slow SQL query within a dashboard processing 7 million flight records.</blockquote>
-<p>🏷️ OpenTelemetry, Datasette, SQL performance, tracing</p>
-<hr>
-<h3>7. datasette-export-database 0.3a3 版本发布</h3>
-<p><a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/">datasette-export-database 0.3a3</a> — <strong>simonwillison.net</strong> · 5 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>datasette-export-database 0.3a3 版本发布，修复了一个安全漏洞。该漏洞允许恶意文件名触发代码执行。此问题由 Claude Opus 5.6 在集成插件时发现。此次更新提高了插件的安全性。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Datasette-export-database 0.3a3 has been released, fixing a security vulnerability. The bug allowed malicious filenames to trigger code execution. This issue was spotted by Claude Opus 5.6 during plugin integration. The update enhances the plugin's security.</blockquote>
-<p>🏷️ Datasette, security, code execution, database export</p>
-<hr>
-<h3>8. asgi-gzip 0.4 版本发布</h3>
-<p><a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/">asgi-gzip 0.4</a> — <strong>simonwillison.net</strong> · 5 小时前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>asgi-gzip 库发布了 0.4 版本，该库模仿了 Starlette 的 gzip 压缩支持。通过一种抓取技术，该库能够感知 Starlette 库的变化。此次更新追赶了 Starlette 的最新实现，确保了兼容性。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The asgi-gzip library has released version 0.4. This library imitates gzip compression support from Starlette. It uses a scraping technique to detect changes in the Starlette library. This release catches up to Starlette's most recent implementation, ensuring compatibility.</blockquote>
-<p>🏷️ ASGI, gzip, Starlette, web performance</p>
-<hr>
-<h3>9. Gadget 评测：廉价 ZigBee 存在检测器 ★★★★☆</h3>
-<p><a href="https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/">Gadget Review: Cheap ZigBee Presence Detector ★★★★☆</a> — <strong>shkspr.mobi</strong> · 1 天前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>本文评测了一款廉价的 ZigBee 存在检测器，技术上称为 AOYAN AY-204Z。该传感器在 AliExpress 上有多种名称，价格实惠。它能快速连接到 HomeAssistant，并支持多种配置选项，如灵敏度调节。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This review covers a cheap ZigBee presence detector, technically the AOYAN AY-204Z. Found under various names on AliExpress, it's very affordable. It connects instantly to HomeAssistant and offers configurable options like sensitivity adjustments.</blockquote>
-<p>🏷️ Zigbee, presence detector, HomeAssistant</p>
-<hr>
-<h2>⚙️ 工程</h2>
-<h3>10. 对 TLA+ 模型检查器开发者的挑战：数量激增</h3>
-<p><a href="https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/">My challenge to everyone making TLA+ model checkers</a> — <strong>buttondown.com/hillelwayne</strong> · 12 小时前 · ⭐ 23/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>自 2026 年初以来，TLA+ 模型检查器的数量从 2 个激增至 22 个。作者向所有 TLA+ 模型检查器开发者提出了一个挑战，暗示了当前该领域快速发展的现状和潜在的竞争格局。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>The number of TLA+ model checkers has surged from two at the beginning of 2026 to twenty-two by year-end. The author issues a challenge to all TLA+ model checker developers, highlighting the rapid growth and competitive landscape in this field.</blockquote>
-<p>🏷️ TLA+, model checking, formal methods, software verification</p>
-<hr>
-<h3>11. 在提出解决方案前，确保找对了问题：点聚类</h3>
-<p><a href="https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/">Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</a> — <strong>devblogs.microsoft.com/oldnewthing</strong> · 1 天前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>在解决问题之前，务必确认你面对的是正确的问题。本文探讨了点聚类技术，强调了在正确的坐标空间中解决问题的关键性。文章出自 The Old New Thing 博客，旨在引导读者关注问题本质。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>Before devising a solution, ensure you are addressing the correct problem. This article discusses point clustering, emphasizing the importance of solving problems within the right coordinate space. It originates from The Old New Thing blog, guiding readers to focus on the core issue.</blockquote>
-<p>🏷️ problem solving, software development, clustering</p>
-<hr>
-<h3>12. NetBSD 的底层：Xen、NVMM 和 ZFS</h3>
-<p><a href="https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/">The NetBSD Underneath: Xen, NVMM and ZFS</a> — <strong>it-notes.dragas.net</strong> · 1 天前 · ⭐ 22/30</p>
-<p><strong>中文摘要</strong></p>
-<blockquote>本文深入探讨了 NetBSD 在 Xen、NVMM 和 ZFS 等底层技术上的应用。作者分享了在 2021 年处理一个 2010 年遗留服务器的经历，涉及网络安全和系统维护。文章揭示了 NetBSD 在虚拟化和存储方面的强大能力。</blockquote>
-<p><strong>English Summary</strong></p>
-<blockquote>This article delves into NetBSD's underlying technologies, specifically Xen, NVMM, and ZFS. The author recounts an experience from 2021 dealing with a server left from 2010, touching on network security and system maintenance. It highlights NetBSD's capabilities in virtualization and storage.</blockquote>
-<p>🏷️ NetBSD, Xen, ZFS</p>
-<hr>
 <h2>🔒 安全</h2>
-<h3>13. 评测：廉价 ZigBee 存在检测器 ★★★★☆</h3>
-<p><a href="https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/">Post-quantum digital signatures</a> — <strong>johndcook.com</strong> · 16 小时前 · ⭐ 25/30</p>
+<h3>5. 技术停滞是否导致建筑业生产力低下？</h3>
+<p><a href="https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/">Post-quantum digital signatures</a> — <strong>johndcook.com</strong> · 1 天前 · ⭐ 25/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>评测了一款廉价的 ZigBee 存在检测器（AOYAN AY-204Z），该传感器在 AliExpress 上有多种名称，售价低廉（£1.85 购入，原价 £4）。它体积小巧，能即时连接 HomeAssistant 的 ZHA，并支持 Zigbee2MQTT 的多种配置选项，如灵敏度调节。</blockquote>
+<blockquote>文章探讨了建筑业生产力低下是否源于技术停滞的观点。许多人认为，建筑行业使用的工具和方法在过去几十年中变化不大。这种技术上的缓慢发展可能阻碍了生产力的提升，与行业内普遍存在的低效率现象相呼应。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>A review of a cheap ZigBee presence detector (AOYAN AY-204Z), found under various names on AliExpress for a low price (£1.85 on sale, normally £4). The tiny passive infrared sensor connected instantly to HomeAssistant via ZHA and supports configurable options like sensitivity via Zigbee2MQTT.</blockquote>
+<blockquote>The article examines the claim that technological stagnation is behind construction's poor productivity. Many observe that the tools and methods used in the construction industry have not changed significantly over decades. This slow pace of technological advancement may be hindering productivity improvements, correlating with the industry's persistent inefficiencies.</blockquote>
 <p>🏷️ post-quantum cryptography, digital signatures, quantum computing, cryptography</p>
 <hr>
-<h3>14. ShinyHunters 成员被起诉，涉及谋杀指控</h3>
-<p><a href="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</a> — <strong>krebsonsecurity.com</strong> · 1 天前 · ⭐ 25/30</p>
+<h3>6. 你电脑里的文件是什么？</h3>
+<p><a href="https://idiallo.com/blog/whats-that-file-on-your-computer">What's that file on your computer?</a> — <strong>idiallo.com</strong> · 1 天前 · ⭐ 22/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>美国司法部起诉了两名涉嫌参与数据盗窃和网络敲诈团伙 ShinyHunters 的法国籍嫌疑人。与此同时，该团伙的涉嫌领导者在荷兰面临谋杀指控，据称策划杀害一名法国嫌疑人和一名谷歌安全研究员。</blockquote>
+<blockquote>本文探讨了个人电脑文件安全问题，特别是当第三方拥有对你机器的完全访问权限时。作者对人们对OpenCl的随意态度感到震惊，并强调了在享受技术便利的同时，也必须警惕潜在的隐私和安全风险。当你的电脑被一个可以随意访问你所有数据的第三方控制时，情况就变得非常不同。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>The Department of Justice has unsealed an indictment against two French nationals allegedly involved with ShinyHunters, a prolific data theft and cyber extortion group. Concurrently, the alleged leader of the gang faced murder-for-hire charges in the Netherlands, accused of plotting to kill one of the French suspects and a Google security researcher.</blockquote>
-<p>🏷️ cybercrime, ShinyHunters, indictment</p>
+<blockquote>This article discusses the security of personal computer files, especially when a third party has complete access to your machine. The author expresses shock at people's casual attitude towards OpenCl, emphasizing the need for caution alongside technological convenience. It's one thing for your computer to act on your behalf, but a different matter when it's tethered to an omniscient third party.</blockquote>
+<p>🏷️ file analysis, privacy, security, Skydive</p>
+<hr>
+<h3>7. 2000年Egghead数据泄露事件</h3>
+<p><a href="https://dfarq.homeip.net/the-egghead-breach-of-2000/?utm_source=rss&amp;amp;#038;utm_medium=rss&amp;amp;#038;utm_campaign=the-egghead-breach-of-2000">The Egghead breach of 2000</a> — <strong>dfarq.homeip.net</strong> · 17 小时前 · ⭐ 21/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>2000年12月22日，Egghead网站遭遇黑客攻击，导致350万张信用卡信息泄露。这一事件引发了一个长期存在的问题：我们如何确信自己的支付信息是安全的？文章回顾了这次历史性的数据泄露事件，并强调了网络支付安全的重要性。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>On December 22, 2000, Egghead's website was hacked, exposing 3.5 million credit card numbers. This incident raised a persistent question about the security of our payment information. The article revisits this historical data breach and highlights the importance of online payment security.</blockquote>
+<p>🏷️ data breach, credit card numbers, Egghead</p>
+<hr>
+<h2>🛠 工具 / 开源</h2>
+<h3>8. Datasette Edit：用于创建、修改和清理 SQLite 数据库的新工具</h3>
+<p><a href="https://simonwillison.net/2026/Dec/23/datasette-edit/">Datasette Edit (Datasette Advent Day 23)</a> — <strong>simonwillison.net</strong> · 5 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>Datasette Edit 是 Datasette 的一个新版本，旨在帮助用户创建、修改和清理 SQLite 数据库文件。它基于 Datasette Lite（在浏览器中使用 WebAssembly 和 Pyodide 运行的 Datasette），并专注于提供更强大的数据库编辑功能。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Datasette Edit is a new iteration of Datasette designed to assist users in creating, modifying, and cleaning SQLite database files. Evolving from Datasette Lite (Datasette running in the browser via WebAssembly and Pyodide), it focuses on enhanced database editing capabilities.</blockquote>
+<p>🏷️ Datasette, SQLite, data editing</p>
+<hr>
+<h3>9. 2026 年 12 月 23 日：本周源代码控制动态</h3>
+<p><a href="https://nesbitt.io/2026/12/23/this-week-in-source-control.html">This Week in Source Control: 23 December 2026</a> — <strong>nesbitt.io</strong> · 19 小时前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>本周源代码控制报告汇集了截至 2026 年 12 月 23 日的最新版本发布、安全公告和相关文章，涵盖了版本控制和代码托管平台领域的最新动态。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This week's source control update compiles the latest releases, advisories, and articles from across version control and forges as of December 23, 2026, covering recent developments in the world of version control and code hosting platforms.</blockquote>
+<p>🏷️ source control, version control, Git</p>
+<hr>
+<h3>10. 使用廉价Zigbee传感器检测污水管道溢出 (Z3-SJ / SNZB-05P)</h3>
+<p><a href="https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/">Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆</a> — <strong>shkspr.mobi</strong> · 17 小时前 · ⭐ 20/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>警告：本博客包含令人不适的污水照片。文章描述了作者家中的马桶堵塞问题，并探讨了其可能的原因，如邻居乱扔湿巾、大量油脂堵塞或市政排水系统未升级。作者利用廉价的Zigbee传感器来检测污水管道的溢出情况，并分享了相关经验。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>Warning: This blog post contains disgusting photos of sewage. The author describes a recurring toilet backup issue at home, exploring potential causes like neighbors flushing wet wipes, fat buildup, or infrastructure problems. They utilize cheap Zigbee sensors to detect sewage pipe overflows and share their experience.</blockquote>
+<p>🏷️ Zigbee, sewage detection, IoT sensors</p>
+<hr>
+<h2>⚙️ 工程</h2>
+<h3>11. 利用 OpenTelemetry Traces 修复 Datasette 中的慢速 SQL 查询（Datasette Advent Day 22）</h3>
+<p><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章展示了如何利用 Datasette 中新增的 OpenTelemetry 支持来追踪和解决慢速 SQL 查询问题。通过分析 700 万条航班数据的仪表盘，演示了如何通过追踪来定位性能瓶颈。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This post demonstrates how to leverage the newly added OpenTelemetry support in Datasette to trace and resolve slow SQL query issues. By analyzing a dashboard built on 7 million flight records, it illustrates how traces can pinpoint performance bottlenecks.</blockquote>
+<p>🏷️ OpenTelemetry, Datasette, SQL, performance</p>
+<hr>
+<h3>12. 对所有 TLA+ 模型检查器开发者的挑战：数量激增与质量考量</h3>
+<p><a href="https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/">My challenge to everyone making TLA+ model checkers</a> — <strong>buttondown.com/hillelwayne</strong> · 1 天前 · ⭐ 22/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章指出，在 2026 年初仅有两个 TLA+ 模型检查器的情况下，到年底已激增至 22 个。作者向模型检查器的开发者们发出了挑战，暗示了在数量激增的同时，对模型检查器质量和有效性的关注需求。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>The article notes a significant surge in TLA+ model checkers, from just two at the start of 2026 to 22 by year-end. The author issues a challenge to developers of these model checkers, implying a need to focus on quality and effectiveness amidst this rapid proliferation.</blockquote>
+<p>🏷️ TLA+, model checkers, formal verification, software engineering</p>
+<hr>
+<h3>13. 技术停滞是建筑业生产力低下的原因吗？</h3>
+<p><a href="https://www.construction-physics.com/p/is-technological-stagnation-behind">Is Technological Stagnation Behind Construction’s Poor Productivity?</a> — <strong>construction-physics.com</strong> · 15 小时前 · ⭐ 20/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>文章探讨了建筑业生产力低下与其技术停滞之间的关系。一种常见的观点认为，建筑行业所使用的工具和方法在过去几十年里几乎没有变化。本文将审视这一说法，并分析技术进步对建筑业生产力的潜在影响。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This article examines the relationship between low productivity in the construction industry and technological stagnation. A common claim is that the tools and methods used in construction have not changed much over decades. The piece will explore this assertion and its implications for productivity.</blockquote>
+<p>🏷️ construction, productivity, technology stagnation</p>
 <hr>
 <h2>💡 观点 / 杂谈</h2>
-<h3>15. 链接的价值：对网络基石的思考</h3>
-<p><a href="https://blog.jim-nielsen.com/2026/links-links-links/">A Link To Links About Links</a> — <strong>blog.jim-nielsen.com</strong> · 1 天前 · ⭐ 23/30</p>
+<h3>14. 使用廉价 Zigbee 传感器检测污水管道溢出（Z3-SJ / SNZB-05P）</h3>
+<p><a href="https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/">The 2026 Hater's Guide To The AI Bubble</a> — <strong>wheresyoured.at</strong> · 13 小时前 · ⭐ 24/30</p>
 <p><strong>中文摘要</strong></p>
-<blockquote>文章强调了链接作为网络构建基石的重要性，并探讨了其对社会产生的深远影响，包括其颠覆性和变革性力量，以及大型公司对其潜在的担忧。作者认为链接是网络的核心组成部分。</blockquote>
+<blockquote>博主分享了使用廉价 Zigbee 传感器（Z3-SJ / SNZB-05P）检测家庭污水管道堵塞和溢出的经验。当马桶堵塞时，作者通过安装传感器来监测情况，以确定问题是来自邻居、油脂堆积还是市政基础设施问题。文章包含污水溢出的照片，并描述了如何利用物联网技术来解决这一令人不快的居家问题。</blockquote>
 <p><strong>English Summary</strong></p>
-<blockquote>This article emphasizes the importance of links as the building blocks of the web and explores their profound societal impact, including their subversive and transformative power, and the concerns they may raise for large corporations. The author posits links as a core component of the internet.</blockquote>
-<p>🏷️ links, web, information</p>
+<blockquote>The blogger shares an experience of detecting sewage pipe blockages and overflows at home using inexpensive Zigbee sensors (Z3-SJ / SNZB-05P). When the toilet backed up, the author installed sensors to monitor the situation and determine if the issue stemmed from neighbors, fat buildup, or municipal infrastructure problems. The post includes graphic photos of sewage overflow and details how IoT technology can be used to address this unpleasant household issue.</blockquote>
+<p>🏷️ AI bubble, tech criticism, newsletter</p>
 <hr>
-<p>*生成于 2026-12-23 05:37 | 扫描 83 源 → 获取 2602 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
+<h3>15. 2026 年 AI 泡沫的批评者指南（无广告版）</h3>
+<p>[The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/) — <strong>wheresyoured.at</strong> · 13 小时前 · ⭐ 24/30</p>
+<p><strong>中文摘要</strong></p>
+<blockquote>这是《2026 年 AI 泡沫的批评者指南》的无广告版本，提供相同的批判性分析，但去除广告干扰，让读者更专注于内容。</blockquote>
+<p><strong>English Summary</strong></p>
+<blockquote>This is the ad-free version of 'The 2026 Hater's Guide To The AI Bubble,' offering the same critical analysis without advertisements for a more focused reading experience.</blockquote>
+<p>🏷️ AI bubble, tech criticism, newsletter</p>
+<hr>
+<p>*生成于 2026-12-24 05:40 | 扫描 83 源 → 获取 2604 篇 → 精选 15 篇* *基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐*</p>
     </article>
   </main>
-  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-23\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦人工智能与安全领域：AI大模型持续迭代，新版本支持更强大的Claude Opus和Sonnet模型，同时安全漏洞修复和检测技术也备受关注。此外，工程领域对模型检查器数量激增的讨论，以及对网络链接价值的深度思考，共同勾勒出技术前沿的动态图景。\n \n🏆 今日必读\n🥇 Datasette 导出数据库插件 0.3a3 版本发布：修复安全漏洞\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you — simonwillison.net · 1 天前 · 🤖 AI / ML\n中文摘要\nDatasette 导出数据库插件发布了 0.3a3 版本，修复了一个关键安全漏洞。该漏洞允许恶意构造的文件名触发代码执行。此更新由 Claude Opus 5.6 发现，并已集成到其他项目中。\nEnglish Summary\nDatasette-export-database version 0.3a3 has been released, addressing a critical security vulnerability. The bug allowed malicious filenames to trigger code execution. This fix was spotted by Claude Opus 5.6 and has been integrated into other projects.\n💡 为什么值得读: 了解 Datasette 插件的安全更新，特别是关于文件上传和代码执行风险的修复。\n💡 Why read it: Understand a critical security update for the Datasette export database plugin, specifically addressing a code execution vulnerability via malicious filenames.\n🏷️ Claude 5.6, Anthropic, LLM\n🥈 ASGI-Gzip 插件 0.4 版本发布：同步 Starlette 的 gzip 实现\nWeekly Update 535: Live From Oslo With Stefán — troyhunt.com · 1 天前 · 🤖 AI / ML\n中文摘要\nASGI-Gzip 插件发布了 0.4 版本，旨在模仿 Starlette 库的 gzip 压缩支持。该插件通过抓取技术来监控 Starlette 的相关变更，并在此次更新中同步了 Starlette 的最新实现。\nEnglish Summary\nASGI-Gzip version 0.4 is released, aiming to mimic gzip compression support from Starlette. The library uses a scraping technique to monitor changes in Starlette and has now caught up to its most recent implementation.\n💡 为什么值得读: 关注 ASGI 框架下的 Web 性能优化，特别是 gzip 压缩的实现细节和同步更新。\n💡 Why read it: Track updates in ASGI web framework performance optimization, specifically regarding the implementation and synchronization of gzip compression.\n🏷️ AI, Have I Been Pwned, code generation\n🥉 在提出解决方案前，先确保它是正确的问题：点聚类\nSergey Levine – Will we unlock general-purpose robotics in 2027? — dwarkesh.com · 12 小时前 · 🤖 AI / ML\n中文摘要\n在解决问题时，关键在于首先确认所面对的是否是真正需要解决的问题。文章以“点聚类”为例，强调了在正确坐标系下解决问题的必要性，避免将精力浪费在错误的起点上。\nEnglish Summary\nBefore devising a solution, it's crucial to ensure you're addressing the right problem. This post uses 'point clustering' as an example to highlight the importance of solving problems within the correct coordinate space, preventing wasted effort on the wrong starting point.\n💡 为什么值得读: 学习解决问题的思维方式，强调在技术实践中定义和理解问题的准确性。\n💡 Why read it: Learn a crucial problem-solving mindset emphasizing the accuracy of problem definition and understanding in technical practice.\n🏷️ robotics, AI, general-purpose AI, future trends\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🤖 AI / ML\" : 5\n \"🛠 工具 / 开源\" : 4\n \"⚙️ 工程\" : 3\n \"🔒 安全\" : 2\n \"💡 观点 / 杂谈\" : 1\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"anthropic\", \"llm\", \"ai\", \"datasette\", \"claude 5.6\", \"have i been pwned\", \"code generation\", \"robotics\", \"general-purpose ai\", \"future trends\", \"post-quantum cryptography\", \"digital signatures\"]\n y-axis \"出现次数\" 0 --> 4\n bar [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\nanthropic │ ████████████████████ 2\nllm │ ████████████████████ 2\nai │ ████████████████████ 2\ndatasette │ ████████████████████ 2\nclaude 5.6 │ ██████████░░░░░░░░░░ 1\nhave i been pwned │ ██████████░░░░░░░░░░ 1\ncode generation │ ██████████░░░░░░░░░░ 1\nrobotics │ ██████████░░░░░░░░░░ 1\ngeneral-purpose ai │ ██████████░░░░░░░░░░ 1\nfuture trends │ ██████████░░░░░░░░░░ 1\n🏷️ 话题标签\nanthropic(2) · llm(2) · ai(2) · datasette(2) · claude 5.6(1) · have i been pwned(1) · code generation(1) · robotics(1) · general-purpose ai(1) · future trends(1) · post-quantum cryptography(1) · digital signatures(1) · quantum computing(1) · cryptography(1) · claude opus(1) · claude sonnet(1) · ai index(1) · cybercrime(1) · shinyhunters(1) · indictment(1)\n \n🤖 AI / ML\n1. Datasette 导出数据库插件 0.3a3 版本发布：修复安全漏洞\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you — simonwillison.net · 1 天前 · ⭐ 26/30\n中文摘要\nDatasette 导出数据库插件发布了 0.3a3 版本，修复了一个关键安全漏洞。该漏洞允许恶意构造的文件名触发代码执行。此更新由 Claude Opus 5.6 发现，并已集成到其他项目中。\nEnglish Summary\nDatasette-export-database version 0.3a3 has been released, addressing a critical security vulnerability. The bug allowed malicious filenames to trigger code execution. This fix was spotted by Claude Opus 5.6 and has been integrated into other projects.\n🏷️ Claude 5.6, Anthropic, LLM\n \n2. ASGI-Gzip 插件 0.4 版本发布：同步 Starlette 的 gzip 实现\nWeekly Update 535: Live From Oslo With Stefán — troyhunt.com · 1 天前 · ⭐ 26/30\n中文摘要\nASGI-Gzip 插件发布了 0.4 版本，旨在模仿 Starlette 库的 gzip 压缩支持。该插件通过抓取技术来监控 Starlette 的相关变更，并在此次更新中同步了 Starlette 的最新实现。\nEnglish Summary\nASGI-Gzip version 0.4 is released, aiming to mimic gzip compression support from Starlette. The library uses a scraping technique to monitor changes in Starlette and has now caught up to its most recent implementation.\n🏷️ AI, Have I Been Pwned, code generation\n \n3. 在提出解决方案前，先确保它是正确的问题：点聚类\nSergey Levine – Will we unlock general-purpose robotics in 2027? — dwarkesh.com · 12 小时前 · ⭐ 25/30\n中文摘要\n在解决问题时，关键在于首先确认所面对的是否是真正需要解决的问题。文章以“点聚类”为例，强调了在正确坐标系下解决问题的必要性，避免将精力浪费在错误的起点上。\nEnglish Summary\nBefore devising a solution, it's crucial to ensure you're addressing the right problem. This post uses 'point clustering' as an example to highlight the importance of solving problems within the correct coordinate space, preventing wasted effort on the wrong starting point.\n🏷️ robotics, AI, general-purpose AI, future trends\n \n4. NetBSD 的底层：Xen、NVMM 和 ZFS\nQuoting Artificial Analysis — simonwillison.net · 1 天前 · ⭐ 25/30\n中文摘要\n文章回顾了作者在 2010 年留下的一个服务器，在 2021 年因客户防火墙变更而需要进行维护。此次维护涉及了 NetBSD 的底层技术，包括 Xen 虚拟化、NVMM（New Virtual Machine Monitor）以及 ZFS 文件系统，展示了这些技术在长期服务器管理中的作用。\nEnglish Summary\nThis post revisits a server left by the author in 2010, requiring maintenance in 2021 due to a client's firewall changes. The maintenance involved NetBSD's underlying technologies: Xen virtualization, NVMM (New Virtual Machine Monitor), and the ZFS file system, illustrating their role in long-term server management.\n🏷️ Claude Opus, Claude Sonnet, AI Index\n \n5. llm-anthropic 库更新至 0.32 版本，支持 Claude Opus 5.6 和 Sonnet 5.6\nllm-anthropic 0.32 — simonwillison.net · 5 小时前 · ⭐ 24/30\n中文摘要\nllm-anthropic 库已发布 0.32 版本，新增支持了 claude-opus-5.6 和 claude-sonnet-5.6 模型。此次更新为开发者提供了使用 Anthropic 最新模型的便捷接口。\nEnglish Summary\nThe llm-anthropic library has been updated to version 0.32, adding support for the claude-opus-5.6 and claude-sonnet-5.6 models. This update provides developers with a convenient interface to utilize Anthropic's latest models.\n🏷️ LLM, Anthropic, Claude, models\n \n🛠 工具 / 开源\n6. 在 Datasette 中使用 OpenTelemetry Traces 解决慢 SQL 查询问题\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) — simonwillison.net · 5 小时前 · ⭐ 24/30\n中文摘要\nDatasette 已集成 OpenTelemetry 支持，允许用户通过追踪来诊断性能问题。本文展示了如何利用 OpenTelemetry Traces 来定位并解决一个处理 700 万条航班数据的仪表盘中的慢 SQL 查询。\nEnglish Summary\nDatasette now supports OpenTelemetry, enabling users to diagnose performance issues through tracing. This article demonstrates how OpenTelemetry traces were used to identify and resolve a slow SQL query within a dashboard processing 7 million flight records.\n🏷️ OpenTelemetry, Datasette, SQL performance, tracing\n \n7. datasette-export-database 0.3a3 版本发布\ndatasette-export-database 0.3a3 — simonwillison.net · 5 小时前 · ⭐ 22/30\n中文摘要\ndatasette-export-database 0.3a3 版本发布，修复了一个安全漏洞。该漏洞允许恶意文件名触发代码执行。此问题由 Claude Opus 5.6 在集成插件时发现。此次更新提高了插件的安全性。\nEnglish Summary\nDatasette-export-database 0.3a3 has been released, fixing a security vulnerability. The bug allowed malicious filenames to trigger code execution. This issue was spotted by Claude Opus 5.6 during plugin integration. The update enhances the plugin's security.\n🏷️ Datasette, security, code execution, database export\n \n8. asgi-gzip 0.4 版本发布\nasgi-gzip 0.4 — simonwillison.net · 5 小时前 · ⭐ 22/30\n中文摘要\nasgi-gzip 库发布了 0.4 版本，该库模仿了 Starlette 的 gzip 压缩支持。通过一种抓取技术，该库能够感知 Starlette 库的变化。此次更新追赶了 Starlette 的最新实现，确保了兼容性。\nEnglish Summary\nThe asgi-gzip library has released version 0.4. This library imitates gzip compression support from Starlette. It uses a scraping technique to detect changes in the Starlette library. This release catches up to Starlette's most recent implementation, ensuring compatibility.\n🏷️ ASGI, gzip, Starlette, web performance\n \n9. Gadget 评测：廉价 ZigBee 存在检测器 ★★★★☆\nGadget Review: Cheap ZigBee Presence Detector ★★★★☆ — shkspr.mobi · 1 天前 · ⭐ 22/30\n中文摘要\n本文评测了一款廉价的 ZigBee 存在检测器，技术上称为 AOYAN AY-204Z。该传感器在 AliExpress 上有多种名称，价格实惠。它能快速连接到 HomeAssistant，并支持多种配置选项，如灵敏度调节。\nEnglish Summary\nThis review covers a cheap ZigBee presence detector, technically the AOYAN AY-204Z. Found under various names on AliExpress, it's very affordable. It connects instantly to HomeAssistant and offers configurable options like sensitivity adjustments.\n🏷️ Zigbee, presence detector, HomeAssistant\n \n⚙️ 工程\n10. 对 TLA+ 模型检查器开发者的挑战：数量激增\nMy challenge to everyone making TLA+ model checkers — buttondown.com/hillelwayne · 12 小时前 · ⭐ 23/30\n中文摘要\n自 2026 年初以来，TLA+ 模型检查器的数量从 2 个激增至 22 个。作者向所有 TLA+ 模型检查器开发者提出了一个挑战，暗示了当前该领域快速发展的现状和潜在的竞争格局。\nEnglish Summary\nThe number of TLA+ model checkers has surged from two at the beginning of 2026 to twenty-two by year-end. The author issues a challenge to all TLA+ model checker developers, highlighting the rapid growth and competitive landscape in this field.\n🏷️ TLA+, model checking, formal methods, software verification\n \n11. 在提出解决方案前，确保找对了问题：点聚类\nBefore coming up with a solution to a problem, make sure it’s the right problem: Point clustering — devblogs.microsoft.com/oldnewthing · 1 天前 · ⭐ 22/30\n中文摘要\n在解决问题之前，务必确认你面对的是正确的问题。本文探讨了点聚类技术，强调了在正确的坐标空间中解决问题的关键性。文章出自 The Old New Thing 博客，旨在引导读者关注问题本质。\nEnglish Summary\nBefore devising a solution, ensure you are addressing the correct problem. This article discusses point clustering, emphasizing the importance of solving problems within the right coordinate space. It originates from The Old New Thing blog, guiding readers to focus on the core issue.\n🏷️ problem solving, software development, clustering\n \n12. NetBSD 的底层：Xen、NVMM 和 ZFS\nThe NetBSD Underneath: Xen, NVMM and ZFS — it-notes.dragas.net · 1 天前 · ⭐ 22/30\n中文摘要\n本文深入探讨了 NetBSD 在 Xen、NVMM 和 ZFS 等底层技术上的应用。作者分享了在 2021 年处理一个 2010 年遗留服务器的经历，涉及网络安全和系统维护。文章揭示了 NetBSD 在虚拟化和存储方面的强大能力。\nEnglish Summary\nThis article delves into NetBSD's underlying technologies, specifically Xen, NVMM, and ZFS. The author recounts an experience from 2021 dealing with a server left from 2010, touching on network security and system maintenance. It highlights NetBSD's capabilities in virtualization and storage.\n🏷️ NetBSD, Xen, ZFS\n \n🔒 安全\n13. 评测：廉价 ZigBee 存在检测器 ★★★★☆\nPost-quantum digital signatures — johndcook.com · 16 小时前 · ⭐ 25/30\n中文摘要\n评测了一款廉价的 ZigBee 存在检测器（AOYAN AY-204Z），该传感器在 AliExpress 上有多种名称，售价低廉（£1.85 购入，原价 £4）。它体积小巧，能即时连接 HomeAssistant 的 ZHA，并支持 Zigbee2MQTT 的多种配置选项，如灵敏度调节。\nEnglish Summary\nA review of a cheap ZigBee presence detector (AOYAN AY-204Z), found under various names on AliExpress for a low price (£1.85 on sale, normally £4). The tiny passive infrared sensor connected instantly to HomeAssistant via ZHA and supports configurable options like sensitivity via Zigbee2MQTT.\n🏷️ post-quantum cryptography, digital signatures, quantum computing, cryptography\n \n14. ShinyHunters 成员被起诉，涉及谋杀指控\nAlleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge — krebsonsecurity.com · 1 天前 · ⭐ 25/30\n中文摘要\n美国司法部起诉了两名涉嫌参与数据盗窃和网络敲诈团伙 ShinyHunters 的法国籍嫌疑人。与此同时，该团伙的涉嫌领导者在荷兰面临谋杀指控，据称策划杀害一名法国嫌疑人和一名谷歌安全研究员。\nEnglish Summary\nThe Department of Justice has unsealed an indictment against two French nationals allegedly involved with ShinyHunters, a prolific data theft and cyber extortion group. Concurrently, the alleged leader of the gang faced murder-for-hire charges in the Netherlands, accused of plotting to kill one of the French suspects and a Google security researcher.\n🏷️ cybercrime, ShinyHunters, indictment\n \n💡 观点 / 杂谈\n15. 链接的价值：对网络基石的思考\nA Link To Links About Links — blog.jim-nielsen.com · 1 天前 · ⭐ 23/30\n中文摘要\n文章强调了链接作为网络构建基石的重要性，并探讨了其对社会产生的深远影响，包括其颠覆性和变革性力量，以及大型公司对其潜在的担忧。作者认为链接是网络的核心组成部分。\nEnglish Summary\nThis article emphasizes the importance of links as the building blocks of the web and explores their profound societal impact, including their subversive and transformative power, and the concerns they may raise for large corporations. The author posits links as a core component of the internet.\n🏷️ links, web, information\n \n生成于 2026-12-23 05:37 | 扫描 83 源 → 获取 2602 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
+  <script id="speech-text" type="application/json">"🎧 点这里朗读今日日报\n📰 AI 博客每日精选 — 2026-12-24\n来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15\n📝 今日看点\n今日技术看点聚焦人工智能的快速发展与潜在风险，从LLM模型更新到对AI泡沫的审慎分析。同时，数据安全与隐私保护依然是核心议题，早期泄露事件警示我们对第三方访问的警惕。此外，工程领域在性能优化和工具创新上持续发力，而传统行业的数字化转型则面临技术停滞的挑战。\n \n🏆 今日必读\n🥇 你的电脑上的文件是什么？\nQuoting Boris Cherny — simonwillison.net · 19 小时前 · 🤖 AI / ML\n中文摘要\n文章对允许第三方完全访问用户计算机的“Skydive”等技术表示担忧。作者强调了对个人数据和隐私的谨慎态度，尤其是在计算机被连接到拥有广泛访问权限的第三方服务时。这种对技术便利性的警惕，与人们对OpenCl等技术的随意态度形成对比，突显了对技术潜在风险的关注。\nEnglish Summary\nThe article expresses concerns about technologies like 'Skydive' that grant third parties omniscient access to a user's computer. The author emphasizes a cautious approach to personal data and privacy, especially when computers are tethered to third-party services with extensive access. This wariness towards technological convenience contrasts with the casual attitude towards technologies like OpenCl, highlighting a concern for potential risks.\n💡 为什么值得读: 探讨了计算机访问权限和数据隐私的潜在风险，引发对技术便利性与安全性的思考。\n💡 Why read it: Explores the potential risks of computer access and data privacy, prompting reflection on technological convenience versus security.\n🏷️ AI coding, LLM, software development\n🥈 Egghead 2000 年的泄露事件\nAn overview of inference economics — martinalderson.com · 1 天前 · 🤖 AI / ML\n中文摘要\n2000 年 12 月 22 日，Egghead.com 网站遭到黑客攻击，导致 350 万张信用卡信息泄露。这一事件引发了关于支付信息安全性的长期疑问。该事件是早期大规模数据泄露的案例之一，凸显了电子商务早期阶段在安全措施上的不足。\nEnglish Summary\nOn December 22, 2000, Egghead.com's website was hacked, exposing 3.5 million credit card numbers. This incident raised questions about the safety of payment information that persist to this day. It serves as an early example of a large-scale data breach, highlighting security shortcomings in the early days of e-commerce.\n💡 为什么值得读: 回顾了 2000 年 Egghead 网站的重大数据泄露事件，强调了支付信息安全的重要性。\n💡 Why read it: Recalls the significant data breach at Egghead in 2000, emphasizing the importance of payment information security.\n🏷️ LLM, inference economics, cost, hardware\n🥉 llm-anthropic 0.32 版本发布\nSergey Levine – Will we unlock general-purpose robotics in 2027? — dwarkesh.com · 1 天前 · 🤖 AI / ML\n中文摘要\nllm-anthropic 0.32 版本已发布，新增了对 Claude Opus 5.6 和 Claude Sonnet 5.6 模型的支持。此次更新通过 110 号 issue 实现，为使用 Anthropic LLM 的开发者提供了更多模型选择。该版本专注于集成最新的 Anthropic 模型，以增强其语言模型能力。\nEnglish Summary\nllm-anthropic version 0.32 has been released, adding support for the claude-opus-5.6 and claude-sonnet-5.6 models. This update, implemented via issue 110, provides developers with more model options for interacting with Anthropic's LLMs. The release focuses on integrating the latest Anthropic models to enhance language model capabilities.\n💡 为什么值得读: 宣布了 llm-anthropic 0.32 版本，重点增加了对 Claude Opus 5.6 和 Claude Sonnet 5.6 模型的支持。\n💡 Why read it: Announces the release of llm-anthropic version 0.32, highlighting the addition of support for Claude Opus 5.6 and Claude Sonnet 5.6 models.\n🏷️ robotics, AI, general-purpose AI, future\n \n📊 数据概览\n \n \n \n分类分布\nmermaid\npie showData\n title \"文章分类分布\"\n \"🤖 AI / ML\" : 4\n \"🔒 安全\" : 3\n \"🛠 工具 / 开源\" : 3\n \"⚙️ 工程\" : 3\n \"💡 观点 / 杂谈\" : 2\n高频关键词\nmermaid\nxychart-beta horizontal\n title \"高频关键词\"\n x-axis [\"llm\", \"ai bubble\", \"tech criticism\", \"newsletter\", \"datasette\", \"ai coding\", \"software development\", \"inference economics\", \"cost\", \"hardware\", \"robotics\", \"ai\"]\n y-axis \"出现次数\" 0 --> 5\n bar [3, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]\n📈 纯文本关键词图（终端友好）\nllm │ ████████████████████ 3\nai bubble │ █████████████░░░░░░░ 2\ntech criticism │ █████████████░░░░░░░ 2\nnewsletter │ █████████████░░░░░░░ 2\ndatasette │ █████████████░░░░░░░ 2\nai coding │ ███████░░░░░░░░░░░░░ 1\nsoftware development │ ███████░░░░░░░░░░░░░ 1\ninference economics │ ███████░░░░░░░░░░░░░ 1\ncost │ ███████░░░░░░░░░░░░░ 1\nhardware │ ███████░░░░░░░░░░░░░ 1\n🏷️ 话题标签\nllm(3) · ai bubble(2) · tech criticism(2) · newsletter(2) · datasette(2) · ai coding(1) · software development(1) · inference economics(1) · cost(1) · hardware(1) · robotics(1) · ai(1) · general-purpose ai(1) · future(1) · post-quantum cryptography(1) · digital signatures(1) · quantum computing(1) · cryptography(1) · sqlite(1) · data editing(1)\n \n🤖 AI / ML\n1. 你的电脑上的文件是什么？\nQuoting Boris Cherny — simonwillison.net · 19 小时前 · ⭐ 26/30\n中文摘要\n文章对允许第三方完全访问用户计算机的“Skydive”等技术表示担忧。作者强调了对个人数据和隐私的谨慎态度，尤其是在计算机被连接到拥有广泛访问权限的第三方服务时。这种对技术便利性的警惕，与人们对OpenCl等技术的随意态度形成对比，突显了对技术潜在风险的关注。\nEnglish Summary\nThe article expresses concerns about technologies like 'Skydive' that grant third parties omniscient access to a user's computer. The author emphasizes a cautious approach to personal data and privacy, especially when computers are tethered to third-party services with extensive access. This wariness towards technological convenience contrasts with the casual attitude towards technologies like OpenCl, highlighting a concern for potential risks.\n🏷️ AI coding, LLM, software development\n \n2. Egghead 2000 年的泄露事件\nAn overview of inference economics — martinalderson.com · 1 天前 · ⭐ 25/30\n中文摘要\n2000 年 12 月 22 日，Egghead.com 网站遭到黑客攻击，导致 350 万张信用卡信息泄露。这一事件引发了关于支付信息安全性的长期疑问。该事件是早期大规模数据泄露的案例之一，凸显了电子商务早期阶段在安全措施上的不足。\nEnglish Summary\nOn December 22, 2000, Egghead.com's website was hacked, exposing 3.5 million credit card numbers. This incident raised questions about the safety of payment information that persist to this day. It serves as an early example of a large-scale data breach, highlighting security shortcomings in the early days of e-commerce.\n🏷️ LLM, inference economics, cost, hardware\n \n3. llm-anthropic 0.32 版本发布\nSergey Levine – Will we unlock general-purpose robotics in 2027? — dwarkesh.com · 1 天前 · ⭐ 25/30\n中文摘要\nllm-anthropic 0.32 版本已发布，新增了对 Claude Opus 5.6 和 Claude Sonnet 5.6 模型的支持。此次更新通过 110 号 issue 实现，为使用 Anthropic LLM 的开发者提供了更多模型选择。该版本专注于集成最新的 Anthropic 模型，以增强其语言模型能力。\nEnglish Summary\nllm-anthropic version 0.32 has been released, adding support for the claude-opus-5.6 and claude-sonnet-5.6 models. This update, implemented via issue 110, provides developers with more model options for interacting with Anthropic's LLMs. The release focuses on integrating the latest Anthropic models to enhance language model capabilities.\n🏷️ robotics, AI, general-purpose AI, future\n \n4. llm-anthropic 0.32 版本发布\nllm-anthropic 0.32 — simonwillison.net · 1 天前 · ⭐ 21/30\n中文摘要\n本次更新发布了llm-anthropic的0.32版本。新版本增加了对claude-opus-5.6和claude-sonnet-5.6模型的支持。此次更新与GitHub上的相关问题110相关联。文章还提及了与LLM和Anthropic相关的标签。\nEnglish Summary\nThe llm-anthropic library has released version 0.32. This update introduces support for the claude-opus-5.6 and claude-sonnet-5.6 models. The release is linked to issue 110 on GitHub. The post also mentions tags related to LLM and Anthropic.\n🏷️ LLM, Anthropic, Claude, models\n \n🔒 安全\n5. 技术停滞是否导致建筑业生产力低下？\nPost-quantum digital signatures — johndcook.com · 1 天前 · ⭐ 25/30\n中文摘要\n文章探讨了建筑业生产力低下是否源于技术停滞的观点。许多人认为，建筑行业使用的工具和方法在过去几十年中变化不大。这种技术上的缓慢发展可能阻碍了生产力的提升，与行业内普遍存在的低效率现象相呼应。\nEnglish Summary\nThe article examines the claim that technological stagnation is behind construction's poor productivity. Many observe that the tools and methods used in the construction industry have not changed significantly over decades. This slow pace of technological advancement may be hindering productivity improvements, correlating with the industry's persistent inefficiencies.\n🏷️ post-quantum cryptography, digital signatures, quantum computing, cryptography\n \n6. 你电脑里的文件是什么？\nWhat's that file on your computer? — idiallo.com · 1 天前 · ⭐ 22/30\n中文摘要\n本文探讨了个人电脑文件安全问题，特别是当第三方拥有对你机器的完全访问权限时。作者对人们对OpenCl的随意态度感到震惊，并强调了在享受技术便利的同时，也必须警惕潜在的隐私和安全风险。当你的电脑被一个可以随意访问你所有数据的第三方控制时，情况就变得非常不同。\nEnglish Summary\nThis article discusses the security of personal computer files, especially when a third party has complete access to your machine. The author expresses shock at people's casual attitude towards OpenCl, emphasizing the need for caution alongside technological convenience. It's one thing for your computer to act on your behalf, but a different matter when it's tethered to an omniscient third party.\n🏷️ file analysis, privacy, security, Skydive\n \n7. 2000年Egghead数据泄露事件\nThe Egghead breach of 2000 — dfarq.homeip.net · 17 小时前 · ⭐ 21/30\n中文摘要\n2000年12月22日，Egghead网站遭遇黑客攻击，导致350万张信用卡信息泄露。这一事件引发了一个长期存在的问题：我们如何确信自己的支付信息是安全的？文章回顾了这次历史性的数据泄露事件，并强调了网络支付安全的重要性。\nEnglish Summary\nOn December 22, 2000, Egghead's website was hacked, exposing 3.5 million credit card numbers. This incident raised a persistent question about the security of our payment information. The article revisits this historical data breach and highlights the importance of online payment security.\n🏷️ data breach, credit card numbers, Egghead\n \n🛠 工具 / 开源\n8. Datasette Edit：用于创建、修改和清理 SQLite 数据库的新工具\nDatasette Edit (Datasette Advent Day 23) — simonwillison.net · 5 小时前 · ⭐ 22/30\n中文摘要\nDatasette Edit 是 Datasette 的一个新版本，旨在帮助用户创建、修改和清理 SQLite 数据库文件。它基于 Datasette Lite（在浏览器中使用 WebAssembly 和 Pyodide 运行的 Datasette），并专注于提供更强大的数据库编辑功能。\nEnglish Summary\nDatasette Edit is a new iteration of Datasette designed to assist users in creating, modifying, and cleaning SQLite database files. Evolving from Datasette Lite (Datasette running in the browser via WebAssembly and Pyodide), it focuses on enhanced database editing capabilities.\n🏷️ Datasette, SQLite, data editing\n \n9. 2026 年 12 月 23 日：本周源代码控制动态\nThis Week in Source Control: 23 December 2026 — nesbitt.io · 19 小时前 · ⭐ 22/30\n中文摘要\n本周源代码控制报告汇集了截至 2026 年 12 月 23 日的最新版本发布、安全公告和相关文章，涵盖了版本控制和代码托管平台领域的最新动态。\nEnglish Summary\nThis week's source control update compiles the latest releases, advisories, and articles from across version control and forges as of December 23, 2026, covering recent developments in the world of version control and code hosting platforms.\n🏷️ source control, version control, Git\n \n10. 使用廉价Zigbee传感器检测污水管道溢出 (Z3-SJ / SNZB-05P)\nDetecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆ — shkspr.mobi · 17 小时前 · ⭐ 20/30\n中文摘要\n警告：本博客包含令人不适的污水照片。文章描述了作者家中的马桶堵塞问题，并探讨了其可能的原因，如邻居乱扔湿巾、大量油脂堵塞或市政排水系统未升级。作者利用廉价的Zigbee传感器来检测污水管道的溢出情况，并分享了相关经验。\nEnglish Summary\nWarning: This blog post contains disgusting photos of sewage. The author describes a recurring toilet backup issue at home, exploring potential causes like neighbors flushing wet wipes, fat buildup, or infrastructure problems. They utilize cheap Zigbee sensors to detect sewage pipe overflows and share their experience.\n🏷️ Zigbee, sewage detection, IoT sensors\n \n⚙️ 工程\n11. 利用 OpenTelemetry Traces 修复 Datasette 中的慢速 SQL 查询（Datasette Advent Day 22）\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) — simonwillison.net · 1 天前 · ⭐ 22/30\n中文摘要\n文章展示了如何利用 Datasette 中新增的 OpenTelemetry 支持来追踪和解决慢速 SQL 查询问题。通过分析 700 万条航班数据的仪表盘，演示了如何通过追踪来定位性能瓶颈。\nEnglish Summary\nThis post demonstrates how to leverage the newly added OpenTelemetry support in Datasette to trace and resolve slow SQL query issues. By analyzing a dashboard built on 7 million flight records, it illustrates how traces can pinpoint performance bottlenecks.\n🏷️ OpenTelemetry, Datasette, SQL, performance\n \n12. 对所有 TLA+ 模型检查器开发者的挑战：数量激增与质量考量\nMy challenge to everyone making TLA+ model checkers — buttondown.com/hillelwayne · 1 天前 · ⭐ 22/30\n中文摘要\n文章指出，在 2026 年初仅有两个 TLA+ 模型检查器的情况下，到年底已激增至 22 个。作者向模型检查器的开发者们发出了挑战，暗示了在数量激增的同时，对模型检查器质量和有效性的关注需求。\nEnglish Summary\nThe article notes a significant surge in TLA+ model checkers, from just two at the start of 2026 to 22 by year-end. The author issues a challenge to developers of these model checkers, implying a need to focus on quality and effectiveness amidst this rapid proliferation.\n🏷️ TLA+, model checkers, formal verification, software engineering\n \n13. 技术停滞是建筑业生产力低下的原因吗？\nIs Technological Stagnation Behind Construction’s Poor Productivity? — construction-physics.com · 15 小时前 · ⭐ 20/30\n中文摘要\n文章探讨了建筑业生产力低下与其技术停滞之间的关系。一种常见的观点认为，建筑行业所使用的工具和方法在过去几十年里几乎没有变化。本文将审视这一说法，并分析技术进步对建筑业生产力的潜在影响。\nEnglish Summary\nThis article examines the relationship between low productivity in the construction industry and technological stagnation. A common claim is that the tools and methods used in construction have not changed much over decades. The piece will explore this assertion and its implications for productivity.\n🏷️ construction, productivity, technology stagnation\n \n💡 观点 / 杂谈\n14. 使用廉价 Zigbee 传感器检测污水管道溢出（Z3-SJ / SNZB-05P）\nThe 2026 Hater's Guide To The AI Bubble — wheresyoured.at · 13 小时前 · ⭐ 24/30\n中文摘要\n博主分享了使用廉价 Zigbee 传感器（Z3-SJ / SNZB-05P）检测家庭污水管道堵塞和溢出的经验。当马桶堵塞时，作者通过安装传感器来监测情况，以确定问题是来自邻居、油脂堆积还是市政基础设施问题。文章包含污水溢出的照片，并描述了如何利用物联网技术来解决这一令人不快的居家问题。\nEnglish Summary\nThe blogger shares an experience of detecting sewage pipe blockages and overflows at home using inexpensive Zigbee sensors (Z3-SJ / SNZB-05P). When the toilet backed up, the author installed sensors to monitor the situation and determine if the issue stemmed from neighbors, fat buildup, or municipal infrastructure problems. The post includes graphic photos of sewage overflow and details how IoT technology can be used to address this unpleasant household issue.\n🏷️ AI bubble, tech criticism, newsletter\n \n15. 2026 年 AI 泡沫的批评者指南（无广告版）\n[The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/) — wheresyoured.at · 13 小时前 · ⭐ 24/30\n中文摘要\n这是《2026 年 AI 泡沫的批评者指南》的无广告版本，提供相同的批判性分析，但去除广告干扰，让读者更专注于内容。\nEnglish Summary\nThis is the ad-free version of 'The 2026 Hater's Guide To The AI Bubble,' offering the same critical analysis without advertisements for a more focused reading experience.\n🏷️ AI bubble, tech criticism, newsletter\n \n生成于 2026-12-24 05:40 | 扫描 83 源 → 获取 2604 篇 → 精选 15 篇\n基于 Hacker News Popularity Contest 2025 RSS 源列表，由 Andrej Karpathy 推荐"</script>
   <script>
     const text = JSON.parse(document.getElementById('speech-text').textContent);
     const statusEl = document.getElementById('status');
